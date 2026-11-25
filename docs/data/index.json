@@ -530,5 +530,12 @@
     "persistent": 7,
     "retro": 5,
     "sustained": 39
+  },
+  "2026-11-25": {
+    "fizzle": 126,
+    "new": 6,
+    "persistent": 3,
+    "retro": 2,
+    "sustained": 57
   }
 }

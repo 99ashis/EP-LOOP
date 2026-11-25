@@ -20,30 +20,30 @@
       "5": {
         "1": {
           "NIFTY500": {
-            "n": 144,
-            "mean_excess": -4.96,
+            "n": 146,
+            "mean_excess": -4.93,
             "median_excess": -5.15,
-            "hit_rate": 9.0
+            "hit_rate": 9.6
           },
           "MIDSMALL400": {
-            "n": 144,
-            "mean_excess": -4.55,
+            "n": 146,
+            "mean_excess": -4.5,
             "median_excess": -4.91,
-            "hit_rate": 11.8
+            "hit_rate": 12.3
           }
         },
         "2": {
           "NIFTY500": {
-            "n": 47,
-            "mean_excess": -4.93,
+            "n": 49,
+            "mean_excess": -4.89,
             "median_excess": -5.24,
-            "hit_rate": 10.6
+            "hit_rate": 12.2
           },
           "MIDSMALL400": {
-            "n": 47,
-            "mean_excess": -4.58,
+            "n": 49,
+            "mean_excess": -4.49,
             "median_excess": -4.97,
-            "hit_rate": 10.6
+            "hit_rate": 12.2
           }
         },
         "3": {
@@ -76,30 +76,30 @@
         },
         "5": {
           "NIFTY500": {
-            "n": 117,
-            "mean_excess": -3.2,
-            "median_excess": -3.46,
-            "hit_rate": 23.1
+            "n": 118,
+            "mean_excess": -3.24,
+            "median_excess": -3.5,
+            "hit_rate": 22.9
           },
           "MIDSMALL400": {
-            "n": 117,
-            "mean_excess": -2.93,
+            "n": 118,
+            "mean_excess": -2.96,
             "median_excess": -3.12,
-            "hit_rate": 26.5
+            "hit_rate": 26.3
           }
         },
         "6": {
           "NIFTY500": {
-            "n": 56,
-            "mean_excess": -2.14,
+            "n": 58,
+            "mean_excess": -2.22,
             "median_excess": -2.64,
-            "hit_rate": 33.9
+            "hit_rate": 32.8
           },
           "MIDSMALL400": {
-            "n": 56,
-            "mean_excess": -1.68,
+            "n": 58,
+            "mean_excess": -1.73,
             "median_excess": -1.98,
-            "hit_rate": 37.5
+            "hit_rate": 36.2
           }
         },
         "7": {
@@ -132,46 +132,46 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 80,
-            "mean_excess": -2.73,
-            "median_excess": -2.85,
-            "hit_rate": 32.5
+            "n": 81,
+            "mean_excess": -2.84,
+            "median_excess": -2.94,
+            "hit_rate": 32.1
           },
           "MIDSMALL400": {
-            "n": 80,
-            "mean_excess": -2.46,
-            "median_excess": -2.66,
-            "hit_rate": 32.5
+            "n": 81,
+            "mean_excess": -2.55,
+            "median_excess": -2.72,
+            "hit_rate": 32.1
           }
         }
       },
       "10": {
         "1": {
           "NIFTY500": {
-            "n": 127,
-            "mean_excess": -5.65,
-            "median_excess": -6.0,
-            "hit_rate": 17.3
+            "n": 128,
+            "mean_excess": -5.67,
+            "median_excess": -6.06,
+            "hit_rate": 17.2
           },
           "MIDSMALL400": {
-            "n": 127,
-            "mean_excess": -4.81,
-            "median_excess": -4.82,
-            "hit_rate": 18.1
+            "n": 128,
+            "mean_excess": -4.83,
+            "median_excess": -4.87,
+            "hit_rate": 18.0
           }
         },
         "2": {
           "NIFTY500": {
-            "n": 43,
-            "mean_excess": -5.14,
-            "median_excess": -5.97,
-            "hit_rate": 18.6
+            "n": 44,
+            "mean_excess": -5.05,
+            "median_excess": -5.84,
+            "hit_rate": 18.2
           },
           "MIDSMALL400": {
-            "n": 43,
-            "mean_excess": -4.46,
-            "median_excess": -5.54,
-            "hit_rate": 18.6
+            "n": 44,
+            "mean_excess": -4.36,
+            "median_excess": -5.34,
+            "hit_rate": 18.2
           }
         },
         "3": {
@@ -204,16 +204,16 @@
         },
         "5": {
           "NIFTY500": {
-            "n": 94,
-            "mean_excess": -3.42,
-            "median_excess": -4.22,
-            "hit_rate": 16.0
+            "n": 96,
+            "mean_excess": -3.51,
+            "median_excess": -4.25,
+            "hit_rate": 15.6
           },
           "MIDSMALL400": {
-            "n": 94,
-            "mean_excess": -2.79,
+            "n": 96,
+            "mean_excess": -2.86,
             "median_excess": -3.9,
-            "hit_rate": 21.3
+            "hit_rate": 20.8
           }
         },
         "6": {
@@ -404,16 +404,16 @@
       "30": {
         "1": {
           "NIFTY500": {
-            "n": 90,
-            "mean_excess": -10.84,
-            "median_excess": -11.72,
-            "hit_rate": 7.8
+            "n": 92,
+            "mean_excess": -11.14,
+            "median_excess": -11.99,
+            "hit_rate": 7.6
           },
           "MIDSMALL400": {
-            "n": 90,
-            "mean_excess": -7.3,
-            "median_excess": -7.18,
-            "hit_rate": 14.4
+            "n": 92,
+            "mean_excess": -7.51,
+            "median_excess": -7.42,
+            "hit_rate": 14.1
           }
         },
         "2": {
@@ -548,16 +548,16 @@
         },
         "2": {
           "NIFTY500": {
-            "n": 23,
-            "mean_excess": -6.65,
+            "n": 24,
+            "mean_excess": -6.23,
             "median_excess": -7.03,
-            "hit_rate": 4.3
+            "hit_rate": 8.3
           },
           "MIDSMALL400": {
-            "n": 23,
-            "mean_excess": -6.28,
-            "median_excess": -6.68,
-            "hit_rate": 4.3
+            "n": 24,
+            "mean_excess": -5.82,
+            "median_excess": -6.17,
+            "hit_rate": 8.3
           }
         },
         "3": {
@@ -590,16 +590,16 @@
         },
         "5": {
           "NIFTY500": {
-            "n": 59,
-            "mean_excess": -3.99,
-            "median_excess": -3.77,
-            "hit_rate": 6.8
+            "n": 60,
+            "mean_excess": -3.91,
+            "median_excess": -3.73,
+            "hit_rate": 8.3
           },
           "MIDSMALL400": {
-            "n": 59,
-            "mean_excess": -3.83,
+            "n": 60,
+            "mean_excess": -3.73,
             "median_excess": -4.2,
-            "hit_rate": 13.6
+            "hit_rate": 15.0
           }
         },
         "6": {
@@ -618,16 +618,16 @@
         },
         "7": {
           "NIFTY500": {
-            "n": 56,
-            "mean_excess": -1.33,
+            "n": 58,
+            "mean_excess": -1.21,
             "median_excess": -0.91,
-            "hit_rate": 41.1
+            "hit_rate": 41.4
           },
           "MIDSMALL400": {
-            "n": 56,
-            "mean_excess": -0.86,
+            "n": 58,
+            "mean_excess": -0.7,
             "median_excess": -0.81,
-            "hit_rate": 44.6
+            "hit_rate": 44.8
           }
         },
         "8": {
@@ -646,15 +646,15 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 124,
-            "mean_excess": -3.86,
-            "median_excess": -3.47,
+            "n": 128,
+            "mean_excess": -3.85,
+            "median_excess": -3.66,
             "hit_rate": 24.2
           },
           "MIDSMALL400": {
-            "n": 124,
-            "mean_excess": -3.45,
-            "median_excess": -3.48,
+            "n": 128,
+            "mean_excess": -3.41,
+            "median_excess": -3.21,
             "hit_rate": 25.0
           }
         }
@@ -676,16 +676,16 @@
         },
         "2": {
           "NIFTY500": {
-            "n": 22,
-            "mean_excess": -7.74,
-            "median_excess": -6.79,
-            "hit_rate": 4.5
+            "n": 23,
+            "mean_excess": -7.45,
+            "median_excess": -6.78,
+            "hit_rate": 4.3
           },
           "MIDSMALL400": {
-            "n": 22,
-            "mean_excess": -6.81,
+            "n": 23,
+            "mean_excess": -6.52,
             "median_excess": -6.96,
-            "hit_rate": 13.6
+            "hit_rate": 13.0
           }
         },
         "3": {
@@ -718,16 +718,16 @@
         },
         "5": {
           "NIFTY500": {
-            "n": 52,
-            "mean_excess": -5.1,
-            "median_excess": -5.3,
-            "hit_rate": 5.8
+            "n": 54,
+            "mean_excess": -5.04,
+            "median_excess": -5.07,
+            "hit_rate": 5.6
           },
           "MIDSMALL400": {
-            "n": 52,
-            "mean_excess": -4.25,
-            "median_excess": -4.46,
-            "hit_rate": 13.5
+            "n": 54,
+            "mean_excess": -4.18,
+            "median_excess": -4.29,
+            "hit_rate": 13.0
           }
         },
         "6": {
@@ -746,16 +746,16 @@
         },
         "7": {
           "NIFTY500": {
-            "n": 46,
-            "mean_excess": -2.37,
-            "median_excess": -4.52,
-            "hit_rate": 28.3
+            "n": 47,
+            "mean_excess": -2.34,
+            "median_excess": -4.44,
+            "hit_rate": 27.7
           },
           "MIDSMALL400": {
-            "n": 46,
-            "mean_excess": -1.37,
-            "median_excess": -2.47,
-            "hit_rate": 39.1
+            "n": 47,
+            "mean_excess": -1.35,
+            "median_excess": -2.18,
+            "hit_rate": 38.3
           }
         },
         "8": {
@@ -774,16 +774,16 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 109,
+            "n": 110,
             "mean_excess": -5.81,
             "median_excess": -5.88,
-            "hit_rate": 24.8
+            "hit_rate": 24.5
           },
           "MIDSMALL400": {
-            "n": 109,
-            "mean_excess": -4.73,
+            "n": 110,
+            "mean_excess": -4.72,
             "median_excess": -4.93,
-            "hit_rate": 24.8
+            "hit_rate": 24.5
           }
         }
       },
@@ -1048,16 +1048,16 @@
       "5": {
         "1": {
           "NIFTY500": {
-            "n": 27,
-            "mean_excess": -4.88,
+            "n": 28,
+            "mean_excess": -5.22,
             "median_excess": -5.87,
-            "hit_rate": 3.7
+            "hit_rate": 3.6
           },
           "MIDSMALL400": {
-            "n": 27,
-            "mean_excess": -4.62,
-            "median_excess": -5.49,
-            "hit_rate": 7.4
+            "n": 28,
+            "mean_excess": -4.89,
+            "median_excess": -5.61,
+            "hit_rate": 7.1
           }
         },
         "2": {
@@ -1132,16 +1132,16 @@
         },
         "7": {
           "NIFTY500": {
-            "n": 58,
-            "mean_excess": -1.27,
-            "median_excess": -0.89,
-            "hit_rate": 41.4
+            "n": 59,
+            "mean_excess": -1.3,
+            "median_excess": -0.91,
+            "hit_rate": 40.7
           },
           "MIDSMALL400": {
-            "n": 58,
-            "mean_excess": -0.74,
-            "median_excess": -0.4,
-            "hit_rate": 48.3
+            "n": 59,
+            "mean_excess": -0.75,
+            "median_excess": -0.65,
+            "hit_rate": 47.5
           }
         },
         "8": {
@@ -1160,32 +1160,32 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 114,
-            "mean_excess": -3.31,
-            "median_excess": -2.63,
-            "hit_rate": 28.1
+            "n": 115,
+            "mean_excess": -3.32,
+            "median_excess": -2.65,
+            "hit_rate": 27.8
           },
           "MIDSMALL400": {
-            "n": 114,
+            "n": 115,
             "mean_excess": -2.61,
-            "median_excess": -2.44,
-            "hit_rate": 29.8
+            "median_excess": -2.66,
+            "hit_rate": 29.6
           }
         }
       },
       "10": {
         "1": {
           "NIFTY500": {
-            "n": 26,
-            "mean_excess": -4.7,
+            "n": 27,
+            "mean_excess": -5.16,
             "median_excess": -4.8,
-            "hit_rate": 11.5
+            "hit_rate": 11.1
           },
           "MIDSMALL400": {
-            "n": 26,
-            "mean_excess": -4.31,
-            "median_excess": -4.14,
-            "hit_rate": 11.5
+            "n": 27,
+            "mean_excess": -4.73,
+            "median_excess": -4.21,
+            "hit_rate": 11.1
           }
         },
         "2": {
@@ -1260,16 +1260,16 @@
         },
         "7": {
           "NIFTY500": {
-            "n": 56,
-            "mean_excess": -2.52,
-            "median_excess": -3.09,
-            "hit_rate": 26.8
+            "n": 57,
+            "mean_excess": -2.5,
+            "median_excess": -3.03,
+            "hit_rate": 26.3
           },
           "MIDSMALL400": {
-            "n": 56,
-            "mean_excess": -1.39,
-            "median_excess": -2.47,
-            "hit_rate": 35.7
+            "n": 57,
+            "mean_excess": -1.37,
+            "median_excess": -2.18,
+            "hit_rate": 35.1
           }
         },
         "8": {
@@ -1288,16 +1288,16 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 105,
-            "mean_excess": -5.59,
-            "median_excess": -5.11,
-            "hit_rate": 21.0
+            "n": 106,
+            "mean_excess": -5.5,
+            "median_excess": -5.01,
+            "hit_rate": 21.7
           },
           "MIDSMALL400": {
-            "n": 105,
-            "mean_excess": -4.39,
-            "median_excess": -3.83,
-            "hit_rate": 27.6
+            "n": 106,
+            "mean_excess": -4.29,
+            "median_excess": -3.5,
+            "hit_rate": 28.3
           }
         }
       },
@@ -1544,16 +1544,16 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 68,
-            "mean_excess": -13.97,
-            "median_excess": -12.36,
-            "hit_rate": 8.8
+            "n": 69,
+            "mean_excess": -13.77,
+            "median_excess": -11.99,
+            "hit_rate": 10.1
           },
           "MIDSMALL400": {
-            "n": 68,
-            "mean_excess": -9.12,
-            "median_excess": -8.16,
-            "hit_rate": 16.2
+            "n": 69,
+            "mean_excess": -8.88,
+            "median_excess": -8.05,
+            "hit_rate": 17.4
           }
         }
       }
@@ -1674,16 +1674,16 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 98,
-            "mean_excess": -3.73,
+            "n": 99,
+            "mean_excess": -3.74,
             "median_excess": -3.19,
-            "hit_rate": 19.4
+            "hit_rate": 19.2
           },
           "MIDSMALL400": {
-            "n": 98,
-            "mean_excess": -2.99,
-            "median_excess": -2.93,
-            "hit_rate": 24.5
+            "n": 99,
+            "mean_excess": -3.0,
+            "median_excess": -2.96,
+            "hit_rate": 24.2
           }
         }
       },
@@ -1802,16 +1802,16 @@
         },
         "9": {
           "NIFTY500": {
-            "n": 89,
-            "mean_excess": -5.39,
+            "n": 91,
+            "mean_excess": -5.37,
             "median_excess": -5.75,
-            "hit_rate": 21.3
+            "hit_rate": 22.0
           },
           "MIDSMALL400": {
-            "n": 89,
-            "mean_excess": -4.03,
+            "n": 91,
+            "mean_excess": -4.02,
             "median_excess": -4.74,
-            "hit_rate": 28.1
+            "hit_rate": 28.6
           }
         }
       },
@@ -2121,16 +2121,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 27,
-              "mean_excess": -6.41,
+              "n": 29,
+              "mean_excess": -6.12,
               "median_excess": -6.04,
-              "hit_rate": 7.4
+              "hit_rate": 10.3
             },
             "MIDSMALL400": {
-              "n": 27,
-              "mean_excess": -5.79,
+              "n": 29,
+              "mean_excess": -5.45,
               "median_excess": -5.06,
-              "hit_rate": 7.4
+              "hit_rate": 10.3
             }
           }
         },
@@ -2179,16 +2179,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 10,
-              "mean_excess": -1.5,
+              "n": 12,
+              "mean_excess": -1.88,
               "median_excess": -2.37,
-              "hit_rate": 30.0
+              "hit_rate": 33.3
             },
             "MIDSMALL400": {
-              "n": 10,
-              "mean_excess": -0.94,
+              "n": 12,
+              "mean_excess": -1.18,
               "median_excess": -1.73,
-              "hit_rate": 30.0
+              "hit_rate": 33.3
             }
           }
         },
@@ -2339,16 +2339,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 34,
-              "mean_excess": -3.86,
-              "median_excess": -3.83,
-              "hit_rate": 26.5
+              "n": 35,
+              "mean_excess": -3.96,
+              "median_excess": -3.89,
+              "hit_rate": 25.7
             },
             "MIDSMALL400": {
-              "n": 34,
-              "mean_excess": -3.28,
-              "median_excess": -2.42,
-              "hit_rate": 32.4
+              "n": 35,
+              "mean_excess": -3.36,
+              "median_excess": -2.48,
+              "hit_rate": 31.4
             }
           }
         },
@@ -2397,16 +2397,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 17,
-              "mean_excess": -3.09,
+              "n": 19,
+              "mean_excess": -3.24,
               "median_excess": -3.17,
-              "hit_rate": 23.5
+              "hit_rate": 21.1
             },
             "MIDSMALL400": {
-              "n": 17,
-              "mean_excess": -2.43,
+              "n": 19,
+              "mean_excess": -2.51,
               "median_excess": -2.75,
-              "hit_rate": 29.4
+              "hit_rate": 26.3
             }
           }
         },
@@ -2571,16 +2571,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 14,
-              "mean_excess": -1.21,
-              "median_excess": 0.58,
-              "hit_rate": 57.1
+              "n": 15,
+              "mean_excess": -1.88,
+              "median_excess": 0.09,
+              "hit_rate": 53.3
             },
             "MIDSMALL400": {
-              "n": 14,
-              "mean_excess": -0.59,
-              "median_excess": 1.17,
-              "hit_rate": 57.1
+              "n": 15,
+              "mean_excess": -1.21,
+              "median_excess": 1.02,
+              "hit_rate": 53.3
             }
           }
         }
@@ -2631,15 +2631,15 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 12,
-              "mean_excess": -9.38,
-              "median_excess": -8.96,
+              "n": 13,
+              "mean_excess": -9.27,
+              "median_excess": -8.42,
               "hit_rate": 0.0
             },
             "MIDSMALL400": {
-              "n": 12,
-              "mean_excess": -7.67,
-              "median_excess": -7.08,
+              "n": 13,
+              "mean_excess": -7.62,
+              "median_excess": -6.93,
               "hit_rate": 0.0
             }
           }
@@ -2689,16 +2689,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 6,
-              "mean_excess": -3.26,
-              "median_excess": -7.73,
-              "hit_rate": 33.3
+              "n": 7,
+              "mean_excess": -2.95,
+              "median_excess": -5.97,
+              "hit_rate": 28.6
             },
             "MIDSMALL400": {
-              "n": 6,
-              "mean_excess": -1.44,
-              "median_excess": -5.83,
-              "hit_rate": 33.3
+              "n": 7,
+              "mean_excess": -1.25,
+              "median_excess": -4.09,
+              "hit_rate": 28.6
             }
           }
         },
@@ -2849,16 +2849,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 12,
-              "mean_excess": -2.41,
-              "median_excess": -4.23,
-              "hit_rate": 33.3
+              "n": 14,
+              "mean_excess": -3.13,
+              "median_excess": -4.79,
+              "hit_rate": 28.6
             },
             "MIDSMALL400": {
-              "n": 12,
-              "mean_excess": -0.86,
-              "median_excess": -2.39,
-              "hit_rate": 41.7
+              "n": 14,
+              "mean_excess": -1.66,
+              "median_excess": -3.42,
+              "hit_rate": 35.7
             }
           }
         },
@@ -3637,16 +3637,16 @@
           },
           "2026-10": {
             "NIFTY500": {
-              "n": 13,
-              "mean_excess": -16.73,
+              "n": 15,
+              "mean_excess": -17.74,
               "median_excess": -19.31,
-              "hit_rate": 7.7
+              "hit_rate": 6.7
             },
             "MIDSMALL400": {
-              "n": 13,
-              "mean_excess": -10.55,
+              "n": 15,
+              "mean_excess": -11.46,
               "median_excess": -13.67,
-              "hit_rate": 15.4
+              "hit_rate": 13.3
             }
           },
           "2026-11": {
@@ -4221,16 +4221,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 4,
-              "mean_excess": -4.86,
-              "median_excess": -3.48,
-              "hit_rate": 25.0
+              "n": 5,
+              "mean_excess": -3.21,
+              "median_excess": -0.49,
+              "hit_rate": 40.0
             },
             "MIDSMALL400": {
-              "n": 4,
-              "mean_excess": -4.43,
-              "median_excess": -3.22,
-              "hit_rate": 25.0
+              "n": 5,
+              "mean_excess": -2.58,
+              "median_excess": -0.93,
+              "hit_rate": 40.0
             }
           }
         },
@@ -4367,16 +4367,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 8,
-              "mean_excess": -4.23,
-              "median_excess": -6.57,
-              "hit_rate": 12.5
+              "n": 9,
+              "mean_excess": -3.65,
+              "median_excess": -5.98,
+              "hit_rate": 22.2
             },
             "MIDSMALL400": {
-              "n": 8,
-              "mean_excess": -3.79,
-              "median_excess": -5.64,
-              "hit_rate": 25.0
+              "n": 9,
+              "mean_excess": -3.16,
+              "median_excess": -5.06,
+              "hit_rate": 33.3
             }
           }
         },
@@ -4483,16 +4483,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 18,
-              "mean_excess": -1.39,
+              "n": 20,
+              "mean_excess": -1.02,
               "median_excess": -1.19,
-              "hit_rate": 38.9
+              "hit_rate": 40.0
             },
             "MIDSMALL400": {
-              "n": 18,
-              "mean_excess": -0.58,
+              "n": 20,
+              "mean_excess": -0.15,
               "median_excess": -0.81,
-              "hit_rate": 38.9
+              "hit_rate": 40.0
             }
           }
         },
@@ -4599,16 +4599,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 20,
-              "mean_excess": -2.65,
-              "median_excess": -2.47,
-              "hit_rate": 30.0
+              "n": 24,
+              "mean_excess": -2.81,
+              "median_excess": -3.09,
+              "hit_rate": 29.2
             },
             "MIDSMALL400": {
-              "n": 20,
-              "mean_excess": -1.97,
-              "median_excess": -2.11,
-              "hit_rate": 35.0
+              "n": 24,
+              "mean_excess": -2.01,
+              "median_excess": -2.38,
+              "hit_rate": 33.3
             }
           }
         }
@@ -4717,15 +4717,15 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 3,
-              "mean_excess": -10.39,
-              "median_excess": -9.49,
+              "n": 4,
+              "mean_excess": -8.07,
+              "median_excess": -8.13,
               "hit_rate": 0.0
             },
             "MIDSMALL400": {
-              "n": 3,
-              "mean_excess": -8.48,
-              "median_excess": -7.61,
+              "n": 4,
+              "mean_excess": -6.38,
+              "median_excess": -6.24,
               "hit_rate": 0.0
             }
           }
@@ -4863,14 +4863,14 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 1,
-              "mean_excess": -2.85,
+              "n": 3,
+              "mean_excess": -3.14,
               "median_excess": -2.85,
               "hit_rate": 0.0
             },
             "MIDSMALL400": {
-              "n": 1,
-              "mean_excess": -1.4,
+              "n": 3,
+              "mean_excess": -1.99,
               "median_excess": -1.4,
               "hit_rate": 0.0
             }
@@ -4979,16 +4979,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 9,
-              "mean_excess": -2.39,
-              "median_excess": -2.64,
-              "hit_rate": 22.2
+              "n": 10,
+              "mean_excess": -2.28,
+              "median_excess": -2.0,
+              "hit_rate": 20.0
             },
             "MIDSMALL400": {
-              "n": 9,
-              "mean_excess": -0.82,
-              "median_excess": -0.72,
-              "hit_rate": 44.4
+              "n": 10,
+              "mean_excess": -0.77,
+              "median_excess": -0.53,
+              "hit_rate": 40.0
             }
           }
         },
@@ -5095,16 +5095,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 5,
-              "mean_excess": -6.39,
-              "median_excess": -4.78,
-              "hit_rate": 20.0
+              "n": 6,
+              "mean_excess": -6.23,
+              "median_excess": -5.12,
+              "hit_rate": 16.7
             },
             "MIDSMALL400": {
-              "n": 5,
-              "mean_excess": -4.49,
-              "median_excess": -2.86,
-              "hit_rate": 40.0
+              "n": 6,
+              "mean_excess": -4.48,
+              "median_excess": -3.66,
+              "hit_rate": 33.3
             }
           }
         }
@@ -6135,15 +6135,15 @@
           },
           "2026-10": {
             "NIFTY500": {
-              "n": 6,
-              "mean_excess": -6.7,
-              "median_excess": -6.3,
+              "n": 7,
+              "mean_excess": -7.79,
+              "median_excess": -6.39,
               "hit_rate": 0.0
             },
             "MIDSMALL400": {
-              "n": 6,
-              "mean_excess": -5.73,
-              "median_excess": -5.61,
+              "n": 7,
+              "mean_excess": -6.67,
+              "median_excess": -5.73,
               "hit_rate": 0.0
             }
           }
@@ -6385,16 +6385,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 12,
-              "mean_excess": -1.66,
-              "median_excess": -1.57,
-              "hit_rate": 33.3
+              "n": 13,
+              "mean_excess": -1.76,
+              "median_excess": -2.19,
+              "hit_rate": 30.8
             },
             "MIDSMALL400": {
-              "n": 12,
-              "mean_excess": -1.03,
-              "median_excess": -0.81,
-              "hit_rate": 33.3
+              "n": 13,
+              "mean_excess": -1.07,
+              "median_excess": -0.83,
+              "hit_rate": 30.8
             }
           }
         },
@@ -6487,16 +6487,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 15,
-              "mean_excess": -2.96,
-              "median_excess": -3.13,
-              "hit_rate": 33.3
+              "n": 16,
+              "mean_excess": -3.04,
+              "median_excess": -3.55,
+              "hit_rate": 31.2
             },
             "MIDSMALL400": {
-              "n": 15,
-              "mean_excess": -2.17,
-              "median_excess": -3.44,
-              "hit_rate": 33.3
+              "n": 16,
+              "mean_excess": -2.21,
+              "median_excess": -3.16,
+              "hit_rate": 31.2
             }
           }
         }
@@ -6533,15 +6533,15 @@
           },
           "2026-10": {
             "NIFTY500": {
-              "n": 5,
-              "mean_excess": -6.98,
-              "median_excess": -6.92,
+              "n": 6,
+              "mean_excess": -8.67,
+              "median_excess": -7.34,
               "hit_rate": 0.0
             },
             "MIDSMALL400": {
-              "n": 5,
-              "mean_excess": -4.64,
-              "median_excess": -4.65,
+              "n": 6,
+              "mean_excess": -6.45,
+              "median_excess": -4.88,
               "hit_rate": 0.0
             }
           }
@@ -6783,16 +6783,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 11,
-              "mean_excess": -4.57,
-              "median_excess": -5.62,
-              "hit_rate": 18.2
+              "n": 12,
+              "mean_excess": -4.3,
+              "median_excess": -4.21,
+              "hit_rate": 16.7
             },
             "MIDSMALL400": {
-              "n": 11,
-              "mean_excess": -2.91,
-              "median_excess": -3.74,
-              "hit_rate": 27.3
+              "n": 12,
+              "mean_excess": -2.69,
+              "median_excess": -2.54,
+              "hit_rate": 25.0
             }
           }
         },
@@ -6885,16 +6885,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 6,
-              "mean_excess": -6.65,
-              "median_excess": -5.68,
-              "hit_rate": 16.7
+              "n": 7,
+              "mean_excess": -5.06,
+              "median_excess": -5.61,
+              "hit_rate": 28.6
             },
             "MIDSMALL400": {
-              "n": 6,
-              "mean_excess": -4.89,
-              "median_excess": -3.99,
-              "hit_rate": 16.7
+              "n": 7,
+              "mean_excess": -3.41,
+              "median_excess": -3.83,
+              "hit_rate": 28.6
             }
           }
         }
@@ -7667,16 +7667,16 @@
           },
           "2026-10": {
             "NIFTY500": {
-              "n": 9,
-              "mean_excess": -26.09,
-              "median_excess": -33.48,
-              "hit_rate": 11.1
+              "n": 10,
+              "mean_excess": -23.47,
+              "median_excess": -30.27,
+              "hit_rate": 20.0
             },
             "MIDSMALL400": {
-              "n": 9,
-              "mean_excess": -19.7,
-              "median_excess": -27.51,
-              "hit_rate": 11.1
+              "n": 10,
+              "mean_excess": -17.02,
+              "median_excess": -24.45,
+              "hit_rate": 20.0
             }
           },
           "2026-11": {
@@ -8053,16 +8053,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 11,
-              "mean_excess": -3.63,
-              "median_excess": -3.01,
-              "hit_rate": 9.1
+              "n": 12,
+              "mean_excess": -3.74,
+              "median_excess": -3.07,
+              "hit_rate": 8.3
             },
             "MIDSMALL400": {
-              "n": 11,
-              "mean_excess": -3.26,
-              "median_excess": -2.76,
-              "hit_rate": 18.2
+              "n": 12,
+              "mean_excess": -3.28,
+              "median_excess": -2.86,
+              "hit_rate": 16.7
             }
           }
         }
@@ -8423,16 +8423,16 @@
           },
           "2026-11": {
             "NIFTY500": {
-              "n": 5,
-              "mean_excess": -5.89,
+              "n": 7,
+              "mean_excess": -5.53,
               "median_excess": -5.75,
-              "hit_rate": 20.0
+              "hit_rate": 28.6
             },
             "MIDSMALL400": {
-              "n": 5,
-              "mean_excess": -4.49,
+              "n": 7,
+              "mean_excess": -4.24,
               "median_excess": -3.83,
-              "hit_rate": 20.0
+              "hit_rate": 28.6
             }
           }
         }
