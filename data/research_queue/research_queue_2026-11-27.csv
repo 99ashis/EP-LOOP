@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,ANCHOR_DATE,ANCHOR_CLOSE,SESSIONS_SINCE_ANCHOR,CLOSE,PCT_MOVE_VS_PREV,VOLUME_MULTIPLE
+BEML,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-18,2135.0,46,2346.1,14.99,29.131720342941474
+HUHTAMAKI,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-28,229.57,20,223.68,1.56,0.2233379852879813
+EPIGRAL,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,951.5,17,923.45,1.24,0.5465196548503591
+GMDCLTD,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-04,469.2,15,466.0,2.28,1.4630850796587043
+SIYSIL,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-05,512.0,14,532.55,2.79,1.3101996479168048
+TARC,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-05,125.18,14,121.94,1.14,0.3407941409563623
+KALYANKJIL,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-11,663.75,11,659.5,3.08,1.0581526091452533
+JARO,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-12,402.2,10,395.15,1.55,0.14356100392503732
+URBANCO,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-18,172.73,6,174.92,2.46,1.6527330349283718
+JLHL,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-20,317.4,4,345.3,15.87,8.125456896199731
+DHAMPURSUG,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-26,180.01,2,195.46,8.58,9.389169596375025
+SAFARI,10D window resolved to Sustained x3+ — 3rd+ Sustained occurrence confirmed within 10D of the anchor,SUSTAINED_EP,2026-11-17,1402.4,,,,
