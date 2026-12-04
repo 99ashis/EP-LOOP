@@ -1,0 +1,6 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,ANCHOR_DATE,ANCHOR_CLOSE,SESSIONS_SINCE_ANCHOR,CLOSE,PCT_MOVE_VS_PREV,VOLUME_MULTIPLE
+STUDDS,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-21 00:00:00,430.5,48,461.5,8.33,17.28827941962674
+VRLLOG,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-03 00:00:00,295.45,19,335.65,1.02,0.8506672885661065
+KSHINTL,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-05 00:00:00,1079.15,17,1107.9,8.62,37.44690515006105
+PARAGMILK,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-05 00:00:00,323.75,17,357.3,5.57,2.6302846727114324
+INDOCO,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-18 00:00:00,242.01,9,244.97,6.64,7.1014600225441535
