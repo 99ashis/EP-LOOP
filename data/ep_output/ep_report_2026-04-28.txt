@@ -1,0 +1,79 @@
+EP DAILY ALERT — 28-Apr-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+AGI             +19.1%  28-Apr-26        -       -  Y/Y/-
+EMIL            +11.1%  28-Apr-26        -       -  Y/Y/-
+BBOX            +10.4%  28-Apr-26        -       -  Y/Y/-
+PIRAMALFIN       +9.0%  28-Apr-26        -       -  Y/Y/-
+UNIMECH          +8.4%  28-Apr-26        -       -  Y/Y/-
+RRKABEL          +6.7%  28-Apr-26        -       -  Y/Y/-
+JAINREC          +6.6%  28-Apr-26        -       -  N/Y/-
+INTELLECT        +6.4%  28-Apr-26        -       -  Y/Y/-
+PTC              +5.4%  28-Apr-26        -       -  Y/Y/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+COHANCE         +14.2%  10-Apr-26      3       -       -  Y/Y/-
+TATACHEM        +11.1%  02-Apr-26      4       -       -  Y/Y/-
+WALCHANNAG       +8.4%  22-Apr-26      2       -       -  Y/Y/-
+EPACK            +7.9%  27-Apr-26      1       -       -  Y/Y/-
+CHENNPETRO       +7.5%  16-Mar-26      6       -       -  N/Y/-
+INFOBEAN         +7.5%  10-Apr-26      2       -       -  Y/N/-
+IMFA             +7.2%  16-Apr-26      1       -       -  Y/Y/-
+RKFORGE          +6.9%  21-Apr-26      2       -       -  Y/Y/-
+KNRCON           +6.8%  01-Apr-26      2       -       -  Y/N/-
+FABTECH          +6.4%  27-Mar-26      1       -       -  Y/Y/-
+TMB              +5.9%  27-Apr-26      1       -       -  Y/Y/-
+HINDOILEXP       +5.7%  07-Apr-26      2       -       -  Y/Y/-
+KIRLPNU          +5.3%  20-Apr-26      2       -       -  Y/Y/-
+IRMENERGY        +4.9%  22-Apr-26      3       -       -  Y/Y/-
+SCI              +4.4%  16-Apr-26      2       -       -  Y/Y/-
+ASHAPURMIN       +4.2%  16-Apr-26      2       -       -  Y/Y/-
+BAJAJCON         +3.9%  10-Apr-26      3       -       -  Y/Y/-
+OLECTRA          +3.9%  18-Mar-26      6       -       -  Y/Y/-
+EIEL             +3.5%  01-Apr-26      4       -       -  Y/Y/-
+SHARDACROP       +3.4%  07-Apr-26      4       -       -  Y/Y/-
+GUJTHEM          +3.4%  24-Apr-26      1       -       -  Y/Y/-
+IDEAFORGE        +3.1%  22-Apr-26      2       -       -  Y/Y/-
+JSFB             +3.0%  21-Apr-26      4       -       -  Y/Y/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+ABREL            +2.9%  10-Apr-26      2     +11.0%
+ATGL             +2.9%  11-Mar-26      5     +15.3%
+WAAREEENER       +2.8%  18-Mar-26      5      +8.4%
+ROSSTECH         +2.8%  10-Apr-26      2     +11.3%
+SHAILY           +2.8%  23-Apr-26      1     +13.9%
+JBMA             +2.6%  18-Mar-26      5     +10.3%
+ADANIPOWER       +2.4%  12-Mar-26     12     +49.8%
+MOIL             +2.4%  17-Mar-26      6     +11.5%
+PRECAM           +2.4%  09-Apr-26      2     +15.4%
+GROWW            +2.4%  15-Apr-26      2      +5.5%
+RAMRAT           +2.3%  17-Apr-26      1     +12.0%
+CARBORUNIV       +2.3%  02-Apr-26      2     +13.4%
+GMDCLTD          +2.3%  20-Mar-26      6     +24.1%
+OFSS             +2.2%  23-Apr-26      2      +8.9%
+SUDARSCHEM       +2.1%  16-Apr-26      2      +2.8%
+ITI              +1.9%  09-Apr-26      1      +2.7%
+CESC             +1.7%  20-Apr-26      1      +6.6%
+PCBL             +1.7%  25-Mar-26      3      +9.9%
+GUJGASLTD        +1.7%  17-Apr-26      4      +7.3%
+ADANIGREEN       +1.6%  08-Apr-26      6     +21.4%
+CUB              +1.6%  16-Mar-26      5     +13.7%
+TATAINVEST       +1.6%  13-Apr-26      4      +1.7%
+NESTLEIND        +1.6%  21-Apr-26      3      +4.4%
+APOLLO           +1.6%  09-Apr-26      6     +31.6%
+DRREDDY          +1.5%  23-Apr-26      2      +1.8%
+KIOCL            +1.4%  20-Mar-26      3     +19.4%
+NLCINDIA         +1.4%  12-Mar-26      6     +19.9%
+AETHER           +1.4%  20-Mar-26      2      +1.3%
+WELCORP          +1.1%  23-Apr-26      1      +1.9%
+EXIDEIND         +1.1%  22-Apr-26      1      +0.5%

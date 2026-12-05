@@ -1,0 +1,6 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+HUHTAMAKI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-21,264.19,1,291.98,10.52
+LOTUSDEV,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-21,148.16,1,162.7,9.81
+BLUESTONE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-21,728.65,1,776.05,6.51
+SHAREINDIA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-07,164.91,11,190.73,2.61
+DPABHUSHAN,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-07-08,1076.05,,,

@@ -1,74 +1,137 @@
 ---
+title: EP Loop — Methodology (v2)
 ---
-# EP-LOOP Methodology — Plain-English One-Pager
 
-Oct 2, 2026 · @Ashis
+# EP Loop — Methodology (v2)
 
-This explains, in plain words, how EP-LOOP decides a stock is doing something unusual and how it checks whether that was worth paying attention to.
+EP Loop scans every NSE equity (EQ series) after each trading day, using
+NSE's official bhavcopy, and tracks **Episodic Pivots** — big price moves on
+unusually heavy volume — and what happens after them.
 
-See it live: [EP Loop — Daily Episodic Pivots](https://99ashis.github.io/EP-LOOP/)
+This is version 2 of the rules (agreed 5 Dec 2026). It replaces version 1
+in full.
 
-## 1. What is an Episodic Pivot (EP)?
+## 1. NEW EP — what triggers it
 
-Most of the time, a business sits at a steady state — earnings growing at a predictable pace, the balance sheet unchanged, the addressable market about the same size as last quarter. The stock price reflects that steady state too.
+A stock with no live NEW EP fires a **NEW EP** when **all five** hold on
+the same day:
 
-An **Episodic Pivot** is a day when a stock's price jumps by a lot more than normal, on unusually heavy trading — a signal that the market may be pricing in a possible change to that steady state: an inflection in earnings trajectory, a shift in the balance sheet or leverage profile, or a change in the size of the addressable market (TAM). We call that day the stock's **anchor** — the moment the business may be starting to gain momentum instead of just sitting still.
+| # | Condition | Rule |
+|---|---|---|
+| 1 | Price move | Close ≥ **+4%** vs the previous close |
+| 2 | Volume | ≥ **5×** the **median** volume of the previous 50 sessions |
+| 3 | Close strength | Close in the **top 60%** of the day's high–low range |
+| 4 | Liquidity | Traded value that day > **₹50 crore** |
+| 5 | Minimum price | Close > **₹100** |
 
-## 2. The anchor — the starting line
+The NEW EP becomes the stock's **anchor**:
+* **Anchor price** = the NEW EP close (never re-based).
+* **Floor** = the pre-anchor close (the close on the session before the NEW EP).
 
-The day a stock "wakes up" becomes its **anchor** — like the starting line of a race. Its closing price that day is the anchor price.
+## 2. What ends a NEW EP
 
-Everything after that is measured as time-since-the-starting-line: 5 days later, 10 days later, 15 days later, 20 days later. We're always asking: *compared to the anchor, how is this stock doing now?*
+Whichever comes first:
 
-## 3. Persistent EP vs. Sustained EP
+| Exit | Rule |
+|---|---|
+| **Failed** | Any session **closes below the pre-anchor close** |
+| **Expired** | **50 sessions** pass with **no Persistent EP**. The count **restarts at every Persistent EP** |
 
-Both describe a stock that keeps showing momentum after the anchor day — evidence that the move isn't a one-day fluke, but in different patterns:
+Once a NEW EP ends, the stock can fire a fresh NEW EP straight away. While
+it is live, it cannot. Failed and Expired are recorded but not shown on
+the site.
 
-- **Persistent EP** — the stock re-confirms the move again, in a separate later episode, with a quieter stretch in between. The market keeps getting fresh reasons to re-price the business.
-- **Sustained EP** — the stock's strength just continues, day after day, without a break. The momentum doesn't let up long enough to even look like separate episodes.
+## 3. Persistent EP
 
-Simple way to remember it: **Persistent = the signal keeps recurring. Sustained = the signal never really stops.**
+Only while the stock's NEW EP is live. All must hold:
 
-## 4. The 9 buckets — where a stock lands
+| Condition | Rule |
+|---|---|
+| Price move | Close ≥ **+3%** vs the previous close |
+| Price level | Close > the **NEW EP close** |
+| Volume | No check |
+| Liquidity | Traded value that day > **₹20 crore** |
 
-At the end of each time window, every stock gets sorted into exactly one of 9 buckets, based on what it actually did:
+A move that meets the full NEW EP rules while the stock is already
+anchored also counts as a Persistent EP (shown as *NEW-EP strength*).
+Persistent EPs can fire on any number of days, consecutive days included,
+and are counted 1, 2, 3 … against their NEW EP. **Each one restarts the
+50-session count.**
 
-| # | Bucket | In plain words |
-| --- | --- | --- |
-| 1 | Pure New | Woke up once. Nothing more happened. |
-| 2 | Persistent ×1 | Woke up again, one more time. |
-| 3 | Persistent ×2 | Woke up again, two more times. |
-| 4 | Persistent ×3+ | Woke up again, three or more times. |
-| 5 | Sustained ×1 | Stayed strong continuously, for one stretch. |
-| 6 | Sustained ×2 | Stayed strong continuously, in two separate stretches. |
-| 7 | Sustained ×3+ | Stayed strong continuously, in three or more stretches. |
-| 8 | Fizzle | Lost the burst — went quiet or reversed. |
-| 9 | Mixed | A bit of everything above, overlapping. |
+## 4. Sustained EP
 
-The buckets that matter most are **3, 4, and 7** — Persistent ×2, Persistent ×3+, and Sustained ×3+. These are where the price behavior is most convincing, and that's exactly why they're what triggers the fundamental research check (Stage 2).
+Only while the stock's NEW EP is live. All must hold:
 
-## 5. What "excess return" means
+| Condition | Rule |
+|---|---|
+| Daily move | Close ≥ **+1%** and < **+3%** vs the previous close |
+| Price level | Close > the **NEW EP close** |
+| Volume | No check |
+| Liquidity | Traded value that day > **₹10 crore** |
 
-It's not just "did the stock go up" — it's "did the stock do **better than the overall market** over the same days."
+Sustained EPs are counted 1, 2, 3 … against their NEW EP. They **do not**
+restart the 50-session count.
 
-- Stock goes up 5%, but the market also goes up 5% → **0% excess**. No real edge — it just moved with everyone else.
-- Stock goes up 10%, market only goes up 2% → **+8% excess**. That's genuine outperformance.
+## 5. Tags
 
-We compare every stock against two markets — Nifty 500 (the broad market) and NIFTY MIDSML 400 (mid and small caps, since that's where most of these pivots happen) — so we're not fooling ourselves during a month when everything goes up anyway.
+On every **NEW EP** and **Persistent EP**, calculated fresh each time:
 
-## 6. The four windows, and checking back later
+| Tag | Definition |
+|---|---|
+| **Results** | Results announced within **±3 trading sessions** of the EP, with the offset (negative = results still to come). Results filed after 15:30 count from the next session. |
+| **RS30 / RS60 vs Nifty 500** | Stock's 30 / 60-session return minus Nifty 500's over the same sessions (% points), as of the **day before** the EP |
+| **20 / 50 / 100 DMA** | Close above (▲) or below (▼) each simple moving average, as of the **day before** the EP |
 
-We don't just look once — we set up the race (the anchor) using four different window lengths — **5, 10, 15, and 20 trading days** — run independently on the same stock. Each window gets its own bucket.
+Sustained EPs carry a lighter set: count, sessions since the NEW EP, and %
+above the NEW EP close.
 
-Then, however the stock landed in that window's bucket, we check back at fixed later points — **5, 10, 20, and 30 trading sessions after the window's own anchor** — to see what actually happened to the price, and score the excess return each time.
+## 6. Site tabs
 
-Here's a real, live example — **WELCORP**, which landed in the **5-day window, Persistent ×2** bucket on 27 Aug 2026:
+* **Calendar** — each day's NEW, Persistent and Sustained EPs with tags.
+* **Active EPs** — pick a day to see every NEW EP still live at that
+  close: Persistent and Sustained counts, sessions since the NEW EP, %
+  vs the NEW EP close, sessions left before Expired, and RS30 / RS60 / DMA
+  both at the NEW EP and on that day.
+* **RS Leaders** — pick a day to see every stock with close > ₹100,
+  **RS30 or RS60 vs Nifty 500 above +20%**, and 50-day average traded
+  value above ₹30 crore. A dot marks stocks with an active EP.
+* **Track Record** — see below.
+* **Audit** — every NEW EP a stock has had, with the numbers behind it.
 
-| Checked back at | WELCORP's move | vs Nifty 500 | vs NIFTY MIDSML 400 |
-| --- | --- | --- | --- |
-| 5 sessions later | +9.80% | +10.77% excess | +10.58% excess |
-| 10 sessions later | +15.43% | +17.68% excess | +17.12% excess |
-| 20 sessions later | +17.73% | +21.47% excess | +21.24% excess |
-| 30 sessions later | Pending | Pending | Pending |
+## 7. Track Record
 
-Nothing here is backfitted — each of these numbers was scored *after* the fact, on a schedule set before we knew the outcome. That's what "forward-tested, not backtested" means in practice.
+For each NEW EP and each window of **5, 10, 15 and 20 sessions** after it,
+the NEW EP is put in one group:
+
+| Group | Meaning |
+|---|---|
+| NEW only | No Persistent EP inside the window |
+| Persistent ×1 / ×2 / ×3+ | 1, 2, or 3 or more Persistent EPs inside the window |
+| Failed in window | Closed below the pre-anchor close inside the window |
+
+Returns are measured at **+5, +10, +20 and +30 sessions from the end of
+the window** — the first day the group is actually known — so there is no
+look-ahead. Excess return = stock return − benchmark return (Nifty 500 and
+NIFTY MIDSML 400) over the same sessions. Sustained EPs can occur inside
+any group; they don't define one.
+
+## 8. Data handling
+
+* **Prices:** NSE CM-UDiFF bhavcopy, EQ series. The raw daily files in
+  `data/raw_bhavcopy/` are the permanent archive; everything else is
+  rebuilt from them.
+* **Corporate actions:** splits, bonuses and rights are detected from
+  NSE's own previous-close field, and earlier prices are back-adjusted, so
+  RS, DMAs and returns aren't distorted. Day-of rules (the +4% move, ₹100
+  floor, traded value) use the raw prices.
+* **Missing days:** the daily run processes every trading session since
+  the last one it finished, using NSE's holiday list
+  (`data/nse_holidays.csv`). A day NSE hasn't published yet is retried by
+  the next run instead of being skipped. Update the holiday list each
+  December for the following year.
+* **Index history** starts on 20 Aug 2026. RS tags and excess returns
+  before mid-November 2026 fill in once the index history is backfilled
+  (Actions → *Rebuild history (v2)*).
+* **Results dates** come from NSE's board-meeting calendar and filed
+  results, collected daily from December 2026 (plus dates carried over from
+  v1's October–November tags).

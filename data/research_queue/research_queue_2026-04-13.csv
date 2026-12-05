@@ -1,0 +1,14 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+NIACL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,155.71,1,171.67,10.25
+INOXINDIA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,1305.1,1,1411.6,8.16
+ACMESOLAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-27,269.41,9,284.05,5.73
+AEQUS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,143.97,1,151.28,5.08
+NLCINDIA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-12,265.25,19,271.8,1.72
+EPL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,215.23,7,236.76,1.18
+DMART,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,4271.1,7,4448.0,1.08
+DEEPINDS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-20,409.75,13,461.8,1.03
+LUXIND,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-06,1081.8,,,
+BLISSGVS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-25,224.08,,,
+CPPLUS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-25,1809.4,,,
+RPSGVENT,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-03-25,720.9,,,
+SPARC,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-25,131.45,,,

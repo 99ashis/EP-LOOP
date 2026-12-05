@@ -1,105 +1,151 @@
 """
-Storage layer for the OPERATIONAL price window used by daily EP detection.
+Price panel built from the raw bhavcopy archive (data/raw_bhavcopy/).
 
-Design: ONE consolidated Parquet file (all symbols, trailing
-`config.ROLLING_WINDOW_TRADING_DAYS` trading days) rather than one file per
-symbol. Reasons:
+v1 kept a 100-session rolling parquet in git, rewritten every day. v2 reads
+the archive directly — it's already committed, append-only, and the single
+source of truth — and keeps only a local, git-ignored parse cache.
 
-  * EP detection is a cross-sectional scan (every symbol, every day) — bulk
-    reads of one file beat 2,500 individual file reads.
-  * The detector only ever needs a ~45-trading-day trailing baseline
-    (20-day avg volume, 14-day ATR + margin). Storing unbounded per-symbol
-    history to answer a 45-day question was solving a problem this loop
-    doesn't have.
-  * Bounded file size -> bounded git growth, if you commit this to the repo.
-
-Permanent, unbounded history lives separately in data/raw_bhavcopy/ (one
-immutable file per trading day, append-only — the actual long-term archive).
-This module is deliberately NOT that archive; it's a fast operational cache
-that forgets anything older than the window.
+The panel is "wide": one row per trading session, one column per symbol.
+Closes, highs, lows and volumes are also provided back-adjusted for
+corporate actions (splits, bonuses, rights), detected from NSE's own
+PREV_CLOSE: when a day's PREV_CLOSE differs from the previous session's
+CLOSE by more than config.CORP_ACTION_ADJUST_THRESHOLD, every earlier price
+is scaled by that ratio (and volume by its inverse). Day-of rules (the +4%
+move, Rs 100 floor, traded value) always use the raw, unadjusted figures.
 """
 from __future__ import annotations
 
 import logging
+from dataclasses import dataclass, field
+from datetime import date
 
+import numpy as np
 import pandas as pd
 
 from src import config
+from src.data import calendar
+from src.data.bhavcopy_downloader import PRICE_COLUMNS, parse_raw_bhavcopy, raw_path
 
 logger = logging.getLogger(__name__)
 
-PRICE_COLUMNS = ["SYMBOL", "DATE", "OPEN", "HIGH", "LOW", "CLOSE", "PREV_CLOSE", "VOLUME", "TURNOVER"]
+
+@dataclass
+class Panel:
+    sessions: list[pd.Timestamp]
+    close: pd.DataFrame
+    open: pd.DataFrame
+    high: pd.DataFrame
+    low: pd.DataFrame
+    prev_close: pd.DataFrame
+    volume: pd.DataFrame
+    turnover: pd.DataFrame
+    ca_factor: pd.DataFrame          # per-day corporate-action ratio (1.0 = none)
+    adj_close: pd.DataFrame
+    adj_high: pd.DataFrame
+    adj_low: pd.DataFrame
+    adj_volume: pd.DataFrame
+    pos: dict = field(default_factory=dict)  # Timestamp -> row position
+
+    def __post_init__(self):
+        self.pos = {d: i for i, d in enumerate(self.sessions)}
 
 
-def load_rolling_window() -> pd.DataFrame:
-    if not config.PRICE_ROLLING_WINDOW_PATH.exists():
-        return pd.DataFrame(columns=PRICE_COLUMNS)
-    return pd.read_parquet(config.PRICE_ROLLING_WINDOW_PATH)
+def _load_long(dates: list[date]) -> pd.DataFrame:
+    """Parsed EQ rows for the given dates, using the local parse cache."""
+    cache = pd.DataFrame(columns=PRICE_COLUMNS)
+    if config.PRICE_PANEL_CACHE_PATH.exists():
+        try:
+            cache = pd.read_parquet(config.PRICE_PANEL_CACHE_PATH)
+        except Exception:  # noqa: BLE001 — a corrupt cache is just rebuilt
+            cache = pd.DataFrame(columns=PRICE_COLUMNS)
+    cached_dates = set(pd.to_datetime(cache["DATE"]).dt.date) if not cache.empty else set()
+    missing = [d for d in dates if d not in cached_dates and raw_path(d).exists()]
+    if missing:
+        parts = [parse_raw_bhavcopy(raw_path(d), d) for d in missing]
+        cache = pd.concat([cache] + parts, ignore_index=True) if not cache.empty else pd.concat(parts, ignore_index=True)
+        cache = cache.drop_duplicates(subset=["SYMBOL", "DATE"], keep="last")
+        try:
+            config.PRICE_DIR.mkdir(parents=True, exist_ok=True)
+            cache.to_parquet(config.PRICE_PANEL_CACHE_PATH, index=False)
+        except Exception:  # noqa: BLE001 — cache is optional
+            logger.warning("Could not write price cache; continuing without it.")
+    wanted = pd.to_datetime(pd.Series(dates))
+    return cache[pd.to_datetime(cache["DATE"]).isin(wanted)]
 
 
-def _trim_to_window(df: pd.DataFrame) -> pd.DataFrame:
-    """Keep only the most recent N unique trading dates present in the data.
-    Date-based (not row-count-based) so it trims correctly even for symbols
-    with gaps (halts, late listings, etc.)."""
-    if df.empty:
-        return df
-    recent_dates = pd.Series(df["DATE"].unique()).sort_values().tail(config.ROLLING_WINDOW_TRADING_DAYS)
-    return df[df["DATE"].isin(recent_dates)]
+def build_panel(end_date: date | None = None, sessions: int | None = config.PANEL_SESSIONS) -> Panel:
+    """Panel of the last `sessions` archived sessions up to and including
+    `end_date` (default: latest archived session). sessions=None loads the
+    whole archive."""
+    all_sessions = calendar.archived_sessions()
+    if end_date is not None:
+        all_sessions = [d for d in all_sessions if d <= end_date]
+    if sessions is not None:
+        all_sessions = all_sessions[-sessions:]
+    if not all_sessions:
+        raise RuntimeError("No raw bhavcopy files found in the archive.")
 
+    long = _load_long(all_sessions)
+    long = long.copy()
+    long["DATE"] = pd.to_datetime(long["DATE"])
+    idx = pd.DatetimeIndex(pd.to_datetime(all_sessions))
 
-def append_daily_bhavcopy(daily_df: pd.DataFrame) -> int:
-    """
-    Merge one day's bhavcopy into the rolling window, then trim back down to
-    the configured window size. Idempotent: re-running for a date already
-    present replaces that date's rows rather than duplicating them.
-    Returns the number of symbols present in today's update.
-    """
-    if daily_df.empty:
-        return 0
+    def wide(col: str) -> pd.DataFrame:
+        w = long.pivot_table(index="DATE", columns="SYMBOL", values=col, aggfunc="last")
+        return w.reindex(idx).astype(float)
 
-    new_rows = daily_df[[c for c in PRICE_COLUMNS if c in daily_df.columns]].copy()
+    close = wide("CLOSE")
+    cols = close.columns
+    frames = {c: wide(c).reindex(columns=cols) for c in ["OPEN", "HIGH", "LOW", "PREV_CLOSE", "VOLUME", "TURNOVER"]}
 
-    existing = load_rolling_window()
-    combined = pd.concat([existing, new_rows], ignore_index=True)
-    combined = combined.drop_duplicates(subset=["SYMBOL", "DATE"], keep="last")
-    combined = combined.sort_values(["SYMBOL", "DATE"]).reset_index(drop=True)
-    combined = _trim_to_window(combined)
+    # --- corporate-action factors from NSE's own PREV_CLOSE ---
+    last_close = close.ffill().shift(1)
+    ratio = frames["PREV_CLOSE"] / last_close
+    dev = (ratio - 1).abs()
+    # A session missing from the archive (e.g. a Sunday special session, or
+    # a day the daily run never fetched) makes PREV_CLOSE differ from our
+    # previous close for most stocks at once. On such dates only a split /
+    # bonus-sized jump counts as a corporate action.
+    share_off = (dev > config.CORP_ACTION_ADJUST_THRESHOLD).sum(axis=1) / ratio.notna().sum(axis=1).clip(lower=1)
+    gap_day = share_off > config.CORP_ACTION_GAP_DAY_SHARE
+    strict = (ratio < config.CORP_ACTION_GAP_MIN_RATIO) | (ratio > config.CORP_ACTION_GAP_MAX_RATIO)
+    # Same for a stock that didn't trade (in EQ) on the previous session —
+    # e.g. moving back from the BE series — its last close is stale.
+    traded_prev = close.shift(1).notna()
+    normal = (dev > config.CORP_ACTION_ADJUST_THRESHOLD) & traded_prev & ~gap_day.values[:, None]
+    is_ca = normal | (strict & (gap_day.values[:, None] | ~traded_prev))
+    factor = ratio.where(is_ca & ratio.notna() & (ratio > 0), 1.0)
+    # multiplier for row t = product of factors strictly after t
+    rev = factor.iloc[::-1]
+    mult = rev.cumprod().iloc[::-1].shift(-1).fillna(1.0)
 
-    config.PRICE_DIR.mkdir(parents=True, exist_ok=True)
-    combined.to_parquet(config.PRICE_ROLLING_WINDOW_PATH, index=False)
-
-    logger.info(
-        "Rolling window updated: %d symbols today, %d total rows, %d unique dates in window.",
-        new_rows["SYMBOL"].nunique(), len(combined), combined["DATE"].nunique(),
+    return Panel(
+        sessions=list(idx),
+        close=close,
+        open=frames["OPEN"],
+        high=frames["HIGH"],
+        low=frames["LOW"],
+        prev_close=frames["PREV_CLOSE"],
+        volume=frames["VOLUME"],
+        turnover=frames["TURNOVER"],
+        ca_factor=factor,
+        adj_close=close * mult,
+        adj_high=frames["HIGH"] * mult,
+        adj_low=frames["LOW"] * mult,
+        adj_volume=frames["VOLUME"] / mult,
     )
-    return new_rows["SYMBOL"].nunique()
 
 
-def load_symbol_history(symbol: str, as_of=None) -> pd.DataFrame:
-    """History for one symbol from the rolling window, optionally capped at `as_of`."""
-    window = load_rolling_window()
-    if window.empty:
-        return window
-    hist = window[window["SYMBOL"] == symbol]
-    if as_of is not None:
-        hist = hist[hist["DATE"] <= pd.Timestamp(as_of)]
-    return hist.sort_values("DATE").reset_index(drop=True)
-
-
-def list_available_symbols() -> list[str]:
-    window = load_rolling_window()
-    if window.empty:
-        return []
-    return sorted(window["SYMBOL"].unique().tolist())
-
-
-def list_trading_sessions() -> list[pd.Timestamp]:
-    """Sorted list of every unique trading date currently in the rolling
-    window. Used to count actual trading sessions between two dates (e.g.
-    an anchor date and today) — needed because RETRO_NEW_EP promotion can
-    jump an anchor's date backward in time, so a simple day-counter can't
-    be trusted; the real calendar has to be consulted."""
-    window = load_rolling_window()
-    if window.empty:
-        return []
-    return sorted(pd.Timestamp(d) for d in window["DATE"].unique())
+def load_benchmarks(sessions: list[pd.Timestamp]) -> pd.DataFrame:
+    """Benchmark closes aligned to the panel's sessions (no forward-fill:
+    a missing index close stays missing)."""
+    cols = list(config.BENCHMARK_INDICES.keys())
+    if not config.BENCHMARK_HISTORY_PATH.exists():
+        return pd.DataFrame(index=pd.DatetimeIndex(sessions), columns=cols, dtype=float)
+    b = pd.read_parquet(config.BENCHMARK_HISTORY_PATH)
+    b["DATE"] = pd.to_datetime(b["DATE"])
+    b = b.drop_duplicates(subset=["DATE"], keep="last").set_index("DATE")
+    for c in cols:
+        if c not in b.columns:
+            b[c] = np.nan
+    return b[cols].astype(float).reindex(pd.DatetimeIndex(sessions))

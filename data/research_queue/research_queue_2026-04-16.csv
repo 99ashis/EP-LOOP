@@ -1,0 +1,15 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+GMDCLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-20,575.7,15,746.75,20.0
+KIOCL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-20,351.75,15,395.15,7.79
+UTLSOLAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-15,239.47,1,256.16,6.97
+RUBICON,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-09,856.2,4,870.6,6.0
+HIRECT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,840.4,3,894.75,5.79
+MOIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-17,297.65,18,326.6,5.7
+ADANIENSOL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,1157.9,3,1222.6,4.39
+APOLLO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,232.52,4,242.17,2.8
+TITAGARH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-07,695.25,6,737.45,2.77
+EIEL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,163.57,9,217.13,1.63
+GRSE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,2359.3,9,2607.8,1.63
+GANECOS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-30,851.85,10,1074.3,1.61
+JUBLFOOD,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-08,435.75,,,
+MANINDS,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-08,438.0,,,

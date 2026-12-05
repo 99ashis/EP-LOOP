@@ -1,0 +1,17 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ZEEL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,104.42,1,112.27,7.52
+VADILALIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-01,5259.4,4,5780.7,5.24
+RICOAUTO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,131.37,1,136.85,4.17
+QUADFUTURE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-01,323.1,4,337.45,4.01
+PANACEABIO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,520.3,1,540.2,3.82
+SFL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-22,638.5,9,642.75,3.15
+CARTRADE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-06,1807.3,21,1958.4,2.36
+SHILPAMED,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,478.4,14,538.05,2.33
+COHANCE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,377.9,37,431.1,1.36
+KERNEX,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-29,1689.9,,,
+NETWEB,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-29,4670.7,,,
+TBZ,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-29,165.49,,,
+EXICOM,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-21,137.91,,,
+GENESYS,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-21,241.55,,,
+GOCOLORS,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-21,301.45,,,
+SANDHAR,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-21,586.2,,,

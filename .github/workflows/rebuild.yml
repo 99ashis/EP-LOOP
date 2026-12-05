@@ -1,0 +1,50 @@
+name: Rebuild history (v2)
+
+# One-off (and any time the EP rules change): downloads any trading days
+# missing from data/raw_bhavcopy and any missing Nifty 500 / MIDSML 400
+# closes, then rebuilds every derived output with the v2 engine.
+# Run it from the Actions tab -> "Rebuild history (v2)" -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: 'Fetch missing files from this date (YYYY-MM-DD). Blank = first date in the archive.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ep-data
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download missing data and rebuild
+        run: |
+          if [ -n "${{ github.event.inputs.start_date }}" ]; then
+            python -m scripts.rebuild_history --download-missing --start "${{ github.event.inputs.start_date }}"
+          else
+            python -m scripts.rebuild_history --download-missing
+          fi
+
+      - name: Save results back to the repository
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Rebuild history (v2)"
+          file_pattern: 'data/** docs/data/**'

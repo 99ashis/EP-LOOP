@@ -1,0 +1,22 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+MSTCLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,531.85,3,544.95,11.18
+SOLARA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,579.9,16,580.0,10.5
+FINOPB,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-25,123.7,48,139.88,9.51
+RELAXO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-29,345.3,7,347.1,8.76
+THOMASCOOK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-08,104.82,1,112.84,7.65
+MIDHANI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,443.25,3,450.35,7.01
+PINELABS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-27,145.83,8,152.36,6.73
+NEPHROPLUS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,643.95,16,709.25,6.65
+HARIOMPIPE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-25,413.2,10,427.55,5.48
+KTKBANK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-20,263.8,13,270.6,5.46
+JYOTICNC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-05,634.3,2,636.0,4.27
+OCCLLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-08,134.42,1,139.92,4.09
+VADILALIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-01,5259.4,6,5757.6,2.21
+LALPATHLAB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-04,1573.4,25,1575.8,1.93
+SANSERA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,2854.5,12,2961.4,1.91
+GLAND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-18,2156.6,15,2288.5,1.81
+HONAUT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,34965.0,12,35125.0,1.69
+CENTUM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,3233.2,12,3355.2,1.58
+TEGA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,1766.0,7,1799.3,1.53
+CONCORDBIO,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-02,1166.2,,,
+ASTRAMICRO,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-25,1235.6,,,

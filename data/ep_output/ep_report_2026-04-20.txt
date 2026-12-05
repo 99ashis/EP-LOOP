@@ -1,0 +1,53 @@
+EP DAILY ALERT — 20-Apr-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+JNKINDIA        +10.4%  20-Apr-26        -       -  Y/Y/-
+KOLTEPATIL       +9.9%  20-Apr-26        -       -  Y/Y/-
+SWSOLAR          +9.3%  20-Apr-26        -       -  Y/Y/-
+KIRLPNU          +8.0%  20-Apr-26        -       -  Y/Y/-
+JYOTICNC         +5.1%  20-Apr-26        -       -  N/N/-
+CESC             +4.6%  20-Apr-26        -       -  Y/Y/-
+AEGISLOG         +4.4%  20-Apr-26        -       -  Y/Y/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+AEQUS           +13.8%  10-Apr-26      4       -       -  Y/Y/-
+TRITURBINE      +11.8%  17-Apr-26      1       -       -  Y/Y/-
+EMSLIMITED       +7.4%  11-Mar-26      1       -       -  Y/Y/-
+GRAPHITE         +4.8%  27-Mar-26      3       -       -  Y/Y/-
+BHARATWIRE       +4.6%  17-Apr-26      1       -       -  Y/Y/-
+ATHERENERG       +4.5%  09-Apr-26      3       -       -  Y/Y/-
+VMART            +4.2%  02-Apr-26      2       -       -  Y/Y/-
+TRENT            +3.3%  06-Apr-26      1       -       -  Y/Y/-
+RUBICON          +3.2%  09-Apr-26      3       -       -  Y/Y/-
+CUB              +3.1%  16-Mar-26      5       -       -  Y/N/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+POWERMECH        +2.4%  10-Apr-26      2      +7.6%
+APOLLO           +2.3%  09-Apr-26      4     +24.4%
+ADANIGREEN       +2.2%  08-Apr-26      3     +11.9%
+AVANTIFEED       +2.0%  10-Apr-26      1      +3.0%
+AWHCL            +1.9%  09-Apr-26      2      +3.1%
+GALLANTT         +1.8%  07-Apr-26      1     +35.3%
+MTARTECH         +1.7%  15-Apr-26      1      +0.0%
+GUJALKALI        +1.7%  19-Mar-26      5     +51.0%
+ZENTEC           +1.7%  09-Apr-26      1      +7.2%
+JINDALSAW        +1.6%  11-Mar-26      4     +21.3%
+CGCL             +1.6%  10-Mar-26      4     +11.7%
+KSB              +1.4%  18-Mar-26      6     +21.0%
+GUJGASLTD        +1.3%  17-Apr-26      1      +1.3%
+NLCINDIA         +1.2%  12-Mar-26      5     +14.7%
+UTLSOLAR         +1.2%  15-Apr-26      2      +9.4%
+ADANIPOWER       +1.2%  12-Mar-26      9     +34.7%
+EPL              +1.1%  01-Apr-26      5      +9.8%
+COLPAL           +1.1%  17-Apr-26      1      +1.1%
+THERMAX          +1.1%  09-Apr-26      2     +18.4%

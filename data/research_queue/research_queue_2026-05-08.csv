@@ -1,0 +1,21 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+FSL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,243.41,2,274.26,16.62
+SONATSOFTW,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-16,279.27,15,297.15,9.75
+COFORGE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,1280.4,2,1368.1,6.44
+CIGNITITEC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,1274.7,2,1360.0,6.32
+PIRAMALFIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-28,2008.8,7,2017.6,5.32
+ACE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,909.35,18,947.25,4.6
+ADSL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-05,135.01,3,140.02,4.55
+KROSS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-07,215.94,1,225.74,4.54
+KERNEX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-07,1518.5,1,1583.8,4.3
+MARINE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,236.47,10,242.92,3.05
+IDEAFORGE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-22,545.9,11,814.15,2.76
+BBOX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-28,639.85,7,748.4,1.6
+GOODLUCK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-05,1374.5,3,1427.6,1.6
+COLPAL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-17,2106.0,14,2197.4,1.4
+CEMPRO,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-30,815.25,,,
+HFCL,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-30,116.03,,,
+AZAD,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-23,2111.0,,,
+CAMLINFINE,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-23,120.4,,,
+MARKSANS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-23,193.25,,,
+PPLPHARMA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-23,163.87,,,

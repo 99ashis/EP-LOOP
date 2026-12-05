@@ -1,0 +1,37 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+RAMRAT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-17,389.8,6,426.55,11.04
+ROSSTECH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-10,916.4,10,992.2,8.81
+KIRLPNU,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-20,1363.8,5,1448.3,8.29
+SBCL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-24,592.3,1,639.5,7.97
+NTPCGREEN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-13,104.23,9,118.86,7.75
+CYIENTDLM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-22,375.25,3,400.1,7.27
+AZAD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,2111.0,2,2237.1,7.03
+IDEAFORGE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-22,545.9,3,549.9,6.71
+ENGINERSIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-17,241.8,6,257.53,6.03
+PREMEXPLN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-22,535.35,3,545.9,5.69
+TITAGARH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-07,695.25,13,798.3,5.5
+BBL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,2990.5,2,3216.4,5.09
+DYNAMATECH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-22,11541.0,3,12417.0,4.97
+OFSS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,8791.5,2,9360.0,4.59
+CESC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-20,179.42,5,188.01,4.11
+FIVESTAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-21,505.4,4,511.3,3.66
+JYOTICNC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-20,743.45,5,760.7,3.34
+RKFORGE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-21,554.15,4,563.2,3.06
+ASHOKA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,135.57,8,136.79,2.81
+ZENTEC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,1533.2,11,1719.7,2.71
+BLS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-24,259.4,20,282.05,2.37
+RUBICON,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,856.2,11,958.75,2.14
+KAJARIACER,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,991.8,16,1236.25,2.07
+GRAPHITE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-27,640.2,18,735.8,1.71
+MANINDS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-08,438.0,12,560.05,1.67
+TATAINVEST,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-13,713.2,9,713.45,1.32
+ACE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,909.35,10,916.45,1.01
+SYRMA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-16,968.75,7,979.4,1.01
+ABDL,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-10,509.4,,,
+ABREL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-10,1361.1,,,
+ADANIENSOL,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-10,1157.9,,,
+AEQUS,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-10,143.97,,,
+BAJAJCON,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-10,432.25,,,
+COHANCE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-10,377.9,,,
+INOXINDIA,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-10,1305.1,,,
+POWERMECH,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-10,2261.6,,,

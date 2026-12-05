@@ -1,0 +1,15 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ROUTE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-27,531.6,24,536.1,6.35
+SANSERA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,2854.5,7,2953.3,5.24
+PTCIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-01,18489.0,1,19380.0,4.82
+SKIPPER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-29,549.35,2,572.4,4.58
+NETWEB,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-29,4670.7,2,4782.8,3.52
+SANSTAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-18,109.36,10,115.77,2.88
+ANANTRAJ,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-27,500.9,24,552.2,2.52
+MINDACORP,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-22,574.65,6,629.85,1.79
+PREMEXPLN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-22,535.35,27,651.85,1.28
+SAIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-13,201.31,13,205.85,1.06
+MARKSANS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,193.25,26,241.19,1.05
+WEWORK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,573.9,7,617.4,1.03
+GLAND,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-18,2156.6,,,
+SUVEN,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-18,252.57,,,

@@ -1,0 +1,14 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+JAYBARMARU,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-08,140.76,4,144.66,10.0
+APTECHT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-25,112.0,13,114.66,7.42
+VIMTALABS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-05,544.35,5,554.85,6.45
+EPACKPEB,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-11,227.27,1,241.17,6.12
+SRF,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,2719.6,26,2743.0,3.18
+ROSSTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,916.4,42,995.4,2.53
+SHANTIGOLD,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-06,221.42,26,225.56,1.93
+RATEGAIN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-22,714.45,14,783.05,1.33
+JYOTICNC,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-05,634.3,,,
+INDSWFTLAB,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-29,152.11,,,
+KERNEX,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-29,1689.9,,,
+NETWEB,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-29,4670.7,,,
+TBZ,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-29,165.49,,,

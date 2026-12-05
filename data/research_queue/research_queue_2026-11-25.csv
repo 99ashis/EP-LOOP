@@ -1,14 +1,9 @@
-SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,ANCHOR_DATE,ANCHOR_CLOSE,SESSIONS_SINCE_ANCHOR,CLOSE,PCT_MOVE_VS_PREV,VOLUME_MULTIPLE
-WELSPUNLIV,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,242.34,15,276.57,2.15,0.8685461217287644
-TATACONSUM,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-10-27,1000.0,19,1185.8,4.66,2.1943736069767685
-ZENTEC,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,1720.6,15,1715.0,1.2,0.7097110824077805
-AEGISLOG,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-03,1177.1,14,1188.4,2.57,0.4703032101493404
-MEDANTA,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-04,1402.0,13,1528.5,1.89,0.7670094280447193
-ASKAUTOLTD,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-05,627.7,12,636.8,2.13,0.6358662359552699
-LGEINDIA,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-05,1778.5,12,1818.4,2.3,2.714244116803052
-PDSL,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-05,402.1,12,418.95,1.38,1.589619550333512
-SWSOLAR,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-11,163.52,9,168.48,4.43,2.910855008758451
-ABREL,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-12,1198.0,8,1282.9,2.06,0.97053499817004
-STYLEBAAZA,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-13,468.75,7,515.5,2.41,0.7877131389886334
-SHARDAMOTR,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-13,964.75,7,998.05,1.9,0.589756530625346
-WINDLAS,10D window resolved to Sustained x3+ — 3rd+ Sustained occurrence confirmed within 10D of the anchor,SUSTAINED_EP,2026-11-17,1001.95,,,,
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+INOXGREEN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-02,116.57,14,118.66,9.49
+INTELLECT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-02,531.05,14,601.4,3.97
+MANKIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-27,2502.5,18,2685.0,2.67
+CHEMPLASTS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-09-22,198.67,41,250.45,2.5
+MEDANTA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-04,1402.0,12,1528.5,1.89
+TECHM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-16,1790.0,24,1801.2,1.33
+AFFLE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,1506.5,14,1636.7,1.24
+SAILIFE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-06,1785.1,,,

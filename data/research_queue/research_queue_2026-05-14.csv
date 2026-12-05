@@ -1,0 +1,15 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+BALAMINES,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-04,1455.5,8,1623.4,19.99
+POCL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-13,1460.0,1,1544.5,5.79
+MOLDTKPAC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-13,664.0,1,700.7,5.53
+AJANTPHARM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,3096.3,6,3259.2,4.35
+TEXRAIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-13,120.2,1,125.26,4.21
+TRITURBINE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-17,515.45,18,578.55,2.34
+HEG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-27,572.3,30,617.65,2.21
+NAVA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-17,703.1,18,703.6,1.51
+SOBHA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-21,1370.2,16,1402.8,1.26
+NEULANDLAB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-04,16124.0,8,16680.0,1.11
+ENDURANCE,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-07,2536.2,,,
+CONCORDBIO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-29,1134.5,,,
+GODFRYPHLP,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-29,2275.3,,,
+SKYGOLD,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-29,458.55,,,

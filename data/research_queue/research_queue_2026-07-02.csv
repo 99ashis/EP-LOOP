@@ -1,0 +1,17 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+BHARATSE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-01,222.58,1,240.76,8.17
+EMIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-01,127.82,1,136.9,7.1
+XPROINDIA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-16,1393.8,11,1503.6,5.34
+FIVESTAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,518.85,9,543.9,5.13
+TRIVENI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-01,451.75,1,468.3,3.66
+ACUTAAS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-29,3568.2,3,3691.8,3.48
+AADHARHFC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,515.1,8,535.7,3.47
+AETHER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-24,1357.2,5,1372.4,3.43
+POONAWALLA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,426.7,8,456.9,3.34
+BALKRISIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,2192.5,12,2230.2,2.81
+INDSWFTLAB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,152.11,23,206.22,2.74
+DOMS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-11,2255.4,14,2340.3,2.24
+REFEX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-27,328.75,24,364.45,1.99
+KALYANKJIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,383.0,12,388.1,1.85
+AMAGI,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-17,498.75,,,
+BLUSPRING,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-17,109.35,,,

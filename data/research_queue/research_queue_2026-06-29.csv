@@ -1,0 +1,16 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+SAKSOFT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-25,160.45,1,183.77,14.53
+RML,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,1121.15,5,1125.8,8.1
+HONASA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-27,419.95,21,446.45,6.88
+PIXTRANS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-25,1796.1,1,1869.6,4.09
+IONEXCHANG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-22,390.85,4,412.0,3.35
+AEGISLOG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-11,925.9,11,1174.1,2.93
+AIAENG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-26,4143.4,22,4951.4,2.52
+SFL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-22,638.5,24,742.65,2.35
+TALBROAUTO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-22,359.05,24,416.05,2.35
+GANDHAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-06,156.66,36,179.16,2.29
+KSHINTL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-27,825.35,21,858.5,1.67
+SUDEEPPHRM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,742.15,20,821.1,1.47
+NAZARA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,299.95,29,303.75,1.03
+AEROENTER,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-19,135.87,,,
+AEGISVOPAK,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-12,217.85,,,

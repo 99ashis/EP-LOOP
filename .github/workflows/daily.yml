@@ -1,22 +1,26 @@
 name: EP Daily Loop
 
-# Runs every weekday evening after NSE typically publishes bhavcopy, and can
-# also be triggered manually from the Actions tab (no terminal needed —
-# there's a "Run workflow" button).
+# Runs twice every weekday evening. The run catches up on EVERY trading
+# session since the last one processed, so if NSE hasn't published the
+# bhavcopy by the first run, the second run (or the next day's) picks it up
+# instead of the day being lost.
 on:
   schedule:
-    - cron: '0 13 * * 1-5'   # ~6:30 PM IST, Mon-Fri. GitHub's scheduler can
-                              # run a few minutes late — that's normal.
+    - cron: '0 13 * * 1-5'    # ~6:30 PM IST
+    - cron: '30 16 * * 1-5'   # ~10:00 PM IST (retry if NSE was late)
   workflow_dispatch:
     inputs:
       run_date:
-        description: 'Date to process (YYYY-MM-DD). Leave blank to use today.'
+        description: 'Process up to this date (YYYY-MM-DD). Leave blank for today.'
         required: false
         default: ''
 
-# Required so this workflow is allowed to save its results back to the repo.
 permissions:
   contents: write
+
+concurrency:
+  group: ep-data
+  cancel-in-progress: false
 
 jobs:
   run-ep-loop:
@@ -33,17 +37,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run the daily EP pipeline
+      - name: Run the daily EP pipeline (with catch-up)
         run: |
           if [ -n "${{ github.event.inputs.run_date }}" ]; then
             python -m src.run_daily --date "${{ github.event.inputs.run_date }}"
           else
             python -m src.run_daily
           fi
-        env:
-          # Switch to "supabase" later (and add a SUPABASE_DB_URL secret)
-          # once that backend is set up. Local is the zero-setup default.
-          EP_STATE_BACKEND: local
 
       - name: Save results back to the repository
         uses: stefanzweifel/git-auto-commit-action@v7
@@ -54,13 +54,20 @@ jobs:
       - name: Send Telegram alert
         run: |
           DATE="${{ github.event.inputs.run_date }}"
-          if [ -z "$DATE" ]; then DATE=$(date +%F); fi
+          if [ -z "$DATE" ]; then DATE=$(TZ=Asia/Kolkata date +%F); fi
           REPORT="data/ep_output/ep_report_${DATE}.txt"
-          if [ -f "$REPORT" ]; then
-            python -m src.notify.telegram_sender "$REPORT"
+          SENT="data/ep_output/.telegram_sent_${DATE}"
+          if [ -f "$REPORT" ] && [ ! -f "$SENT" ]; then
+            python -m src.notify.telegram_sender "$REPORT" && touch "$SENT"
           else
-            echo "No report file for $DATE — skipping Telegram send (likely a holiday/no-data day)."
+            echo "No new report for $DATE (holiday, not yet published, or already sent)."
           fi
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Record that the alert was sent
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Telegram alert sent"
+          file_pattern: 'data/ep_output/.telegram_sent_*'

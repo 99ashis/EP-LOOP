@@ -1,0 +1,76 @@
+EP DAILY ALERT — 28-Jul-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+GANESHBE        +11.2%  28-Jul-26        -       -  Y/Y/Y
+AFFLE            +9.3%  28-Jul-26        -       -  Y/Y/Y
+LODHA            +8.6%  28-Jul-26        -       -  Y/Y/Y
+MASTEK           +8.2%  28-Jul-26        -       -  Y/Y/Y
+CUB              +7.5%  28-Jul-26        -       -  N/N/N
+INFOBEAN         +7.0%  28-Jul-26        -       -  N/N/N
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+COFORGE         +10.3%  06-May-26      8       -       -  Y/Y/Y
+NILKAMAL         +9.7%  17-Jul-26      4       -       -  Y/Y/Y
+KALYANKJIL       +7.8%  15-Jun-26      8       -       -  Y/Y/Y
+SPECTRUM         +7.0%  06-Jul-26      3       -       -  Y/Y/Y
+AEROFLEX         +6.7%  24-Mar-26     23       -       -  N/N/Y
+HEXT             +5.4%  01-Jul-26      1       -       -  Y/Y/Y
+UNIVCABLES       +4.8%  04-May-26     10       -       -  Y/Y/Y
+ECLERX           +4.8%  03-Jul-26      5       -       -  Y/Y/Y
+CUPID            +4.7%  09-Jul-26      3       -       -  Y/Y/Y
+DIACABS          +4.6%  14-May-26     13       -       -  Y/Y/Y
+FIVESTAR         +3.9%  18-Jun-26      2       -       -  N/Y/Y
+CENTENKA         +3.9%  21-May-26      2       -       -  Y/Y/Y
+TBZ              +3.9%  29-May-26     10       -       -  Y/Y/Y
+NEWGEN           +3.8%  02-Jun-26      3       -       -  N/Y/Y
+NAUKRI           +3.5%  07-Jul-26      1       -       -  Y/Y/Y
+NESTLEIND        +3.2%  21-Apr-26      2       -       -  N/Y/Y
+BRIGADE          +3.1%  09-Jul-26      3       -       -  Y/N/N
+NELCO            +3.1%  18-Jun-26      5       -       -  Y/Y/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+KPITTECH         +3.0%  24-Jul-26      1      +3.3%
+LTTS             +2.9%  15-Jul-26      1      +2.6%
+M&MFIN           +2.9%  24-Jun-26      4     +20.1%
+WELCORP          +2.7%  23-Apr-26     18     +36.5%
+PINELABS         +2.7%  27-May-26      7      +4.9%
+KFINTECH         +2.6%  27-Jul-26      1      +2.6%
+CYIENTDLM        +2.5%  22-Apr-26     11     +81.7%
+QUESS            +2.5%  05-Jun-26      9     +28.6%
+RAMRAT           +2.5%  17-Apr-26      4     +11.9%
+VIMTALABS        +2.5%  05-Jun-26      4     +10.6%
+JINDALSAW        +2.5%  11-Mar-26     16     +29.9%
+ONESOURCE        +2.5%  13-Apr-26     16     +12.1%
+ICIL             +2.4%  18-Jun-26      3      +1.2%
+CONCOR           +2.3%  14-Jul-26      2      +5.9%
+OFSS             +2.2%  23-Apr-26     17     +28.9%
+BSOFT            +2.2%  10-Jul-26      2      +3.4%
+RRKABEL          +2.0%  28-Apr-26     12     +60.2%
+SAKAR            +2.0%  15-May-26      5     +21.6%
+ROUTE            +2.0%  27-Apr-26      8      +3.7%
+SAREGAMA         +1.8%  14-May-26     10     +36.3%
+ZENSARTECH       +1.8%  02-Jul-26      3     +12.3%
+TANLA            +1.8%  27-Apr-26      1      +2.5%
+LXCHEM           +1.5%  23-Jul-26      1      +7.1%
+ACE              +1.5%  10-Apr-26      9     +18.5%
+SONATSOFTW       +1.5%  16-Apr-26      5      +6.6%
+METROPOLIS       +1.4%  08-May-26      7      +6.5%
+JUSTDIAL         +1.3%  13-Jul-26      2      +7.6%
+WOCKPHARMA       +1.3%  06-May-26      7     +10.1%
+CNL              +1.3%  13-Jul-26      1     +10.1%
+KIRLOSBROS       +1.2%  05-Jun-26      8      +8.5%
+NEPHROPLUS       +1.2%  15-May-26      6      +7.1%
+CCL              +1.2%  08-Jun-26      5      +1.3%
+EPIGRAL          +1.2%  13-Jul-26      1      +9.6%
+AIIL             +1.1%  10-Mar-26      9     +14.7%
+CHENNPETRO       +1.0%  16-Mar-26     12     +19.4%

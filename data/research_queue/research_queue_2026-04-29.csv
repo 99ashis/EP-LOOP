@@ -1,0 +1,20 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+EMIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-28,122.75,1,127.16,3.59
+WELCORP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,1204.1,4,1267.3,3.33
+MAZDOCK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,2318.2,18,2769.7,3.22
+DHAMPURSUG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-30,141.77,19,144.08,2.93
+ABREL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,1361.1,12,1550.4,2.58
+CRAFTSMAN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-08,7351.5,14,7750.5,2.36
+MANINFRA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,110.59,4,118.9,2.2
+DEEPAKFERT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,1212.15,10,1239.7,1.71
+GOKULAGRO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-17,191.0,27,228.46,1.49
+VMART,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-02,544.9,17,637.65,1.33
+OFSS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,8791.5,4,9688.0,1.23
+SPARC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,131.45,21,148.56,1.16
+IDEAFORGE,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-22,545.9,,,
+IRMENERGY,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-22,252.66,,,
+WALCHANNAG,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-22,213.92,,,
+MTARTECH,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-15,4941.1,,,
+PARAS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-15,754.85,,,
+SIEMENS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-15,3576.1,,,
+UTLSOLAR,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-15,239.47,,,

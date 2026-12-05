@@ -1,0 +1,75 @@
+EP DAILY ALERT — 16-Apr-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+ORISSAMINE      +14.6%  16-Apr-26        -       -  Y/N/-
+SCI             +14.1%  16-Apr-26        -       -  Y/Y/-
+ASHAPURMIN      +13.4%  16-Apr-26        -       -  Y/N/-
+SGFIN           +11.5%  16-Apr-26        -       -  Y/Y/-
+FSL             +10.8%  16-Apr-26        -       -  Y/N/-
+SONATSOFTW      +10.0%  16-Apr-26        -       -  Y/N/-
+IMFA             +9.5%  16-Apr-26        -       -  Y/Y/-
+SYRMA            +8.2%  16-Apr-26        -       -  Y/Y/-
+SUDARSCHEM       +7.7%  16-Apr-26        -       -  Y/N/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+GMDCLTD         +20.0%  20-Mar-26      1       -       -  Y/Y/-
+GALLANTT        +17.3%  07-Apr-26      4       -       -  Y/Y/-
+ASTEC           +15.6%  25-Mar-26      2       -       -  Y/Y/-
+NLCINDIA         +8.2%  12-Mar-26      3       -       -  Y/Y/-
+KIOCL            +7.8%  20-Mar-26      1       -       -  Y/Y/-
+KRN              +7.3%  13-Apr-26      2       -       -  Y/Y/-
+AEQUS            +7.3%  10-Apr-26      2       -       -  Y/Y/-
+UTLSOLAR         +7.0%  15-Apr-26      1       -       -  Y/Y/-
+HEG              +6.1%  27-Mar-26      2       -       -  Y/Y/-
+RUBICON          +6.0%  09-Apr-26      1       -       -  Y/Y/-
+GUJALKALI        +5.9%  19-Mar-26      6       -       -  Y/Y/-
+HIRECT           +5.8%  10-Apr-26      1       -       -  N/N/-
+MOIL             +5.7%  17-Mar-26      1       -       -  Y/Y/-
+ADANIPOWER       +5.3%  12-Mar-26      5       -       -  Y/Y/-
+MANINDS          +5.3%  08-Apr-26      2       -       -  Y/Y/-
+IGIL             +5.1%  17-Mar-26      3       -       -  Y/Y/-
+ADANIENSOL       +4.4%  10-Apr-26      1       -       -  Y/Y/-
+ABDL             +4.3%  10-Apr-26      2       -       -  Y/Y/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+PARAS            +2.9%  15-Apr-26      1      +2.9%
+APOLLO           +2.8%  09-Apr-26      3      +4.2%
+VIKRAMSOLR       +2.8%  10-Mar-26      7     +21.3%
+TITAGARH         +2.8%  07-Apr-26      3      +6.1%
+TRENT            +2.6%  06-Apr-26      4      +6.5%
+SARDAEN          +2.4%  13-Apr-26      1      +3.1%
+GRAPHITE         +2.3%  27-Mar-26      2      +6.5%
+ADANIGREEN       +2.1%  08-Apr-26      2      +8.7%
+NOCIL            +2.0%  23-Mar-26      5      +8.4%
+INOXINDIA        +2.0%  10-Apr-26      1     +14.8%
+WAAREERTL        +2.0%  13-Apr-26      1      +9.1%
+EMSLIMITED       +2.0%  11-Mar-26      1     +10.1%
+ATGL             +2.0%  11-Mar-26      2      +5.4%
+BLS              +1.7%  24-Mar-26      2     +15.1%
+EIEL             +1.6%  01-Apr-26      3     +32.7%
+GRSE             +1.6%  01-Apr-26      3     +10.5%
+GANECOS          +1.6%  30-Mar-26      3     +26.1%
+ASHOKA           +1.6%  15-Apr-26      1      +1.6%
+KECL             +1.6%  13-Apr-26      1     +15.9%
+RPSGVENT         +1.5%  25-Mar-26      2     +35.0%
+CPPLUS           +1.5%  25-Mar-26      1     +16.0%
+CARRARO          +1.5%  15-Apr-26      1      +1.5%
+NTPCGREEN        +1.4%  13-Apr-26      2      +4.4%
+PCBL             +1.4%  25-Mar-26      1      +5.3%
+COCHINSHIP       +1.3%  01-Apr-26      4     +11.9%
+HINDOILEXP       +1.2%  07-Apr-26      2      +9.9%
+SPARC            +1.1%  25-Mar-26      2     +16.0%
+CRAFTSMAN        +1.1%  08-Apr-26      1      +2.2%
+JUBLFOOD         +1.1%  08-Apr-26      1      +5.5%
+MAZDOCK          +1.0%  01-Apr-26      5     +10.6%
+THERMAX          +1.0%  09-Apr-26      1     +16.7%

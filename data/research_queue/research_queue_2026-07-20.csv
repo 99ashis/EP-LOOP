@@ -1,0 +1,9 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ORIENTHOT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-23,141.44,18,143.68,13.48
+BECTORFOOD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-16,192.23,2,210.08,11.37
+BAJAJHCARE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-29,352.65,15,386.55,3.37
+EBGNG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-22,548.75,19,558.4,2.84
+NELCO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-18,871.9,21,889.6,2.59
+JINDRILL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-07,556.0,70,601.4,2.16
+GNA,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-13,529.25,,,
+FERMENTA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-06,395.05,,,

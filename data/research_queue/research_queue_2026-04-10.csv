@@ -1,0 +1,19 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ASTEC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-25,623.5,9,658.95,17.67
+ITDC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-09,529.35,1,610.4,15.31
+HINDOILEXP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-07,143.98,3,154.86,9.34
+TATACHEM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-02,651.9,5,689.9,6.21
+MANINDS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-08,438.0,2,465.8,6.02
+ATHERENERG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-09,820.25,1,863.05,5.22
+ASHOKLEY,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-08,172.48,2,178.02,4.48
+JUBLFOOD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-08,435.75,2,445.0,4.01
+ADANIGREEN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-08,1029.65,2,1085.35,3.91
+THERMAX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-09,3535.1,1,3643.0,3.05
+COCHINSHIP,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,1338.6,6,1464.6,2.86
+BLISSGVS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,224.08,9,258.96,1.92
+NOCIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-23,160.34,11,167.65,1.58
+MAZDOCK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,2318.2,6,2470.2,1.42
+JINDALSAW,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-11,198.04,19,204.87,1.27
+CARBORUNIV,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-02,854.0,,,
+AEROFLEX,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-03-24,252.09,,,
+BLS,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-03-24,259.4,,,

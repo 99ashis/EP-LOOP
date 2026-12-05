@@ -1,0 +1,18 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+KALYANKJIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,383.0,17,443.0,18.4
+MAPMYINDIA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-02,914.35,5,1069.2,14.79
+FERMENTA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-06,395.05,3,401.65,10.56
+RAMCOIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-25,342.75,9,369.0,7.16
+DPABHUSHAN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-08,1076.05,1,1151.05,6.97
+GOODLUCK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-29,1474.6,8,1549.8,6.62
+HAPPSTMNDS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-02,351.95,5,365.6,6.17
+ECLERX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-03,1488.8,4,1556.4,5.35
+STARHEALTH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,565.65,14,603.25,3.26
+CCL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-08,1173.0,22,1209.2,2.37
+REDINGTON,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-18,271.95,14,274.75,2.29
+FDC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-26,403.15,30,432.1,2.05
+POONAWALLA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-19,426.7,13,463.85,1.29
+IKIO,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-02,170.24,,,
+PICCADIL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-02,624.2,,,
+AETHER,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-24,1357.2,,,
+M&MFIN,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-24,310.85,,,

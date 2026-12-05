@@ -1,0 +1,6 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+VMART,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-02,544.9,1,612.45,12.4
+DMART,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,4271.1,2,4551.3,4.33
+RPSGVENT,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-03-25,720.9,,,
+ANGELONE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-18,236.21,,,
+OLECTRA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-18,1055.95,,,

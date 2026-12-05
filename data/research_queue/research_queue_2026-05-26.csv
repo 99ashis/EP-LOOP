@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ASTRAMICRO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-25,1235.6,1,1357.0,9.83
+DIACABS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-14,191.99,8,206.65,5.12
+TDPOWERSYS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,1311.3,7,1367.2,5.02
+BLUEJET,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-25,481.4,1,499.55,3.77
+HONAUT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,34965.0,3,35570.0,3.39
+CHAMBLFERT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,449.9,7,477.95,3.13
+HIRECT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,840.4,30,999.6,2.76
+ARVIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-07,447.9,13,491.85,1.99
+SUPRIYA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-27,704.45,20,780.95,1.93
+BANDHANBNK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-29,198.3,18,200.4,1.74
+SRF,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-06,2719.6,14,2749.7,1.43
+DREDGECORP,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-19,1004.7,,,

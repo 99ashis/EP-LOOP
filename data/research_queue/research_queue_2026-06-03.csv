@@ -1,0 +1,15 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+JSLL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-02,590.6,1,692.3,17.22
+HLEGLAS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-02,361.65,1,391.6,8.28
+SKMEGGPROD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-02,232.77,1,243.51,4.61
+VIPIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-01,332.3,2,332.45,4.49
+KSHINTL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-27,825.35,4,849.2,4.23
+CONCORDBIO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-02,1166.2,1,1201.5,3.03
+CARYSIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-20,1022.3,9,1138.0,2.2
+ENRIN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-20,3459.6,9,3686.6,1.75
+RAIN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-11,163.81,16,200.47,1.3
+DIAMONDYD,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-26,1110.7,,,
+DREDGECORP,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-19,1004.7,,,
+RISHABH,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-19,529.2,,,
+SOMANYCERA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-19,502.1,,,
+STALLION,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-19,165.75,,,

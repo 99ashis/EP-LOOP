@@ -1,0 +1,9 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+GOCLCORP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-24,264.25,1,282.6,6.94
+DEEPINDS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-20,409.75,3,426.75,5.67
+ANGELONE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-18,236.21,5,241.67,4.87
+ACUTAAS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-24,2435.3,1,2527.3,3.78
+NLCINDIA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-12,265.25,9,267.45,3.12
+VIKRAMSOLR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-10,188.42,11,195.04,1.43
+OLECTRA,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-18,1055.95,,,
+ATGL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-11,566.9,,,

@@ -1,6 +1,12 @@
-SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,ANCHOR_DATE,ANCHOR_CLOSE,SESSIONS_SINCE_ANCHOR,CLOSE,PCT_MOVE_VS_PREV,VOLUME_MULTIPLE
-GRAPHITE,Fresh Persistent pivot — check if fundamentals still support continued conviction,PERSISTENT_EP,2026-08-04,710.05,21,732.9,4.32,5.207089661956836
-JINDALPOLY,Fresh Persistent pivot — check if fundamentals still support continued conviction,PERSISTENT_EP,2026-08-12,666.55,15,694.45,9.99,3.436591049015916
-GODREJAGRO,Fresh Persistent pivot — check if fundamentals still support continued conviction,PERSISTENT_EP,2026-08-25,610.1,6,654.4,6.35,48.03683378682045
-AYMSYNTEX,Fresh Persistent pivot — check if fundamentals still support continued conviction,PERSISTENT_EP,2026-08-31,280.45,2,294.2,4.9,7.074814431434843
-TNPETRO,Fresh Persistent pivot — check if fundamentals still support continued conviction,PERSISTENT_EP,2026-08-31,120.77,2,132.35,9.59,16.28143869587642
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+WSTCSTPAPR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-08-12,624.55,14,653.6,6.83
+GODREJAGRO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-08-25,610.1,5,654.4,6.35
+DCBBANK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-21,203.59,7,224.39,2.84
+GKSL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-17,151.36,11,162.45,2.73
+AARTIPHARM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-10,823.0,16,865.2,2.34
+BEML,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-10,1884.4,16,1970.2,1.76
+MANGLMCEM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-20,981.85,8,1084.0,1.14
+FMGOETZE,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-08-25,534.1,,,
+INDIAGLYCO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-08-18,1139.2,,,
+PRABHA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-08-18,192.2,,,
+WAKEFIT,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-08-18,131.52,,,

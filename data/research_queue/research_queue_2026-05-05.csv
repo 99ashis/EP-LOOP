@@ -1,0 +1,12 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+UNIVCABLES,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-04,968.25,1,1063.1,9.8
+KMEW,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-04,2036.2,1,2209.7,8.52
+RIIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-15,810.5,13,819.25,3.66
+IRCON,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-17,154.69,11,158.86,3.21
+VEDL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-04,294.65,1,303.9,3.14
+DATAPATTNS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,4135.1,7,4219.9,3.1
+CPPLUS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,1809.4,24,2460.6,2.7
+RPSGVENT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,720.9,24,895.75,1.91
+PARAS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,754.85,13,794.55,1.56
+CESC,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-20,179.42,,,
+KIRLPNU,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-20,1363.8,,,

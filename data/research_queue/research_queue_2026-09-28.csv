@@ -1,4 +1,7 @@
-SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,ANCHOR_DATE,ANCHOR_CLOSE,SESSIONS_SINCE_ANCHOR,CLOSE,PCT_MOVE_VS_PREV,VOLUME_MULTIPLE
-WHEELS,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-09-08 00:00:00,2106.4,14,2323.8,1.19,0.8387448909350949
-NRBBEARING,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-09-18 00:00:00,525.5,7,541.5,1.25,2.0511214684798644
-ELECON,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-23 00:00:00,466.6,4,480.75,4.91,5.79291140400018
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ELECON,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-23,466.6,3,480.75,4.91
+FILATEX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-23,108.72,3,110.75,3.56
+KABRAEXTRU,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-10,510.75,34,863.15,1.98
+ENGINERSIN,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-09-21,285.25,,,
+KPIGREEN,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-09-21,321.4,,,
+PROTEAN,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-09-21,588.35,,,

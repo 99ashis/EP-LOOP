@@ -1,0 +1,19 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+DSSL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,1362.9,3,1427.8,9.43
+BIRLACORPN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-25,901.2,28,1062.65,6.8
+CERA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-08,5782.0,1,6152.0,6.4
+VIJAYA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-08,1278.9,1,1342.6,4.98
+ENDURANCE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-07,2536.2,2,2628.9,3.95
+JSLL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,753.2,3,773.7,3.4
+UTLSOLAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,239.47,17,279.4,2.7
+IKS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-30,1654.7,6,1741.0,2.63
+RKFORGE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-21,554.15,13,621.8,1.89
+AIIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-10,486.35,39,502.75,1.59
+PRECAM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,142.17,20,170.61,1.4
+RATNAVEER,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-04,175.55,5,177.92,1.02
+KMEW,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-04,2036.2,,,
+LALPATHLAB,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-04,1573.4,,,
+RAYMONDREL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-04,467.9,,,
+UNIVCABLES,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-04,968.25,,,
+VEDL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-04,294.65,,,
+SBCL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-24,592.3,,,

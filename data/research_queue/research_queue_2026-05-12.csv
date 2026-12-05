@@ -1,0 +1,11 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+SASKEN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-11,1634.6,1,1840.5,12.6
+JINDRILL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-07,556.0,23,571.8,7.81
+ATLANTAELE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-24,1778.5,11,1814.8,5.0
+BAJAJCON,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,432.25,20,547.95,1.61
+STOVEKRAFT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-08,541.8,22,563.45,1.59
+JSFB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-21,433.1,14,461.95,1.51
+ONESOURCE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-13,1545.1,19,1830.2,1.49
+TATACHEM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-02,651.9,25,770.25,1.17
+ANANTRAJ,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-27,500.9,,,
+TMB,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-27,697.3,,,

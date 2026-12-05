@@ -1,0 +1,15 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+NEWGEN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-02,518.1,27,517.2,9.3
+BRIGADE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-09,534.0,1,574.6,7.6
+SUMICHEM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-03,502.3,5,513.7,6.77
+INDNIPPON,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-09,1107.9,1,1168.5,5.47
+BUILDPRO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-09,1200.3,1,1250.5,4.18
+SWSOLAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-19,235.47,14,236.55,2.83
+AEGISVOPAK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-12,217.85,19,283.18,2.78
+RELAXO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,345.3,29,394.7,2.03
+PACEDIGITK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-23,206.08,12,216.2,1.81
+EMIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-01,127.82,7,134.36,1.78
+ECLERX,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-03,1488.8,,,
+MOSCHIP,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-03,223.55,,,
+FUSION,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-25,192.77,,,
+SAKSOFT,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-25,160.45,,,

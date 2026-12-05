@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+SSWL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-01,246.98,10,262.56,4.84
+CENTENKA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,539.65,37,549.85,3.79
+AARTIIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,498.15,21,500.7,3.65
+LANDMARK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-14,496.4,1,514.25,3.6
+SOTL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-03,514.6,29,596.6,2.94
+AETHER,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-24,1357.2,14,1477.2,2.59
+HAPPYFORGE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-22,1554.8,16,1617.4,1.6
+BLSE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-01,255.42,10,274.37,1.14
+FERMENTA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-06,395.05,7,455.1,1.11
+DPABHUSHAN,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-08,1076.05,,,
+BHARATSE,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-07-01,222.58,,,
+TRIVENI,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-01,451.75,,,

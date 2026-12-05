@@ -1,0 +1,14 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+GROWW,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-15,208.44,4,214.01,9.13
+SGFIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-16,516.7,3,541.4,8.99
+MEESHO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-09,165.47,7,171.11,5.25
+ASHAPURMIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-16,614.7,3,629.0,4.84
+STALLION,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-17,160.0,2,162.44,4.72
+DEEPAKFERT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-15,1212.15,4,1266.35,3.03
+OLECTRA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-18,1055.95,20,1222.05,2.1
+JBMA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-18,584.75,20,626.0,1.68
+CHENNPETRO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-16,988.55,22,1022.35,1.47
+KRN,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-13,1050.05,,,
+WAAREERTL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-13,971.6,,,
+LUXIND,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-06,1081.8,,,
+TRENT,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-06,3833.6,,,

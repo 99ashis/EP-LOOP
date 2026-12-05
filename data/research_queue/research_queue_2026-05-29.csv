@@ -1,0 +1,16 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+GUJGASLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-17,362.8,28,401.15,8.48
+CENTUM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,3233.2,5,3484.0,7.48
+AFCONS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-26,322.5,2,339.05,6.6
+KOPRAN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-25,188.48,3,206.27,6.56
+NUVOCO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-07,336.45,15,348.65,5.09
+MODISONLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-27,274.71,1,284.6,3.6
+METROPOLIS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-08,549.5,14,555.35,3.58
+RAYMOND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-06,518.65,16,540.4,1.58
+AVALON,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-08,1387.0,14,1520.5,1.56
+EXICOM,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-21,137.91,,,
+GENESYS,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-21,241.55,,,
+GOCOLORS,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-21,301.45,,,
+SANDHAR,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-21,586.2,,,
+ADANIENT,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-14,2712.9,,,
+SAREGAMA,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-14,384.55,,,
