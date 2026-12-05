@@ -6,35 +6,35 @@ NEW EP
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
 SKYWAYS         +13.4%  16-Nov-26    -6.6%       -  Y/Y/-
-BELRISE          +9.2%  16-Nov-26   -17.9%       -  N/N/N
-MVELECTRO        +8.7%  16-Nov-26   -15.7%       -  N/N/-
-PACEDIGITK       +8.1%  16-Nov-26   -10.2%       -  Y/N/N
-INDRAMEDCO       +6.9%  16-Nov-26   -14.3%       -  Y/N/N
+BELRISE          +9.2%  16-Nov-26   -17.9%   -9.6%  N/N/N
+MVELECTRO        +8.7%  16-Nov-26   -15.7%  +34.1%  N/N/-
+PACEDIGITK       +8.1%  16-Nov-26   -10.2%  -11.4%  Y/N/N
+INDRAMEDCO       +6.9%  16-Nov-26   -14.3%  -11.4%  Y/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-MARSONS         +10.8%  30-Oct-26      2  +17.6%       -  Y/Y/Y         Results 13-Nov-26 (1d ago)
-HINDOILEXP      +10.5%  12-Nov-26      1   +3.2%       -  Y/Y/Y
-BOROLTD          +9.5%  30-Oct-26      3   +5.4%       -  Y/Y/Y
-STYLEBAAZA       +9.2%  13-Nov-26      1   +8.3%       -  Y/Y/-
-COMSYN           +7.8%  02-Jul-26      8  -13.8%       -  Y/N/Y
-DEEPAKFERT       +7.2%  15-Apr-26     15  -11.0%       -  Y/N/N
-IVALUE           +6.6%  06-Nov-26      1  -14.0%       -  Y/N/N
-SGFIN            +6.0%  16-Apr-26     17   +9.9%       -  Y/Y/Y
-KPL              +5.9%  10-Aug-26      8   -1.9%       -  Y/Y/Y
-VIJAYA           +5.5%  08-May-26     16  -11.8%       -  N/N/N
-ANUP             +5.0%  13-Nov-26      1   +1.0%       -  Y/Y/N
-ASAHIINDIA       +4.9%  03-Nov-26      3   +8.5%       -  Y/Y/Y
-KPRMILL          +4.5%  12-Mar-26     11   -0.3%       -  Y/Y/Y
-SGMART           +4.5%  08-May-26     17  +17.1%       -  Y/Y/Y
-PARAGMILK        +3.9%  21-Aug-26     12  +15.9%       -  Y/Y/Y
-BECTORFOOD       +3.8%  16-Jul-26     11   -6.0%       -  Y/N/Y
-TATACONSUM       +3.6%  27-Oct-26      2   +4.1%       -  Y/Y/Y
-CHEMPLASTS       +3.5%  22-Sep-26      4  +15.8%       -  Y/Y/Y
-ABDL             +3.5%  10-Apr-26     17   -1.6%       -  Y/Y/Y
-RAYMOND          +3.2%  06-May-26     23  -10.5%       -  Y/Y/Y
+MARSONS         +10.8%  30-Oct-26      2  +17.6%  +40.0%  Y/Y/Y         Results 13-Nov-26 (1d ago)
+HINDOILEXP      +10.5%  12-Nov-26      1   +3.2%  +23.5%  Y/Y/Y
+BOROLTD          +9.5%  30-Oct-26      3   +5.4%  +26.5%  Y/Y/Y
+STYLEBAAZA       +9.2%  13-Nov-26      1   +8.3%  +21.5%  Y/Y/-
+COMSYN           +7.8%  02-Jul-26      8  -13.8%  -13.7%  Y/N/Y
+DEEPAKFERT       +7.2%  15-Apr-26     15  -11.0%  -16.8%  Y/N/N
+IVALUE           +6.6%  06-Nov-26      1  -14.0%  -25.6%  Y/N/N
+SGFIN            +6.0%  16-Apr-26     17   +9.9%   +5.0%  Y/Y/Y
+KPL              +5.9%  10-Aug-26      8   -1.9%   +5.5%  Y/Y/Y
+VIJAYA           +5.5%  08-May-26     16  -11.8%   -7.1%  N/N/N
+ANUP             +5.0%  13-Nov-26      1   +1.0%   -6.7%  Y/Y/N
+ASAHIINDIA       +4.9%  03-Nov-26      3   +8.5%  +18.5%  Y/Y/Y
+KPRMILL          +4.5%  12-Mar-26     11   -0.3%   +1.3%  Y/Y/Y
+SGMART           +4.5%  08-May-26     17  +17.1%  +24.4%  Y/Y/Y
+PARAGMILK        +3.9%  21-Aug-26     12  +15.9%  +59.1%  Y/Y/Y
+BECTORFOOD       +3.8%  16-Jul-26     11   -6.0%  -17.8%  Y/N/Y
+TATACONSUM       +3.6%  27-Oct-26      2   +4.1%   -0.1%  Y/Y/Y
+CHEMPLASTS       +3.5%  22-Sep-26      4  +15.8%  +29.6%  Y/Y/Y
+ABDL             +3.5%  10-Apr-26     17   -1.6%  +23.4%  Y/Y/Y
+RAYMOND          +3.2%  06-May-26     23  -10.5%  +76.6%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

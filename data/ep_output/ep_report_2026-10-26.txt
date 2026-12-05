@@ -5,53 +5,53 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-EPACK            +7.8%  26-Oct-26   -10.4%       -  N/N/N         Results 29-Oct-26 (in 3d)
-DRREDDY          +6.6%  26-Oct-26   +14.1%       -  Y/Y/Y
-PASHUPATI        +5.3%  26-Oct-26   +36.0%       -  Y/Y/Y
-ITCHOTELS        +5.2%  26-Oct-26    +6.9%       -  N/N/N
+EPACK            +7.8%  26-Oct-26   -10.4%  -26.2%  N/N/N         Results 29-Oct-26 (in 3d)
+DRREDDY          +6.6%  26-Oct-26   +14.1%  +15.6%  Y/Y/Y
+PASHUPATI        +5.3%  26-Oct-26   +36.0%  +27.9%  Y/Y/Y
+ITCHOTELS        +5.2%  26-Oct-26    +6.9%   +4.3%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-ATHERENERG      +14.1%  09-Apr-26     25   -5.3%       -  N/N/Y
-SSWL            +13.6%  01-Jul-26     14  +32.9%       -  Y/Y/Y         Results 23-Oct-26 (1d ago)
-YASHO           +13.2%  20-May-26      9  -11.2%       -  N/N/N
-MRPL            +12.6%  10-Jul-26     10   +1.1%       -  N/N/N
-CARBORUNIV       +9.8%  02-Apr-26     18   +1.1%       -  N/N/N
-APOLLO           +9.7%  09-Apr-26     25   -3.1%       -  N/N/N
-GNA              +8.1%  13-Jul-26     10   +0.8%       -  N/N/Y
-AVALON           +7.8%  08-May-26     19  -11.7%       -  N/N/N
-MACPOWER         +7.4%  29-Jun-26      9   +1.9%       -  N/N/Y
-GRAPHITE         +6.8%  23-Jul-26      7   +1.1%       -  N/N/N
-CONCORDBIO       +6.7%  02-Jun-26     13   -9.1%       -  N/N/N
-PARAS            +6.5%  15-Apr-26     23  -14.5%       -  N/N/N
-ADANIGREEN       +5.5%  08-Apr-26     15   -1.0%       -  N/N/N
-63MOONS          +5.4%  13-Oct-26      1   +6.3%       -  Y/Y/Y
-INDGN            +5.2%  03-Aug-26      2   +4.3%       -  N/N/Y
-MANINDS          +5.1%  08-Apr-26     26   -2.0%       -  N/N/Y
-COFORGE          +4.9%  06-May-26     13   +4.7%       -  Y/Y/Y
-RUBICON          +4.6%  09-Apr-26     21  -16.2%       -  N/N/N
-ANTELOPUS        +4.6%  02-Sep-26      9  +10.7%       -  Y/Y/Y
-SYRMA            +4.3%  16-Apr-26     17   -5.3%       -  N/N/N
-SHADOWFAX        +4.3%  15-May-26     20  +17.0%       -  N/Y/Y
-SANSERA          +4.3%  21-May-26     16   +5.9%       -  N/N/Y
-KMEW             +4.2%  29-Sep-26      3  +12.8%       -  Y/Y/Y
-SHILPAMED        +4.2%  15-May-26     23   -2.7%       -  N/N/Y
-AETHER           +4.2%  24-Jun-26      9   -6.8%       -  N/N/N
-ROLEXRINGS       +4.1%  06-Aug-26      8   -4.4%       -  N/N/N
-PWL              +4.1%  04-Jun-26     17   +2.0%       -  N/N/N
-RAIN             +3.9%  11-May-26     18   -1.8%       -  N/N/N
-EBGNG            +3.8%  22-Jun-26     17   +9.9%       -  N/Y/Y
-BLUESTONE        +3.7%  21-Jul-26     13   -8.6%       -  N/N/Y
-UNIMECH          +3.6%  07-Aug-26      8   +3.0%       -  N/N/Y
-AEGISLOG         +3.5%  11-Jun-26     23   +5.6%       -  N/N/N
-WESTLIFE         +3.5%  21-Jul-26      5  +12.8%       -  N/N/Y         Results 23-Oct-26 (1d ago)
-ZENTEC           +3.4%  09-Apr-26     17  -10.9%       -  N/N/N
-MARKSANS         +3.4%  23-Apr-26     19   -7.3%       -  N/N/N
-NYKAA            +3.3%  18-Jun-26      5   +0.9%       -  N/N/N
-OPTIEMUS         +3.1%  24-Aug-26      8  +28.4%       -  N/Y/Y
-CHENNPETRO       +3.1%  16-Mar-26     27   +8.5%       -  Y/Y/Y         Results 22-Oct-26 (2d ago)
+ATHERENERG      +14.1%  09-Apr-26     25   -5.3%  +22.1%  N/N/Y
+SSWL            +13.6%  01-Jul-26     14  +32.9%  +66.2%  Y/Y/Y         Results 23-Oct-26 (1d ago)
+YASHO           +13.2%  20-May-26      9  -11.2%  +11.5%  N/N/N
+MRPL            +12.6%  10-Jul-26     10   +1.1%   +8.7%  N/N/N
+CARBORUNIV       +9.8%  02-Apr-26     18   +1.1%   +4.2%  N/N/N
+APOLLO           +9.7%  09-Apr-26     25   -3.1%   +6.2%  N/N/N
+GNA              +8.1%  13-Jul-26     10   +0.8%   +8.6%  N/N/Y
+AVALON           +7.8%  08-May-26     19  -11.7%  +20.5%  N/N/N
+MACPOWER         +7.4%  29-Jun-26      9   +1.9%  +44.1%  N/N/Y
+GRAPHITE         +6.8%  23-Jul-26      7   +1.1%  +13.5%  N/N/N
+CONCORDBIO       +6.7%  02-Jun-26     13   -9.1%   +5.2%  N/N/N
+PARAS            +6.5%  15-Apr-26     23  -14.5%   +6.5%  N/N/N
+ADANIGREEN       +5.5%  08-Apr-26     15   -1.0%   -6.7%  N/N/N
+63MOONS          +5.4%  13-Oct-26      1   +6.3%  +21.1%  Y/Y/Y
+INDGN            +5.2%  03-Aug-26      2   +4.3%  +19.8%  N/N/Y
+MANINDS          +5.1%  08-Apr-26     26   -2.0%  +49.0%  N/N/Y
+COFORGE          +4.9%  06-May-26     13   +4.7%  +20.0%  Y/Y/Y
+RUBICON          +4.6%  09-Apr-26     21  -16.2%   +0.1%  N/N/N
+ANTELOPUS        +4.6%  02-Sep-26      9  +10.7%  +43.9%  Y/Y/Y
+SYRMA            +4.3%  16-Apr-26     17   -5.3%  +17.0%  N/N/N
+SHADOWFAX        +4.3%  15-May-26     20  +17.0%  +39.4%  N/Y/Y
+SANSERA          +4.3%  21-May-26     16   +5.9%  +32.5%  N/N/Y
+KMEW             +4.2%  29-Sep-26      3  +12.8%  +32.5%  Y/Y/Y
+SHILPAMED        +4.2%  15-May-26     23   -2.7%  +50.1%  N/N/Y
+AETHER           +4.2%  24-Jun-26      9   -6.8%   +3.8%  N/N/N
+ROLEXRINGS       +4.1%  06-Aug-26      8   -4.4%  +20.0%  N/N/N
+PWL              +4.1%  04-Jun-26     17   +2.0%   +3.9%  N/N/N
+RAIN             +3.9%  11-May-26     18   -1.8%   -2.7%  N/N/N
+EBGNG            +3.8%  22-Jun-26     17   +9.9%  +25.5%  N/Y/Y
+BLUESTONE        +3.7%  21-Jul-26     13   -8.6%   +3.9%  N/N/Y
+UNIMECH          +3.6%  07-Aug-26      8   +3.0%  +39.4%  N/N/Y
+AEGISLOG         +3.5%  11-Jun-26     23   +5.6%   +5.5%  N/N/N
+WESTLIFE         +3.5%  21-Jul-26      5  +12.8%  +29.0%  N/N/Y         Results 23-Oct-26 (1d ago)
+ZENTEC           +3.4%  09-Apr-26     17  -10.9%   -1.6%  N/N/N
+MARKSANS         +3.4%  23-Apr-26     19   -7.3%  +19.1%  N/N/N
+NYKAA            +3.3%  18-Jun-26      5   +0.9%   +4.2%  N/N/N
+OPTIEMUS         +3.1%  24-Aug-26      8  +28.4%  +16.1%  N/Y/Y
+CHENNPETRO       +3.1%  16-Mar-26     27   +8.5%  +32.3%  Y/Y/Y         Results 22-Oct-26 (2d ago)
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,58 +5,58 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-QUICKHEAL       +19.6%  08-May-26        -       -  Y/Y/-
-SURYODAY        +11.5%  08-May-26        -       -  Y/Y/-
-NUVAMA          +10.7%  08-May-26        -       -  Y/Y/-
-AVALON          +10.5%  08-May-26        -       -  Y/Y/-
-METROPOLIS       +8.7%  08-May-26        -       -  Y/N/-
-SGMART           +8.2%  08-May-26        -       -  Y/Y/-
-MRPL             +8.1%  08-May-26        -       -  N/N/-
-CERA             +6.0%  08-May-26        -       -  Y/Y/-
-ARIS             +6.0%  08-May-26        -       -  Y/Y/-
-VIJAYA           +5.9%  08-May-26        -       -  Y/Y/-
-BERGEPAINT       +5.6%  08-May-26        -       -  Y/Y/-
-HEMIPROP         +4.8%  08-May-26        -       -  Y/Y/-
-TITAN            +4.7%  08-May-26        -       -  N/Y/-
+QUICKHEAL       +19.6%  08-May-26   +15.2%   -3.9%  Y/Y/-
+SURYODAY        +11.5%  08-May-26   +17.2%  +21.4%  Y/Y/-
+NUVAMA          +10.7%  08-May-26   +18.7%   +7.3%  Y/Y/-
+AVALON          +10.5%  08-May-26   +25.4%  +23.2%  Y/Y/-
+METROPOLIS       +8.7%  08-May-26   -81.6%  -72.0%  Y/N/-
+SGMART           +8.2%  08-May-26   +17.6%  +49.8%  Y/Y/-
+MRPL             +8.1%  08-May-26   -25.3%  -13.7%  N/N/-
+CERA             +6.0%  08-May-26    +5.3%   +6.6%  Y/Y/-
+ARIS             +6.0%  08-May-26   +32.7%       -  Y/Y/-
+VIJAYA           +5.9%  08-May-26   +21.6%  +24.6%  Y/Y/-
+BERGEPAINT       +5.6%  08-May-26    +9.9%   +3.1%  Y/Y/-
+HEMIPROP         +4.8%  08-May-26    -1.1%  +10.6%  Y/Y/-
+TITAN            +4.7%  08-May-26    -2.7%   +5.3%  N/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-FSL             +16.6%  06-May-26      1       -       -  Y/Y/-
-JAINREC         +13.3%  28-Apr-26      2       -       -  Y/Y/-
-THERMAX         +11.8%  09-Apr-26      5       -       -  Y/Y/-
-RPSGVENT        +10.0%  25-Mar-26      8       -       -  Y/Y/-
-SONATSOFTW       +9.8%  16-Apr-26      1       -       -  Y/Y/-
-SKYGOLD          +8.9%  29-Apr-26      3       -       -  Y/Y/-
-VINDHYATEL       +7.1%  15-Apr-26      3       -       -  Y/Y/-
-COFORGE          +6.4%  06-May-26      1       -       -  Y/Y/-
-CIGNITITEC       +6.3%  06-May-26      1       -       -  Y/Y/-
-SENCO            +6.3%  06-Apr-26      4       -       -  Y/Y/-
-AEROFLEX         +6.2%  24-Mar-26     11       -       -  Y/Y/-
-SCI              +6.1%  16-Apr-26      4       -       -  Y/Y/-
-UNIVCABLES       +5.9%  04-May-26      2       -       -  Y/Y/-
-BHARATWIRE       +5.8%  17-Apr-26      4       -       -  Y/Y/-
-OLECTRA          +5.6%  18-Mar-26      7       -       -  Y/Y/-
-LALPATHLAB       +5.4%  04-May-26      2       -       -  Y/Y/-
-PIRAMALFIN       +5.3%  28-Apr-26      1       -       -  Y/Y/-
-BAJAJCON         +4.8%  10-Apr-26      6       -       -  Y/Y/-
-ACE              +4.6%  10-Apr-26      1       -       -  Y/Y/-
-ADSL             +4.5%  05-May-26      1       -       -  Y/Y/-
-KROSS            +4.5%  07-May-26      1       -       -  Y/Y/-
-KERNEX           +4.3%  07-May-26      1       -       -  Y/Y/-
-TRITURBINE       +4.2%  17-Apr-26      3       -       -  Y/Y/-
-JBMA             +4.1%  18-Mar-26      2       -       -  Y/Y/-
-CRAFTSMAN        +4.0%  08-Apr-26      2       -       -  Y/Y/-
-SPARC            +3.7%  25-Mar-26      7       -       -  Y/Y/-
-GODFRYPHLP       +3.6%  29-Apr-26      2       -       -  Y/Y/-
-LUXIND           +3.6%  06-Apr-26      8       -       -  Y/Y/-
-ABDL             +3.4%  10-Apr-26      4       -       -  Y/Y/-
-APOLLO           +3.3%  09-Apr-26      4       -       -  Y/Y/-
-GRAPHITE         +3.2%  27-Mar-26      5       -       -  Y/Y/-
-AZAD             +3.2%  23-Apr-26      2       -       -  Y/Y/-
-INTELLECT        +3.1%  28-Apr-26      2       -       -  Y/Y/-
-MARINE           +3.0%  23-Apr-26      1       -       -  Y/Y/-
+FSL             +16.6%  06-May-26      1   -2.6%  -21.4%  Y/Y/-
+JAINREC         +13.3%  28-Apr-26      2   +5.8%  +24.9%  Y/Y/-
+THERMAX         +11.8%  09-Apr-26      5  +19.8%  +43.1%  Y/Y/-
+RPSGVENT        +10.0%  25-Mar-26      8  +53.2%  +38.9%  Y/Y/-
+SONATSOFTW       +9.8%  16-Apr-26      1   +7.4%  -12.8%  Y/Y/-
+SKYGOLD          +8.9%  29-Apr-26      3  +36.7%  +56.3%  Y/Y/-
+VINDHYATEL       +7.1%  15-Apr-26      3  +47.8%  +39.4%  Y/Y/-
+COFORGE          +6.4%  06-May-26      1   +8.3%  -19.0%  Y/Y/-
+CIGNITITEC       +6.3%  06-May-26      1   +9.9%  -17.9%  Y/Y/-
+SENCO            +6.3%  06-Apr-26      4   +8.6%  +11.6%  Y/Y/-
+AEROFLEX         +6.2%  24-Mar-26     11  +69.9% +120.9%  Y/Y/-
+SCI              +6.1%  16-Apr-26      4  +29.5%  +42.8%  Y/Y/-
+UNIVCABLES       +5.9%  04-May-26      2  +59.0%  +41.5%  Y/Y/-
+BHARATWIRE       +5.8%  17-Apr-26      4  +34.2%  +41.8%  Y/Y/-
+OLECTRA          +5.6%  18-Mar-26      7  +17.5%  +20.7%  Y/Y/-
+LALPATHLAB       +5.4%  04-May-26      2   +8.8%  +12.6%  Y/Y/-
+PIRAMALFIN       +5.3%  28-Apr-26      1   -3.4%  +13.7%  Y/Y/-
+BAJAJCON         +4.8%  10-Apr-26      6  +42.2%  +47.4%  Y/Y/-
+ACE              +4.6%  10-Apr-26      1   -0.9%   +4.8%  Y/Y/-
+ADSL             +4.5%  05-May-26      1  +24.6%   +1.8%  Y/Y/-
+KROSS            +4.5%  07-May-26      1   +9.9%   +3.1%  Y/Y/-
+KERNEX           +4.3%  07-May-26      1  +49.3%  +28.9%  Y/Y/-
+TRITURBINE       +4.2%  17-Apr-26      3  +14.0%  +14.1%  Y/Y/-
+JBMA             +4.1%  18-Mar-26      2   +4.3%   +5.8%  Y/Y/-
+CRAFTSMAN        +4.0%  08-Apr-26      2  +16.6%  +11.4%  Y/Y/-
+SPARC            +3.7%  25-Mar-26      7  +35.5%  +19.4%  Y/Y/-
+GODFRYPHLP       +3.6%  29-Apr-26      2   +7.9%  +15.8%  Y/Y/-
+LUXIND           +3.6%  06-Apr-26      8  +56.7%  +54.9%  Y/Y/-
+ABDL             +3.4%  10-Apr-26      4  +29.2%  +13.3%  Y/Y/-
+APOLLO           +3.3%  09-Apr-26      4  +50.8%  +27.6%  Y/Y/-
+GRAPHITE         +3.2%  27-Mar-26      5  +12.1%  +15.7%  Y/Y/-
+AZAD             +3.2%  23-Apr-26      2  +44.3%  +49.6%  Y/Y/-
+INTELLECT        +3.1%  28-Apr-26      2   +9.0%   -0.7%  Y/Y/-
+MARINE           +3.0%  23-Apr-26      1  +28.0%  +22.5%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

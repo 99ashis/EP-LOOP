@@ -5,34 +5,34 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-DATAPATTNS      +12.7%  22-Jul-26        -       -  N/N/Y
-WAKEFIT         +11.9%  22-Jul-26        -       -  N/N/N
-UFLEX           +11.6%  22-Jul-26        -       -  Y/Y/Y
-PNGJL            +6.0%  22-Jul-26        -       -  Y/Y/Y
-CRISIL           +4.5%  22-Jul-26        -       -  Y/Y/Y
+DATAPATTNS      +12.7%  22-Jul-26    -2.8%   +0.3%  N/N/Y
+WAKEFIT         +11.9%  22-Jul-26    +4.4%  -16.1%  N/N/N
+UFLEX           +11.6%  22-Jul-26    -0.8%   +8.0%  Y/Y/Y
+PNGJL            +6.0%  22-Jul-26    +2.1%  -12.9%  Y/Y/Y
+CRISIL           +4.5%  22-Jul-26    +7.7%   -3.6%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-MPSLTD          +20.0%  15-May-26      2       -       -  Y/Y/Y
-CYIENTDLM       +12.1%  22-Apr-26      9       -       -  Y/Y/Y
-HUHTAMAKI       +10.5%  21-Jul-26      1       -       -  Y/Y/Y
-LOTUSDEV         +9.8%  21-Jul-26      1       -       -  Y/Y/Y
-M&MFIN           +8.1%  24-Jun-26      4       -       -  Y/Y/Y
-NEPHROPLUS       +7.4%  15-May-26      2       -       -  N/N/Y
-BLUESTONE        +6.5%  21-Jul-26      1       -       -  Y/Y/Y
-COSMOFIRST       +4.4%  23-Jun-26      2       -       -  Y/Y/Y
-GANDHAR          +4.0%  06-May-26      5       -       -  Y/Y/Y
-CHENNPETRO       +4.0%  16-Mar-26     19       -       -  Y/Y/Y
-RRKABEL          +3.7%  28-Apr-26     10       -       -  Y/Y/Y
-APOLLO           +3.7%  09-Apr-26     16       -       -  N/N/Y
-SENCO            +3.7%  06-Apr-26     12       -       -  Y/Y/Y
-AMAGI            +3.5%  17-Jun-26      7       -       -  Y/Y/Y
-KALYANKJIL       +3.3%  15-Jun-26      7       -       -  Y/Y/Y
-CARTRADE         +3.1%  06-May-26     11       -       -  N/Y/Y
-NILKAMAL         +3.0%  17-Jul-26      2       -       -  Y/Y/Y
-KERNEX           +3.0%  29-May-26     11       -       -  N/Y/Y
+MPSLTD          +20.0%  15-May-26      2  +16.1%  +26.6%  Y/Y/Y
+CYIENTDLM       +12.1%  22-Apr-26      9  +37.8%  +60.9%  Y/Y/Y
+HUHTAMAKI       +10.5%  21-Jul-26      1  +53.9%  +40.7%  Y/Y/Y
+LOTUSDEV         +9.8%  21-Jul-26      1   +5.1%   +1.9%  Y/Y/Y
+M&MFIN           +8.1%  24-Jun-26      4  +19.3%  +15.4%  Y/Y/Y
+NEPHROPLUS       +7.4%  15-May-26      2  -11.1%  +13.6%  N/N/Y
+BLUESTONE        +6.5%  21-Jul-26      1  +27.3%  +30.8%  Y/Y/Y
+COSMOFIRST       +4.4%  23-Jun-26      2  +10.2%  +13.4%  Y/Y/Y
+GANDHAR          +4.0%  06-May-26      5  +38.9%  +60.3%  Y/Y/Y
+CHENNPETRO       +4.0%  16-Mar-26     19   +0.3%  +15.3%  Y/Y/Y
+RRKABEL          +3.7%  28-Apr-26     10   +3.5%  +61.4%  Y/Y/Y
+APOLLO           +3.7%  09-Apr-26     16   -9.4%  +31.9%  N/N/Y
+SENCO            +3.7%  06-Apr-26     12   +4.8%  +14.3%  Y/Y/Y
+AMAGI            +3.5%  17-Jun-26      7  +39.1%  +54.5%  Y/Y/Y
+KALYANKJIL       +3.3%  15-Jun-26      7  +57.6%  +37.4%  Y/Y/Y
+CARTRADE         +3.1%  06-May-26     11  +26.4%  +58.8%  N/Y/Y
+NILKAMAL         +3.0%  17-Jul-26      2  +17.3%  +14.7%  Y/Y/Y
+KERNEX           +3.0%  29-May-26     11   +7.6%  +64.8%  N/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

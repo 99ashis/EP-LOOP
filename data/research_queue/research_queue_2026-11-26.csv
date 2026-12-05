@@ -1,8 +1,8 @@
 SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
 JWL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-25,222.46,1,238.69,7.3
-TDPOWERSYS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-11,609.9,9,616.8,5.07
-SUNTECK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-10-22,282.5,22,328.8,3.8
-IREDA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-09,119.65,10,127.0,1.8
-TIPSMUSIC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-12,682.25,29,777.75,1.67
-RELIANCE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,1300.0,15,1396.2,1.62
-GREAVESCOT,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-11-17,243.5,,,
+TDPOWERSYS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-11,609.9,10,616.8,5.07
+SUNTECK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-10-22,282.5,23,328.8,3.8
+IREDA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-09,119.65,11,127.0,1.8
+TIPSMUSIC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-12,682.25,30,777.75,1.67
+RELIANCE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,1300.0,16,1396.2,1.62
+ASHOKA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-11,114.38,,,

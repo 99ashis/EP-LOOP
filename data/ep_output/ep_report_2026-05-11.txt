@@ -5,33 +5,33 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SASKEN          +20.0%  11-May-26        -       -  Y/Y/-
-RAIN            +13.9%  11-May-26        -       -  Y/Y/-
-MAPMYINDIA      +12.6%  11-May-26        -       -  Y/Y/-
-IOLCP           +12.3%  11-May-26        -       -  Y/Y/-
-AFFLE            +8.7%  11-May-26        -       -  Y/Y/-
-KIMS             +8.4%  11-May-26        -       -  Y/Y/-
-TATACONSUM       +8.1%  11-May-26        -       -  Y/Y/-
-SYNGENE          +5.3%  11-May-26        -       -  Y/Y/-
-MOBIKWIK         +4.5%  11-May-26        -       -  Y/Y/-
+SASKEN          +20.0%  11-May-26    +7.6%  +10.0%  Y/Y/-
+RAIN            +13.9%  11-May-26   +23.7%  -11.2%  Y/Y/-
+MAPMYINDIA      +12.6%  11-May-26    -3.9%  -23.1%  Y/Y/-
+IOLCP           +12.3%  11-May-26   +21.9%  +27.7%  Y/Y/-
+AFFLE            +8.7%  11-May-26    +8.8%   -8.2%  Y/Y/-
+KIMS             +8.4%  11-May-26    +2.9%  +19.6%  Y/Y/-
+TATACONSUM       +8.1%  11-May-26    +3.6%   +3.0%  Y/Y/-
+SYNGENE          +5.3%  11-May-26    +2.1%   +1.0%  Y/Y/-
+MOBIKWIK         +4.5%  11-May-26   +11.4%   -3.0%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-DSSL             +9.4%  06-May-26      1       -       -  Y/Y/-
-BIRLACORPN       +6.8%  25-Mar-26      1       -       -  Y/Y/-
-CERA             +6.4%  08-May-26      1       -       -  Y/Y/-
-ATHERENERG       +6.0%  09-Apr-26      5       -       -  Y/Y/-
-BBOX             +5.3%  28-Apr-26      3       -       -  Y/Y/-
-HFCL             +5.2%  30-Apr-26      4       -       -  Y/Y/-
-DHAMPURSUG       +5.1%  30-Mar-26      3       -       -  Y/Y/-
-VIJAYA           +5.0%  08-May-26      1       -       -  Y/Y/-
-JBMA             +4.9%  18-Mar-26      3       -       -  Y/Y/-
-ENDURANCE        +4.0%  07-May-26      1       -       -  Y/Y/-
-JSLL             +3.4%  06-May-26      1       -       -  Y/Y/-
-KMEW             +3.3%  04-May-26      2       -       -  Y/Y/-
-SHARDACROP       +3.1%  07-Apr-26      7       -       -  Y/Y/-
+DSSL             +9.4%  06-May-26      1  +37.0%  +36.4%  Y/Y/-
+BIRLACORPN       +6.8%  25-Mar-26      1  +13.7%   -6.7%  Y/Y/-
+CERA             +6.4%  08-May-26      1  +13.2%  +15.7%  Y/Y/-
+ATHERENERG       +6.0%  09-Apr-26      5   +8.8%  +29.3%  Y/Y/-
+BBOX             +5.3%  28-Apr-26      3  +40.0%  +46.5%  Y/Y/-
+HFCL             +5.2%  30-Apr-26      4  +90.0%  +99.9%  Y/Y/-
+DHAMPURSUG       +5.1%  30-Mar-26      3  +11.0%  +26.9%  Y/Y/-
+VIJAYA           +5.0%  08-May-26      1  +33.0%  +32.9%  Y/Y/-
+JBMA             +4.9%  18-Mar-26      3   +6.2%  +12.3%  Y/Y/-
+ENDURANCE        +4.0%  07-May-26      1   +2.5%   +4.5%  Y/Y/-
+JSLL             +3.4%  06-May-26      1  +14.0%   +6.8%  Y/Y/-
+KMEW             +3.3%  04-May-26      2  +29.3%  +23.8%  Y/Y/-
+SHARDACROP       +3.1%  07-Apr-26      7   +6.3%   -2.2%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,55 +5,55 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ITI             +20.0%  02-Nov-26   -12.7%       -  N/N/N
-ENGINERSIN      +15.0%  02-Nov-26    -0.6%       -  N/N/N
-INOXGREEN       +14.5%  02-Nov-26   -38.4%       -  N/N/-
-INFOBEAN        +12.6%  02-Nov-26    -6.2%       -  N/N/N
-AFFLE           +12.3%  02-Nov-26    -9.8%       -  N/N/N
-PRAJIND         +12.2%  02-Nov-26   -20.2%       -  N/N/N
-DIXON           +12.0%  02-Nov-26   -13.7%       -  N/N/N
-KIRLOSBROS      +11.9%  02-Nov-26    -4.3%       -  N/N/N
-RELIANCE        +11.6%  02-Nov-26    -3.2%       -  N/N/N
-EUREKAFORB      +11.1%  02-Nov-26   -17.7%       -  N/N/N
-V2RETAIL         +9.3%  02-Nov-26   -26.7%       -  N/N/N
-INTELLECT        +5.2%  02-Nov-26   -20.7%       -  N/N/N
-DALBHARAT        +4.0%  02-Nov-26   -18.9%       -  N/N/N
+ITI             +20.0%  02-Nov-26   -12.7%  -16.0%  N/N/N
+ENGINERSIN      +15.0%  02-Nov-26    -0.6%  +19.6%  N/N/N
+INOXGREEN       +14.5%  02-Nov-26   -38.4%  -34.3%  N/N/-
+INFOBEAN        +12.6%  02-Nov-26    -6.2%  -12.9%  N/N/N
+AFFLE           +12.3%  02-Nov-26    -9.8%  -12.7%  N/N/N
+PRAJIND         +12.2%  02-Nov-26   -20.2%  -16.6%  N/N/N
+DIXON           +12.0%  02-Nov-26   -13.7%  -13.8%  N/N/N
+KIRLOSBROS      +11.9%  02-Nov-26    -4.3%   -7.8%  N/N/N
+RELIANCE        +11.6%  02-Nov-26    -3.2%   -2.2%  N/N/N
+EUREKAFORB      +11.1%  02-Nov-26   -17.7%  -24.9%  N/N/N
+V2RETAIL         +9.3%  02-Nov-26   -26.7%  -24.7%  N/N/N
+INTELLECT        +5.2%  02-Nov-26   -20.7%  -25.0%  N/N/N
+DALBHARAT        +4.0%  02-Nov-26   -18.9%  -19.8%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-WELSPUNLIV      +10.6%  15-May-26     18  +10.8%       -  N/Y/Y         Results 30-Oct-26 (1d ago)
-BECTORFOOD      +10.4%  16-Jul-26      9  -14.7%       -  N/N/N
-BOROLTD          +9.1%  30-Oct-26      1  +18.9%       -  Y/Y/Y
-SAMBHV           +8.4%  20-Aug-26      9  +21.4%       -  N/Y/Y
-ZENTEC           +8.3%  09-Apr-26     19   -1.6%       -  N/N/N
-RKFORGE          +7.6%  21-Apr-26     15   -3.3%       -  N/N/N
-JINDALSAW        +6.7%  11-Mar-26     21  -16.1%       -  N/N/N
-AGIIL            +6.5%  27-Oct-26      2   -5.8%       -  N/N/N
-TITAGARH         +6.3%  07-Apr-26     11  -16.7%       -  N/N/N
-THELEELA         +5.8%  15-Jun-26     10  +23.8%       -  Y/Y/Y
-INDGN            +5.6%  03-Aug-26      3   +5.2%       -  N/N/Y
-MOBIKWIK         +5.5%  11-Sep-26      4  +10.8%       -  N/Y/Y         Results 02-Nov-26 (today)
-RATNAVEER        +5.3%  17-Jun-26     20  +28.5%       -  Y/Y/Y
-PASHUPATI        +5.2%  26-Oct-26      5  +71.6%       -  Y/Y/Y
-CUPID            +4.9%  09-Jul-26     16  +18.7%       -  N/Y/Y
-CARBORUNIV       +4.8%  02-Apr-26     19   +0.8%       -  N/N/N
-WHEELS           +4.7%  29-Apr-26     21   -0.6%       -  N/N/Y         Results 29-Oct-26 (2d ago)
-AARTIDRUGS       +4.3%  28-Oct-26      1   +5.4%       -  Y/Y/Y         Results 03-Nov-26 (in 1d)
-KMEW             +4.2%  29-Sep-26      4  +17.1%       -  N/Y/Y
-POONAWALLA       +4.1%  29-Oct-26      2   +9.6%       -  Y/Y/Y
-GRAPHITE         +4.1%  23-Jul-26      8   -7.0%       -  N/N/Y         Results 03-Nov-26 (in 1d)
-JYOTICNC         +4.0%  05-Jun-26     16   -3.6%       -  N/N/Y
-PARAGMILK        +4.0%  21-Aug-26      9  -10.5%       -  N/N/N         Results 03-Nov-26 (in 1d)
-GANDHAR          +3.9%  06-May-26     14   -0.8%       -  N/N/Y
-SMLMAH           +3.8%  29-Jul-26     16  -18.1%       -  N/N/N
-OMNI             +3.5%  01-Oct-26      7  +26.6%       -  Y/Y/Y         Results 04-Nov-26 (in 2d)
-RUBICON          +3.5%  09-Apr-26     23   -6.0%       -  Y/N/Y
-CARTRADE         +3.5%  06-May-26     21  -21.3%       -  N/N/N
-ACMESOLAR        +3.5%  27-Mar-26     18   -0.3%       -  N/N/Y
-MARSONS          +3.4%  30-Oct-26      1  +25.1%       -  Y/Y/Y
-ADANIPOWER       +3.4%  12-Mar-26     19   -3.8%       -  N/N/N
+WELSPUNLIV      +10.6%  15-May-26     18  +10.8%  +43.9%  N/Y/Y         Results 30-Oct-26 (1d ago)
+BECTORFOOD      +10.4%  16-Jul-26      9  -14.7%   -5.9%  N/N/N
+BOROLTD          +9.1%  30-Oct-26      1  +18.9%  +27.0%  Y/Y/Y
+SAMBHV           +8.4%  20-Aug-26      9  +21.4%  +29.6%  N/Y/Y
+ZENTEC           +8.3%  09-Apr-26     19   -1.6%   +1.9%  N/N/N
+RKFORGE          +7.6%  21-Apr-26     15   -3.3%   +1.5%  N/N/N
+JINDALSAW        +6.7%  11-Mar-26     21  -16.1%   -6.2%  N/N/N
+AGIIL            +6.5%  27-Oct-26      2   -5.8%  -14.2%  N/N/N
+TITAGARH         +6.3%  07-Apr-26     11  -16.7%  -15.4%  N/N/N
+THELEELA         +5.8%  15-Jun-26     10  +23.8%  +34.4%  Y/Y/Y
+INDGN            +5.6%  03-Aug-26      3   +5.2%  +13.5%  N/N/Y
+MOBIKWIK         +5.5%  11-Sep-26      4  +10.8%  +11.5%  N/Y/Y         Results 02-Nov-26 (today)
+RATNAVEER        +5.3%  17-Jun-26     20  +28.5%  +79.7%  Y/Y/Y
+PASHUPATI        +5.2%  26-Oct-26      5  +71.6%  +66.7%  Y/Y/Y
+CUPID            +4.9%  09-Jul-26     16  +18.7%  +44.0%  N/Y/Y
+CARBORUNIV       +4.8%  02-Apr-26     19   +0.8%   +3.1%  N/N/N
+WHEELS           +4.7%  29-Apr-26     21   -0.6%  +52.2%  N/N/Y         Results 29-Oct-26 (2d ago)
+AARTIDRUGS       +4.3%  28-Oct-26      1   +5.4%  +12.7%  Y/Y/Y         Results 03-Nov-26 (in 1d)
+KMEW             +4.2%  29-Sep-26      4  +17.1%  +29.8%  N/Y/Y
+POONAWALLA       +4.1%  29-Oct-26      2   +9.6%   +5.9%  Y/Y/Y
+GRAPHITE         +4.1%  23-Jul-26      8   -7.0%   +9.8%  N/N/Y         Results 03-Nov-26 (in 1d)
+JYOTICNC         +4.0%  05-Jun-26     16   -3.6%  +14.4%  N/N/Y
+PARAGMILK        +4.0%  21-Aug-26      9  -10.5%   +7.6%  N/N/N         Results 03-Nov-26 (in 1d)
+GANDHAR          +3.9%  06-May-26     14   -0.8%  +13.3%  N/N/Y
+SMLMAH           +3.8%  29-Jul-26     16  -18.1%   -5.3%  N/N/N
+OMNI             +3.5%  01-Oct-26      7  +26.6%  +16.9%  Y/Y/Y         Results 04-Nov-26 (in 2d)
+RUBICON          +3.5%  09-Apr-26     23   -6.0%  +13.8%  Y/N/Y
+CARTRADE         +3.5%  06-May-26     21  -21.3%  -14.4%  N/N/N
+ACMESOLAR        +3.5%  27-Mar-26     18   -0.3%  +13.6%  N/N/Y
+MARSONS          +3.4%  30-Oct-26      1  +25.1%  +45.0%  Y/Y/Y
+ADANIPOWER       +3.4%  12-Mar-26     19   -3.8%   -2.4%  N/N/N
 
 SUSTAINED EP
 ------------------------------------------------------------

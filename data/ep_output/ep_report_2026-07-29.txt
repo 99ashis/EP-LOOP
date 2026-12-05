@@ -5,68 +5,68 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SMLMAH          +20.0%  29-Jul-26        -       -  N/N/N
-APCOTEXIND      +15.3%  29-Jul-26        -       -  Y/Y/Y
-TIL             +12.8%  29-Jul-26        -       -  Y/Y/Y
-KAYNES          +12.7%  29-Jul-26        -       -  N/Y/N
-PARADEEP        +12.4%  29-Jul-26        -       -  N/Y/Y
-ARTEMISMED       +7.7%  29-Jul-26        -       -  Y/Y/Y
-SWIGGY           +7.0%  29-Jul-26        -       -  Y/Y/Y
-SULA             +6.1%  29-Jul-26        -       -  Y/Y/N
-TI               +4.8%  29-Jul-26        -       -  N/Y/Y
-PATANJALI        +4.1%  29-Jul-26        -       -  N/N/N
+SMLMAH          +20.0%  29-Jul-26    -6.2%   +0.2%  N/N/N
+APCOTEXIND      +15.3%  29-Jul-26   +13.1%  +45.0%  Y/Y/Y
+TIL             +12.8%  29-Jul-26   +26.9%  +16.1%  Y/Y/Y
+KAYNES          +12.7%  29-Jul-26    +3.8%  -22.1%  N/Y/N
+PARADEEP        +12.4%  29-Jul-26    +8.1%   +6.0%  N/Y/Y
+ARTEMISMED       +7.7%  29-Jul-26    +3.9%  +11.6%  Y/Y/Y
+SWIGGY           +7.0%  29-Jul-26    +3.4%   -2.6%  Y/Y/Y
+SULA             +6.1%  29-Jul-26    +0.1%  -11.3%  Y/Y/N
+TI               +4.8%  29-Jul-26    +0.9%   -6.2%  N/Y/Y
+PATANJALI        +4.1%  29-Jul-26   -20.4%  -27.3%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-COMSYN          +16.0%  02-Jul-26      3       -       -  N/Y/Y
-PCBL            +14.9%  25-Mar-26      9       -       -  N/Y/Y
-SHK             +13.5%  21-Jul-26      1       -       -  Y/Y/Y
-FSL             +11.6%  06-May-26      7       -       -  Y/Y/Y
-MACPOWER         +8.4%  29-Jun-26      1       -       -  N/Y/Y
-VADILALIND       +7.8%  01-Jun-26      3       -       -  Y/Y/Y
-JSFB             +7.8%  21-Apr-26     12       -       -  Y/Y/Y
-DEEPINDS         +7.1%  20-Mar-26     10       -       -  Y/Y/Y
-HONAUT           +6.9%  21-May-26      2       -       -  N/Y/Y
-CRAFTSMAN        +6.7%  08-Apr-26      8       -       -  Y/Y/Y
-NEWGEN           +6.7%  02-Jun-26      4       -       -  Y/Y/Y
-SONATSOFTW       +6.7%  16-Apr-26      5       -       -  Y/Y/Y
-SUVEN            +6.5%  18-May-26     12       -       -  N/Y/Y
-KPITTECH         +6.0%  24-Jul-26      1       -       -  Y/N/N
-CONCORDBIO       +5.9%  02-Jun-26      6       -       -  N/N/Y
-BLSE             +5.7%  01-Jul-26      3       -       -  Y/Y/Y
-IGIL             +5.5%  17-Mar-26      7       -       -  N/N/N
-ZYDUSWELL        +5.5%  16-Mar-26     12       -       -  N/Y/Y
-M&MFIN           +5.4%  24-Jun-26      5       -       -  Y/Y/Y
-BLUEJET          +5.4%  25-May-26      7       -       -  N/Y/Y
-GAEL             +5.0%  24-Jul-26      2       -       -  Y/N/Y
-DIACABS          +5.0%  14-May-26     14       -       -  Y/Y/Y
-GLAND            +4.8%  18-May-26      6       -       -  N/Y/Y
-RAMRAT           +4.7%  17-Apr-26      3       -       -  Y/Y/Y
-AMAGI            +4.5%  17-Jun-26      9       -       -  Y/Y/Y
-NEULANDLAB       +4.4%  04-May-26      4       -       -  N/Y/Y
-RELAXO           +4.4%  29-May-26      5       -       -  N/Y/Y
-SAKSOFT          +4.3%  25-Jun-26      5       -       -  N/Y/Y
-LALPATHLAB       +4.3%  04-May-26      6       -       -  Y/Y/Y
-HEXT             +4.2%  01-Jul-26      2       -       -  Y/Y/Y
-KIRLPNU          +4.2%  20-Apr-26     11       -       -  N/N/N
-SHADOWFAX        +4.2%  15-May-26     11       -       -  N/N/Y
-EPACKPEB         +4.2%  11-Jun-26      8       -       -  N/Y/Y
-ASTRAMICRO       +4.1%  25-May-26      9       -       -  N/Y/Y
-ABDL             +4.0%  10-Apr-26     10       -       -  N/Y/Y
-ASHAPURMIN       +3.9%  16-Apr-26      8       -       -  Y/Y/Y
-BSOFT            +3.8%  10-Jul-26      3       -       -  Y/N/N
-ATHERENERG       +3.7%  09-Apr-26     16       -       -  N/Y/Y
-DREDGECORP       +3.6%  19-May-26      8       -       -  Y/N/Y
-JUSTDIAL         +3.5%  13-Jul-26      2       -       -  Y/Y/Y
-POONAWALLA       +3.4%  19-Jun-26      3       -       -  N/Y/Y
-REDINGTON        +3.4%  18-Jun-26      3       -       -  Y/Y/Y
-SHANTIGOLD       +3.4%  06-May-26      4       -       -  Y/N/Y
-KALYANKJIL       +3.3%  15-Jun-26      9       -       -  Y/Y/Y
-HEG              +3.3%  27-Mar-26     11       -       -  Y/Y/Y
-WELCORP          +3.3%  23-Apr-26      9       -       -  Y/Y/Y
-ACMESOLAR        +3.1%  27-Mar-26     10       -       -  N/Y/Y
+COMSYN          +16.0%  02-Jul-26      3   +4.0%  +14.0%  N/Y/Y
+PCBL            +14.9%  25-Mar-26      9   +4.1%   +7.7%  N/Y/Y
+SHK             +13.5%  21-Jul-26      1   +6.2%   -3.4%  Y/Y/Y
+FSL             +11.6%  06-May-26      7   +5.7%  +21.1%  Y/Y/Y
+MACPOWER         +8.4%  29-Jun-26      1  +27.2%  +13.0%  N/Y/Y
+VADILALIND       +7.8%  01-Jun-26      3  +10.9%  +41.6%  Y/Y/Y
+JSFB             +7.8%  21-Apr-26     12  +10.4%  +14.0%  Y/Y/Y
+DEEPINDS         +7.1%  20-Mar-26     10   -0.3%   +2.5%  Y/Y/Y
+HONAUT           +6.9%  21-May-26      2   +3.5%  +19.0%  N/Y/Y
+CRAFTSMAN        +6.7%  08-Apr-26      8   -1.5%  +18.9%  Y/Y/Y
+NEWGEN           +6.7%  02-Jun-26      4  +10.7%   +2.0%  Y/Y/Y
+SONATSOFTW       +6.7%  16-Apr-26      5  +13.3%  +14.8%  Y/Y/Y
+SUVEN            +6.5%  18-May-26     12   +8.0%  +36.9%  N/Y/Y
+KPITTECH         +6.0%  24-Jul-26      1  -21.4%  -22.5%  Y/N/N
+CONCORDBIO       +5.9%  02-Jun-26      6  -10.0%   +8.1%  N/N/Y
+BLSE             +5.7%  01-Jul-26      3  +19.7%  +41.1%  Y/Y/Y
+IGIL             +5.5%  17-Mar-26      7  -11.9%   -6.9%  N/N/N
+ZYDUSWELL        +5.5%  16-Mar-26     12   +9.1%   +6.1%  N/Y/Y
+M&MFIN           +5.4%  24-Jun-26      5  +24.4%  +18.3%  Y/Y/Y
+BLUEJET          +5.4%  25-May-26      7  +12.4%  +26.8%  N/Y/Y
+GAEL             +5.0%  24-Jul-26      2   -1.4%   -1.4%  Y/N/Y
+DIACABS          +5.0%  14-May-26     14  +48.3% +101.8%  Y/Y/Y
+GLAND            +4.8%  18-May-26      6   +8.8%  +36.8%  N/Y/Y
+RAMRAT           +4.7%  17-Apr-26      3  +13.7%   -3.8%  Y/Y/Y
+AMAGI            +4.5%  17-Jun-26      9  +45.1%  +50.1%  Y/Y/Y
+NEULANDLAB       +4.4%  04-May-26      4   +9.7%  +23.9%  N/Y/Y
+RELAXO           +4.4%  29-May-26      5  +13.8%  +29.6%  N/Y/Y
+SAKSOFT          +4.3%  25-Jun-26      5  +12.1%  +14.0%  N/Y/Y
+LALPATHLAB       +4.3%  04-May-26      6  +10.7%  +30.1%  Y/Y/Y
+HEXT             +4.2%  01-Jul-26      2  +18.2%  +30.6%  Y/Y/Y
+KIRLPNU          +4.2%  20-Apr-26     11  -12.4%   -6.0%  N/N/N
+SHADOWFAX        +4.2%  15-May-26     11   -8.3%  +23.3%  N/N/Y
+EPACKPEB         +4.2%  11-Jun-26      8   -1.4%  +24.6%  N/Y/Y
+ASTRAMICRO       +4.1%  25-May-26      9  +15.9%  +49.5%  N/Y/Y
+ABDL             +4.0%  10-Apr-26     10   -2.2%  +14.7%  N/Y/Y
+ASHAPURMIN       +3.9%  16-Apr-26      8   -4.9%   +6.0%  Y/Y/Y
+BSOFT            +3.8%  10-Jul-26      3   -8.4%  -20.7%  Y/N/N
+ATHERENERG       +3.7%  09-Apr-26     16  +16.0%  +26.7%  N/Y/Y
+DREDGECORP       +3.6%  19-May-26      8   -4.2%  +11.5%  Y/N/Y
+JUSTDIAL         +3.5%  13-Jul-26      2  +33.9%  +36.6%  Y/Y/Y
+POONAWALLA       +3.4%  19-Jun-26      3  +15.6%   +9.8%  N/Y/Y
+REDINGTON        +3.4%  18-Jun-26      3  +13.6%  +26.9%  Y/Y/Y
+SHANTIGOLD       +3.4%  06-May-26      4   -6.9%   +5.7%  Y/N/Y
+KALYANKJIL       +3.3%  15-Jun-26      9  +57.9%  +45.5%  Y/Y/Y
+HEG              +3.3%  27-Mar-26     11  +18.9%   +7.3%  Y/Y/Y
+WELCORP          +3.3%  23-Apr-26      9  +18.1%  +27.8%  Y/Y/Y
+ACMESOLAR        +3.1%  27-Mar-26     10   +1.4%  +15.5%  N/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

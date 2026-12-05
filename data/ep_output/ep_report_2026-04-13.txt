@@ -5,36 +5,36 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-KECL            +10.7%  13-Apr-26        -       -  Y/Y/-
-KIRLOSBROS      +10.6%  13-Apr-26        -       -  Y/Y/-
-PURVA           +10.6%  13-Apr-26        -       -  Y/N/-
-KRN              +8.3%  13-Apr-26        -       -  Y/Y/-
-RATNAVEER        +7.8%  13-Apr-26        -       -  Y/N/-
-ONESOURCE        +7.4%  13-Apr-26        -       -  Y/Y/-
-NTPCGREEN        +7.3%  13-Apr-26        -       -  Y/Y/-
-TATAINVEST       +7.1%  13-Apr-26        -       -  Y/Y/-
-WAAREERTL        +5.8%  13-Apr-26        -       -  Y/Y/-
-SARDAEN          +4.4%  13-Apr-26        -       -  Y/Y/-
+KECL            +10.7%  13-Apr-26   +18.5%  +10.3%  Y/Y/-
+KIRLOSBROS      +10.6%  13-Apr-26    +3.1%   +3.0%  Y/Y/-
+PURVA           +10.6%  13-Apr-26    -8.1%  -11.3%  Y/N/-
+KRN              +8.3%  13-Apr-26   +10.1%  +38.4%  Y/Y/-
+RATNAVEER        +7.8%  13-Apr-26    -3.7%   +2.4%  Y/N/-
+ONESOURCE        +7.4%  13-Apr-26   +13.5%  -13.8%  Y/Y/-
+NTPCGREEN        +7.3%  13-Apr-26   +12.4%  +10.7%  Y/Y/-
+TATAINVEST       +7.1%  13-Apr-26    +1.6%   +2.7%  Y/Y/-
+WAAREERTL        +5.8%  13-Apr-26    +9.9%   +4.6%  Y/Y/-
+SARDAEN          +4.4%  13-Apr-26   +13.2%  +17.7%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-EIEL            +15.0%  01-Apr-26      2       -       -  Y/Y/-
-NIACL           +10.2%  10-Apr-26      1       -       -  Y/Y/-
-INOXINDIA        +8.2%  10-Apr-26      1       -       -  Y/Y/-
-THERMAX          +6.2%  09-Apr-26      2       -       -  Y/Y/-
-ACMESOLAR        +5.7%  27-Mar-26      1       -       -  Y/Y/-
-ZYDUSWELL        +5.7%  16-Mar-26      4       -       -  Y/Y/-
-ATHERENERG       +5.2%  09-Apr-26      2       -       -  Y/Y/-
-AEQUS            +5.1%  10-Apr-26      1       -       -  Y/Y/-
-APOLLOPIPE       +4.5%  11-Mar-26      5       -       -  Y/Y/-
-TATACHEM         +4.0%  02-Apr-26      2       -       -  Y/Y/-
-ITDC             +3.6%  09-Apr-26      2       -       -  Y/Y/-
-GUJALKALI        +3.5%  19-Mar-26      5       -       -  Y/Y/-
-CPPLUS           +3.2%  25-Mar-26      2       -       -  Y/Y/-
-ADANIPOWER       +3.1%  12-Mar-26      4       -       -  Y/Y/-
-GALLANTT         +3.1%  07-Apr-26      2       -       -  Y/Y/-
+EIEL            +15.0%  01-Apr-26      2  +10.8%   -5.1%  Y/Y/-
+NIACL           +10.2%  10-Apr-26      1   +7.4%   +8.9%  Y/Y/-
+INOXINDIA        +8.2%  10-Apr-26      1  +19.0%  +17.9%  Y/Y/-
+THERMAX          +6.2%  09-Apr-26      2  +20.3%  +24.6%  Y/Y/-
+ACMESOLAR        +5.7%  27-Mar-26      1  +20.9%  +22.9%  Y/Y/-
+ZYDUSWELL        +5.7%  16-Mar-26      4  +25.3%  +13.4%  Y/Y/-
+ATHERENERG       +5.2%  09-Apr-26      2  +25.0%  +33.9%  Y/Y/-
+AEQUS            +5.1%  10-Apr-26      1   +8.3%   +6.1%  Y/Y/-
+APOLLOPIPE       +4.5%  11-Mar-26      5  +37.8%  +56.0%  Y/Y/-
+TATACHEM         +4.0%  02-Apr-26      2   +1.4%   -4.1%  Y/Y/-
+ITDC             +3.6%  09-Apr-26      2  +19.7%  +12.9%  Y/Y/-
+GUJALKALI        +3.5%  19-Mar-26      5  +31.0%  +32.5%  Y/Y/-
+CPPLUS           +3.2%  25-Mar-26      2  +30.7%  +43.8%  Y/Y/-
+ADANIPOWER       +3.1%  12-Mar-26      4  +26.9%  +28.7%  Y/Y/-
+GALLANTT         +3.1%  07-Apr-26      2  +22.7%  +21.2%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

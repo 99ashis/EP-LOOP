@@ -5,62 +5,62 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-BHARATWIRE      +20.0%  17-Apr-26        -       -  Y/Y/-
-ADFFOODS        +15.2%  17-Apr-26        -       -  Y/Y/-
-STYLEBAAZA      +13.9%  17-Apr-26        -       -  Y/N/-
-RAMRAT          +12.8%  17-Apr-26        -       -  Y/Y/-
-NAVA            +12.2%  17-Apr-26        -       -  Y/Y/-
-STALLION         +8.8%  17-Apr-26        -       -  Y/Y/-
-IRCON            +8.7%  17-Apr-26        -       -  Y/Y/-
-GUJGASLTD        +8.1%  17-Apr-26        -       -  Y/N/-
-TRITURBINE       +7.9%  17-Apr-26        -       -  Y/Y/-
-SHAKTIPUMP       +7.3%  17-Apr-26        -       -  Y/N/-
-COLPAL           +6.5%  17-Apr-26        -       -  Y/N/-
-ENGINERSIN       +5.9%  17-Apr-26        -       -  Y/Y/-
-CRISIL           +5.1%  17-Apr-26        -       -  Y/N/-
+BHARATWIRE      +20.0%  17-Apr-26    +7.5%   +7.5%  Y/Y/-
+ADFFOODS        +15.2%  17-Apr-26    +1.2%   +5.2%  Y/Y/-
+STYLEBAAZA      +13.9%  17-Apr-26    +0.7%  +19.7%  Y/N/-
+RAMRAT          +12.8%  17-Apr-26   +12.3%  +19.7%  Y/Y/-
+NAVA            +12.2%  17-Apr-26    +7.6%  +15.0%  Y/Y/-
+STALLION         +8.8%  17-Apr-26   +23.9%       -  Y/Y/-
+IRCON            +8.7%  17-Apr-26    +1.5%   -8.7%  Y/Y/-
+GUJGASLTD        +8.1%  17-Apr-26   -14.9%  -14.4%  Y/N/-
+TRITURBINE       +7.9%  17-Apr-26    -0.3%   -3.4%  Y/Y/-
+SHAKTIPUMP       +7.3%  17-Apr-26    +4.8%  -22.3%  Y/N/-
+COLPAL           +6.5%  17-Apr-26   -10.5%   -2.6%  Y/N/-
+ENGINERSIN       +5.9%  17-Apr-26    +5.0%  +21.3%  Y/Y/-
+CRISIL           +5.1%  17-Apr-26    -4.7%  -10.8%  Y/N/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-APOLLO          +16.8%  09-Apr-26      1       -       -  Y/Y/-
-ANGELONE        +10.2%  18-Mar-26      6       -       -  Y/N/-
-BAJAJCON         +9.6%  10-Apr-26      2       -       -  Y/Y/-
-CPPLUS           +7.9%  25-Mar-26      4       -       -  Y/Y/-
-COHANCE          +7.6%  10-Apr-26      1       -       -  Y/Y/-
-AEQUS            +6.8%  10-Apr-26      3       -       -  Y/Y/-
-JINDALSAW        +6.7%  11-Mar-26      3       -       -  Y/Y/-
-ABDL             +6.4%  10-Apr-26      3       -       -  Y/Y/-
-CHENNPETRO       +6.2%  16-Mar-26      4       -       -  N/Y/-
-ZENTEC           +6.0%  09-Apr-26      1       -       -  Y/Y/-
-CARBORUNIV       +6.0%  02-Apr-26      3       -       -  Y/Y/-
-ACMESOLAR        +6.0%  27-Mar-26      2       -       -  Y/Y/-
-ATGL             +5.9%  11-Mar-26      4       -       -  Y/Y/-
-SCI              +5.9%  16-Apr-26      1       -       -  Y/Y/-
-AVANTIFEED       +5.8%  10-Apr-26      1       -       -  Y/Y/-
-MANINDS          +5.7%  08-Apr-26      3       -       -  Y/Y/-
-CAPACITE         +5.5%  17-Mar-26      3       -       -  Y/Y/-
-KRN              +5.3%  13-Apr-26      3       -       -  Y/Y/-
-WAAREERTL        +5.3%  13-Apr-26      2       -       -  Y/Y/-
-AEROFLEX         +5.1%  24-Mar-26      4       -       -  Y/Y/-
-INFOBEAN         +4.7%  10-Apr-26      1       -       -  Y/N/-
-DMART            +4.5%  01-Apr-26      2       -       -  Y/Y/-
-AGIIL            +4.4%  09-Apr-26      2       -       -  Y/Y/-
-GUJALKALI        +4.3%  19-Mar-26      7       -       -  Y/Y/-
-COCHINSHIP       +4.2%  01-Apr-26      3       -       -  Y/Y/-
-KIOCL            +4.2%  20-Mar-26      2       -       -  Y/Y/-
-PARAS            +4.2%  15-Apr-26      1       -       -  Y/Y/-
-SIEMENS          +4.0%  15-Apr-26      1       -       -  Y/Y/-
-GRSE             +4.0%  01-Apr-26      2       -       -  Y/Y/-
-LUXIND           +3.9%  06-Apr-26      5       -       -  Y/Y/-
-KPRMILL          +3.8%  12-Mar-26      1       -       -  Y/Y/-
-CHOLAHLDNG       +3.7%  08-Apr-26      1       -       -  Y/N/-
-SHRIPISTON       +3.6%  10-Apr-26      1       -       -  Y/Y/-
-FACT             +3.5%  10-Mar-26      4       -       -  Y/Y/-
-UTIAMC           +3.5%  15-Apr-26      1       -       -  Y/Y/-
-RUBICON          +3.2%  09-Apr-26      2       -       -  Y/Y/-
-CUB              +3.2%  16-Mar-26      4       -       -  Y/N/-
-ADANIENSOL       +3.0%  10-Apr-26      2       -       -  Y/Y/-
+APOLLO          +16.8%  09-Apr-26      1   +0.9%   +0.8%  Y/Y/-
+ANGELONE        +10.2%  18-Mar-26      6  +22.1%  -84.5%  Y/N/-
+BAJAJCON         +9.6%  10-Apr-26      2   +9.8%  +54.8%  Y/Y/-
+CPPLUS           +7.9%  25-Mar-26      4  +33.7%  +51.3%  Y/Y/-
+COHANCE          +7.6%  10-Apr-26      1  +21.1%  -15.5%  Y/Y/-
+AEQUS            +6.8%  10-Apr-26      3  +16.0%  +16.7%  Y/Y/-
+JINDALSAW        +6.7%  11-Mar-26      3  +21.1%  +40.6%  Y/Y/-
+ABDL             +6.4%  10-Apr-26      3  +14.1%  +15.2%  Y/Y/-
+CHENNPETRO       +6.2%  16-Mar-26      4  +10.4%  +22.8%  N/Y/-
+ZENTEC           +6.0%  09-Apr-26      1  +15.7%  +26.8%  Y/Y/-
+CARBORUNIV       +6.0%  02-Apr-26      3   +9.2%  +12.9%  Y/Y/-
+ACMESOLAR        +6.0%  27-Mar-26      2  +25.7%  +31.5%  Y/Y/-
+ATGL             +5.9%  11-Mar-26      4  +19.2%  +11.1%  Y/Y/-
+SCI              +5.9%  16-Apr-26      1  +11.1%  +39.8%  Y/Y/-
+AVANTIFEED       +5.8%  10-Apr-26      1   +7.6%  +74.7%  Y/Y/-
+MANINDS          +5.7%  08-Apr-26      3  +16.2%  +51.6%  Y/Y/-
+CAPACITE         +5.5%  17-Mar-26      3   +3.7%   +6.5%  Y/Y/-
+KRN              +5.3%  13-Apr-26      3  +24.3%  +72.9%  Y/Y/-
+WAAREERTL        +5.3%  13-Apr-26      2  +29.3%   +8.9%  Y/Y/-
+AEROFLEX         +5.1%  24-Mar-26      4  +32.6%  +68.4%  Y/Y/-
+INFOBEAN         +4.7%  10-Apr-26      1  -74.0%  -75.2%  Y/N/-
+DMART            +4.5%  01-Apr-26      2  +17.9%  +19.2%  Y/Y/-
+AGIIL            +4.4%  09-Apr-26      2  +19.4%  +28.2%  Y/Y/-
+GUJALKALI        +4.3%  19-Mar-26      7  +48.5%  +47.5%  Y/Y/-
+COCHINSHIP       +4.2%  01-Apr-26      3   +3.2%   +0.3%  Y/Y/-
+KIOCL            +4.2%  20-Mar-26      2  +18.6%  +12.7%  Y/Y/-
+PARAS            +4.2%  15-Apr-26      1  +25.3%  +18.0%  Y/Y/-
+SIEMENS          +4.0%  15-Apr-26      1  +10.2%  +24.4%  Y/Y/-
+GRSE             +4.0%  01-Apr-26      2   +9.0%  +10.0%  Y/Y/-
+LUXIND           +3.9%  06-Apr-26      5  +61.8%  +50.0%  Y/Y/-
+KPRMILL          +3.8%  12-Mar-26      1   +1.1%   +8.1%  Y/Y/-
+CHOLAHLDNG       +3.7%  08-Apr-26      1   -2.7%   -9.6%  Y/N/-
+SHRIPISTON       +3.6%  10-Apr-26      1  +18.0%  +21.9%  Y/Y/-
+FACT             +3.5%  10-Mar-26      4  +21.5%   +4.0%  Y/Y/-
+UTIAMC           +3.5%  15-Apr-26      1   +0.5%   -3.9%  Y/Y/-
+RUBICON          +3.2%  09-Apr-26      2  +13.9%  +32.1%  Y/Y/-
+CUB              +3.2%  16-Mar-26      4  -10.7%   -6.4%  Y/N/-
+ADANIENSOL       +3.0%  10-Apr-26      2  +22.8%  +34.6%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,35 +5,35 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-GENESYS         +20.0%  25-Aug-26        -       -  N/N/N
-FMGOETZE        +10.5%  25-Aug-26        -       -  Y/Y/Y
-GIPCL            +6.9%  25-Aug-26        -       -  Y/Y/Y
-GODREJAGRO       +6.5%  25-Aug-26        -       -  Y/Y/N
+GENESYS         +20.0%  25-Aug-26   -48.8%  -35.8%  N/N/N
+FMGOETZE        +10.5%  25-Aug-26    +1.9%  +11.4%  Y/Y/Y
+GIPCL            +6.9%  25-Aug-26    +6.2%   +4.2%  Y/Y/Y
+GODREJAGRO       +6.5%  25-Aug-26    +0.6%   -4.4%  Y/Y/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-FACT            +11.7%  10-Mar-26      6       -       -  N/N/N
-APOLLOPIPE       +8.9%  11-Mar-26     16       -       -  Y/Y/Y
-CYIENT           +7.7%  19-Aug-26      1       -       -  Y/Y/Y
-NITINSPIN        +7.5%  18-Aug-26      1       -       -  Y/Y/Y
-PARADEEP         +6.8%  29-Jul-26      1       -       -  Y/Y/Y
-ENTERO           +6.8%  24-Jun-26      5       -       -  Y/Y/Y
-PAYTM            +5.8%  10-Aug-26      1       -       -  Y/Y/Y
-SKYGOLD          +5.5%  29-Apr-26     20       -       -  Y/Y/Y
-BALAMINES        +5.3%  04-May-26     20       -       -  Y/Y/Y
-WAKEFIT          +5.3%  18-Aug-26      2       -       -  Y/Y/Y
-ANGELONE         +5.2%  18-Mar-26     12       -       -  N/N/N
-CYIENTDLM        +4.5%  22-Apr-26     13       -       -  Y/Y/Y
-PARAGMILK        +3.9%  21-Aug-26      2       -       -  Y/Y/Y
-PINELABS         +3.9%  27-May-26      9       -       -  Y/Y/N
-DCBBANK          +3.8%  21-Aug-26      1       -       -  Y/Y/Y
-ABDL             +3.8%  10-Apr-26     12       -       -  N/N/Y
-ADANIENT         +3.7%  14-May-26      5       -       -  N/N/Y
-SGMART           +3.2%  08-May-26      9       -       -  Y/Y/Y
-UNICHEMLAB       +3.2%  10-Jun-26      5       -       -  N/N/Y
-ECLERX           +3.1%  03-Jul-26      8       -       -  N/Y/Y
+FACT            +11.7%  10-Mar-26      6   -9.1%  -14.2%  N/N/N
+APOLLOPIPE       +8.9%  11-Mar-26     16  +18.4%  +16.0%  Y/Y/Y
+CYIENT           +7.7%  19-Aug-26      1   +4.1%   -3.7%  Y/Y/Y
+NITINSPIN        +7.5%  18-Aug-26      1   +2.3%  +14.8%  Y/Y/Y
+PARADEEP         +6.8%  29-Jul-26      1   +3.5%  +14.8%  Y/Y/Y
+ENTERO           +6.8%  24-Jun-26      5  +22.5%  +24.2%  Y/Y/Y
+PAYTM            +5.8%  10-Aug-26      1  +16.4%  +41.3%  Y/Y/Y
+SKYGOLD          +5.5%  29-Apr-26     20  +27.3%  +49.4%  Y/Y/Y
+BALAMINES        +5.3%  04-May-26     20   -5.7%  +21.5%  Y/Y/Y
+WAKEFIT          +5.3%  18-Aug-26      2   +2.9%   +8.1%  Y/Y/Y
+ANGELONE         +5.2%  18-Mar-26     12  -16.6%  -19.0%  N/N/N
+CYIENTDLM        +4.5%  22-Apr-26     13  +39.3%  +71.2%  Y/Y/Y
+PARAGMILK        +3.9%  21-Aug-26      2   +4.2%   +4.5%  Y/Y/Y
+PINELABS         +3.9%  27-May-26      9   +0.8%   +5.2%  Y/Y/N
+DCBBANK          +3.8%  21-Aug-26      1   +3.2%  +10.2%  Y/Y/Y
+ABDL             +3.8%  10-Apr-26     12   -3.2%   +5.5%  N/N/Y
+ADANIENT         +3.7%  14-May-26      5   -6.3%   -1.7%  N/N/Y
+SGMART           +3.2%  08-May-26      9  +29.6%  +33.7%  Y/Y/Y
+UNICHEMLAB       +3.2%  10-Jun-26      5  -15.3%  +42.2%  N/N/Y
+ECLERX           +3.1%  03-Jul-26      8   +8.9%  +17.1%  N/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

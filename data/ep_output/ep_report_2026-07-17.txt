@@ -5,28 +5,28 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-RESPONIND       +15.8%  17-Jul-26        -       -  N/Y/Y
-NILKAMAL         +9.9%  17-Jul-26        -       -  Y/Y/Y
-LIBERTSHOE       +8.0%  17-Jul-26        -       -  N/Y/Y
-FEDERALBNK       +6.9%  17-Jul-26        -       -  N/Y/Y
+RESPONIND       +15.8%  17-Jul-26    -4.4%  +22.9%  N/Y/Y
+NILKAMAL         +9.9%  17-Jul-26    +3.2%   +0.2%  Y/Y/Y
+LIBERTSHOE       +8.0%  17-Jul-26    +3.9%   -5.2%  N/Y/Y
+FEDERALBNK       +6.9%  17-Jul-26    +5.0%   +9.3%  N/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-RELAXO          +20.0%  29-May-26      4       -       -  N/Y/Y
-ECLERX          +12.5%  03-Jul-26      4       -       -  Y/Y/N
-FINOPB          +10.1%  25-Mar-26      5       -       -  Y/Y/Y
-AIIL             +9.9%  10-Mar-26      8       -       -  N/Y/Y
-SHADOWFAX        +9.4%  15-May-26     10       -       -  N/N/Y
-LANDMARK         +5.3%  14-Jul-26      2       -       -  Y/Y/Y
-KALYANKJIL       +5.1%  15-Jun-26      6       -       -  Y/Y/Y
-INDOBORAX        +4.1%  21-May-26      3       -       -  Y/Y/Y
-AEGISLOG         +4.0%  11-Jun-26      9       -       -  Y/Y/Y
-SHAREINDIA       +3.5%  07-Jul-26      2       -       -  Y/Y/Y
-EXIDEIND         +3.3%  22-Apr-26      7       -       -  Y/Y/Y
-ANANTRAJ         +3.2%  27-Apr-26     10       -       -  Y/Y/Y
-IKIO             +3.1%  02-Jul-26      4       -       -  Y/Y/Y
+RELAXO          +20.0%  29-May-26      4   +5.1%  +18.5%  N/Y/Y
+ECLERX          +12.5%  03-Jul-26      4  +18.8%   +7.0%  Y/Y/N
+FINOPB          +10.1%  25-Mar-26      5  +19.3%  +13.3%  Y/Y/Y
+AIIL             +9.9%  10-Mar-26      8  +10.9%   +9.8%  N/Y/Y
+SHADOWFAX        +9.4%  15-May-26     10   +0.9%  +38.0%  N/N/Y
+LANDMARK         +5.3%  14-Jul-26      2  +24.2%  +18.8%  Y/Y/Y
+KALYANKJIL       +5.1%  15-Jun-26      6  +51.4%  +29.3%  Y/Y/Y
+INDOBORAX        +4.1%  21-May-26      3  +25.8%  +74.4%  Y/Y/Y
+AEGISLOG         +4.0%  11-Jun-26      9  +67.1%  +73.6%  Y/Y/Y
+SHAREINDIA       +3.5%  07-Jul-26      2  +21.7%  +16.9%  Y/Y/Y
+EXIDEIND         +3.3%  22-Apr-26      7   +2.1%  +26.2%  Y/Y/Y
+ANANTRAJ         +3.2%  27-Apr-26     10   +1.3%  +11.7%  Y/Y/Y
+IKIO             +3.1%  02-Jul-26      4  +33.7%  +47.8%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

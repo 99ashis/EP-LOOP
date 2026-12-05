@@ -5,40 +5,40 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ANUP            +20.0%  13-Nov-26   -19.3%       -  Y/N/N
-BFUTILITIE      +10.7%  13-Nov-26   -20.1%       -  Y/N/N
-POWERINDIA      +10.7%  13-Nov-26   -13.0%       -  Y/N/N
-FIEMIND          +9.8%  13-Nov-26    -6.4%       -  Y/Y/N
-AMBER            +9.1%  13-Nov-26   -18.5%       -  N/N/N
-ANURAS           +8.2%  13-Nov-26    -6.1%       -  Y/Y/N
-ACI              +6.6%  13-Nov-26   -19.0%       -  N/N/N
-STYLEBAAZA       +5.7%  13-Nov-26    +5.1%       -  Y/Y/-
+ANUP            +20.0%  13-Nov-26   -19.3%  -23.6%  Y/N/N
+BFUTILITIE      +10.7%  13-Nov-26   -20.1%  -16.8%  Y/N/N
+POWERINDIA      +10.7%  13-Nov-26   -13.0%  -21.2%  Y/N/N
+FIEMIND          +9.8%  13-Nov-26    -6.4%  -18.5%  Y/Y/N
+AMBER            +9.1%  13-Nov-26   -18.5%  -15.2%  N/N/N
+ANURAS           +8.2%  13-Nov-26    -6.1%   -1.8%  Y/Y/N
+ACI              +6.6%  13-Nov-26   -19.0%  -16.4%  N/N/N
+STYLEBAAZA       +5.7%  13-Nov-26    +5.1%  +20.3%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-MSTCLTD         +20.0%  04-Jun-26     15  -15.5%       -  Y/N/N
-ALICON          +17.3%  30-Sep-26      1   +8.7%       -  N/Y/Y         Results 12-Nov-26 (1d ago)
-KENNAMET        +13.9%  12-Aug-26      9  -23.4%       -  N/N/N
-APOLLO           +8.1%  09-Apr-26     29   +0.4%       -  Y/Y/Y
-MMFL             +7.2%  06-Nov-26      1   -1.7%       -  Y/Y/Y
-AEGISVOPAK       +7.0%  12-Jun-26     16  -17.9%       -  Y/N/N
-ITI              +6.8%  02-Nov-26      1   -5.2%       -  Y/Y/N
-CENTUM           +5.7%  07-Sep-26      3  -14.6%       -  Y/Y/Y
-KRISHNADEF       +5.2%  05-Oct-26      3  +20.2%       -  Y/Y/Y
-AGIIL            +4.9%  27-Oct-26      5   +3.8%       -  Y/Y/Y
-OPTIEMUS         +4.7%  24-Aug-26     12  -11.4%       -  Y/Y/Y
-BHARTIHEXA       +4.5%  07-Oct-26      2   +4.3%       -  N/Y/Y
-HAPPYFORGE       +4.0%  22-Jun-26     10  -13.1%       -  Y/N/N
-TIPSMUSIC        +3.9%  12-Oct-26      6  +12.2%       -  Y/Y/Y
-JINDALSAW        +3.7%  11-Mar-26     22  -16.1%       -  N/N/N
-ROSSTECH         +3.7%  10-Apr-26     20   -1.0%       -  Y/Y/Y
-CYIENTDLM        +3.7%  22-Apr-26     26  -16.4%       -  Y/N/Y
-GPPL             +3.6%  14-Aug-26      5   -2.5%       -  Y/Y/Y
-WELCORP          +3.5%  23-Apr-26     27  -28.7%       -  N/N/Y
-SGMART           +3.3%  08-May-26     16  +17.5%       -  Y/Y/Y
-GODREJIND        +3.0%  12-Nov-26      1   -6.6%       -  Y/Y/N
+MSTCLTD         +20.0%  04-Jun-26     15  -15.5%   +3.6%  Y/N/N
+ALICON          +17.3%  30-Sep-26      1   +8.7%  +14.5%  N/Y/Y         Results 12-Nov-26 (1d ago)
+KENNAMET        +13.9%  12-Aug-26      9  -23.4%   -2.4%  N/N/N
+APOLLO           +8.1%  09-Apr-26     29   +0.4%  +10.7%  Y/Y/Y
+MMFL             +7.2%  06-Nov-26      1   -1.7%   +7.1%  Y/Y/Y
+AEGISVOPAK       +7.0%  12-Jun-26     16  -17.9%   -1.9%  Y/N/N
+ITI              +6.8%  02-Nov-26      1   -5.2%  -10.4%  Y/Y/N
+CENTUM           +5.7%  07-Sep-26      3  -14.6%  +18.7%  Y/Y/Y
+KRISHNADEF       +5.2%  05-Oct-26      3  +20.2%  +16.7%  Y/Y/Y
+AGIIL            +4.9%  27-Oct-26      5   +3.8%   -1.1%  Y/Y/Y
+OPTIEMUS         +4.7%  24-Aug-26     12  -11.4%  +37.3%  Y/Y/Y
+BHARTIHEXA       +4.5%  07-Oct-26      2   +4.3%   -2.9%  N/Y/Y
+HAPPYFORGE       +4.0%  22-Jun-26     10  -13.1%  -11.1%  Y/N/N
+TIPSMUSIC        +3.9%  12-Oct-26      6  +12.2%  +15.9%  Y/Y/Y
+JINDALSAW        +3.7%  11-Mar-26     22  -16.1%   -6.8%  N/N/N
+ROSSTECH         +3.7%  10-Apr-26     20   -1.0%  +37.5%  Y/Y/Y
+CYIENTDLM        +3.7%  22-Apr-26     26  -16.4%  +18.7%  Y/N/Y
+GPPL             +3.6%  14-Aug-26      5   -2.5%   +4.5%  Y/Y/Y
+WELCORP          +3.5%  23-Apr-26     27  -28.7%  +13.9%  N/N/Y
+SGMART           +3.3%  08-May-26     16  +17.5%  +22.7%  Y/Y/Y
+GODREJIND        +3.0%  12-Nov-26      1   -6.6%  -14.6%  Y/Y/N
 
 SUSTAINED EP
 ------------------------------------------------------------

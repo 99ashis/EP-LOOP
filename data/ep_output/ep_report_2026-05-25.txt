@@ -5,69 +5,69 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-HARIOMPIPE      +20.0%  25-May-26        -       -  Y/Y/-
-APTECHT         +16.4%  25-May-26        -       -  N/Y/-
-KOPRAN          +15.5%  25-May-26        -       -  Y/Y/-
-TVSELECT        +13.6%  25-May-26        -       -  N/Y/-
-JAYKAY          +13.5%  25-May-26        -       -  Y/Y/-
-BLUEJET          +9.2%  25-May-26        -       -  N/Y/-
-JWL              +7.0%  25-May-26        -       -  N/Y/-
-ASTRAMICRO       +5.2%  25-May-26        -       -  Y/Y/-
-NH               +4.5%  25-May-26        -       -  Y/Y/-
+HARIOMPIPE      +20.0%  25-May-26   +20.8%   -5.6%  Y/Y/-
+APTECHT         +16.4%  25-May-26   +14.7%   +6.2%  N/Y/-
+KOPRAN          +15.5%  25-May-26    +9.2%  +24.1%  Y/Y/-
+TVSELECT        +13.6%  25-May-26   +14.7%       -  N/Y/-
+JAYKAY          +13.5%  25-May-26    +9.2%  +15.6%  Y/Y/-
+BLUEJET          +9.2%  25-May-26   +15.4%  +23.9%  N/Y/-
+JWL              +7.0%  25-May-26    -0.7%   -1.6%  N/Y/-
+ASTRAMICRO       +5.2%  25-May-26   +14.2%  +31.9%  Y/Y/-
+NH               +4.5%  25-May-26    +5.7%   +3.8%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-PREMEXPLN       +20.0%  22-Apr-26      6       -       -  Y/Y/-
-UNIVCABLES      +15.2%  04-May-26      3       -       -  Y/Y/-
-APOLLO          +15.0%  09-Apr-26      9       -       -  Y/Y/-
-RAIN            +14.5%  11-May-26      1       -       -  Y/Y/-
-SANDHAR         +13.3%  21-May-26      2       -       -  Y/Y/-
-EIEL            +12.2%  01-Apr-26      6       -       -  N/Y/-
-VINDHYATEL      +11.7%  15-Apr-26      4       -       -  Y/Y/-
-SPARC           +11.1%  25-Mar-26     10       -       -  Y/Y/-
-ROSSTECH        +10.3%  10-Apr-26      3       -       -  N/Y/-
-RAYMONDREL      +10.0%  04-May-26      4       -       -  Y/Y/-
-TITAGARH         +9.9%  07-Apr-26      3       -       -  N/Y/-
-HFCL             +9.9%  30-Apr-26      7       -       -  Y/Y/-
-DSSL             +9.3%  06-May-26      5       -       -  Y/Y/-
-RAMRAT           +8.7%  17-Apr-26      2       -       -  Y/Y/-
-GOCOLORS         +8.5%  21-May-26      1       -       -  Y/Y/-
-ARE&M            +7.7%  22-Apr-26      1       -       -  N/Y/-
-ADANIPOWER       +6.4%  12-Mar-26      8       -       -  N/Y/-
-RISHABH          +6.3%  19-May-26      1       -       -  Y/Y/-
-JSFB             +6.2%  21-Apr-26      6       -       -  N/Y/-
-SASKEN           +6.1%  11-May-26      4       -       -  Y/Y/-
-MAYURUNIQ        +6.1%  20-May-26      2       -       -  Y/Y/-
-UFBL             +5.8%  20-May-26      2       -       -  Y/Y/-
-CPPLUS           +5.8%  25-Mar-26      8       -       -  N/Y/-
-BLISSGVS         +5.7%  25-Mar-26      8       -       -  Y/Y/-
-WALCHANNAG       +5.7%  22-Apr-26      6       -       -  N/Y/-
-GUJTHEM          +5.6%  24-Apr-26      2       -       -  N/Y/-
-STALLION         +5.4%  19-May-26      1       -       -  Y/Y/-
-BALAMINES        +5.4%  04-May-26      5       -       -  Y/Y/-
-PARAS            +5.4%  15-Apr-26      5       -       -  Y/Y/-
-ADANIENT         +4.9%  14-May-26      1       -       -  Y/Y/-
-CESC             +4.7%  20-Apr-26      3       -       -  N/Y/-
-SHILPAMED        +4.5%  15-May-26      2       -       -  Y/Y/-
-IOLCP            +4.4%  11-May-26      2       -       -  Y/Y/-
-GRWRHITECH       +4.4%  06-May-26      3       -       -  Y/Y/-
-FSL              +4.3%  06-May-26      3       -       -  Y/Y/-
-ATHERENERG       +4.2%  09-Apr-26      6       -       -  N/Y/-
-NEOGEN           +4.0%  22-Apr-26      2       -       -  Y/Y/-
-MARKSANS         +4.0%  23-Apr-26      4       -       -  Y/Y/-
-COHANCE          +3.9%  10-Apr-26      6       -       -  N/Y/-
-SENORES          +3.8%  15-May-26      2       -       -  Y/Y/-
-ACMESOLAR        +3.6%  27-Mar-26      3       -       -  N/Y/-
-ADANIGREEN       +3.6%  08-Apr-26      7       -       -  Y/Y/-
-IXIGO            +3.5%  22-May-26      1       -       -  Y/Y/-
-CARYSIL          +3.5%  20-May-26      1       -       -  Y/Y/-
-KIRLPNU          +3.3%  20-Apr-26      6       -       -  Y/Y/-
-ZYDUSLIFE        +3.3%  14-May-26      1       -       -  Y/Y/-
-SKYGOLD          +3.1%  29-Apr-26      4       -       -  Y/Y/-
-SUDARSCHEM       +3.1%  16-Apr-26      5       -       -  Y/Y/-
-RAMCOSYS         +3.0%  22-May-26      1       -       -  Y/Y/-
+PREMEXPLN       +20.0%  22-Apr-26      6  +30.6%  +29.7%  Y/Y/-
+UNIVCABLES      +15.2%  04-May-26      3  +30.7%  +47.7%  Y/Y/-
+APOLLO          +15.0%  09-Apr-26      9  +68.3%  +56.2%  Y/Y/-
+RAIN            +14.5%  11-May-26      1  +30.0%   +9.0%  Y/Y/-
+SANDHAR         +13.3%  21-May-26      2  +25.7%  +30.0%  Y/Y/-
+EIEL            +12.2%  01-Apr-26      6   +7.0%  +18.0%  N/Y/-
+VINDHYATEL      +11.7%  15-Apr-26      4  +36.6%  +49.1%  Y/Y/-
+SPARC           +11.1%  25-Mar-26     10  +51.7%  +63.0%  Y/Y/-
+ROSSTECH        +10.3%  10-Apr-26      3  +13.4%  +38.3%  N/Y/-
+RAYMONDREL      +10.0%  04-May-26      4  +25.3%  +26.6%  Y/Y/-
+TITAGARH         +9.9%  07-Apr-26      3   +4.5%   +3.7%  N/Y/-
+HFCL             +9.9%  30-Apr-26      7  +94.8% +110.4%  Y/Y/-
+DSSL             +9.3%  06-May-26      5  +70.3%  +82.7%  Y/Y/-
+RAMRAT           +8.7%  17-Apr-26      2  +30.3%  +39.0%  Y/Y/-
+GOCOLORS         +8.5%  21-May-26      1   +4.9%   -9.8%  Y/Y/-
+ARE&M            +7.7%  22-Apr-26      1   +6.9%   -0.6%  N/Y/-
+ADANIPOWER       +6.4%  12-Mar-26      8  +27.2%  +58.9%  N/Y/-
+RISHABH          +6.3%  19-May-26      1  +16.7%  +21.5%  Y/Y/-
+JSFB             +6.2%  21-Apr-26      6   +9.7%  +21.1%  N/Y/-
+SASKEN           +6.1%  11-May-26      4  +43.9%  +53.0%  Y/Y/-
+MAYURUNIQ        +6.1%  20-May-26      2  +21.7%  +26.4%  Y/Y/-
+UFBL             +5.8%  20-May-26      2  +83.5%  +93.2%  Y/Y/-
+CPPLUS           +5.8%  25-Mar-26      8  +24.9%  +58.2%  N/Y/-
+BLISSGVS         +5.7%  25-Mar-26      8  +16.6%  +35.4%  Y/Y/-
+WALCHANNAG       +5.7%  22-Apr-26      6  +36.9%  +38.0%  N/Y/-
+GUJTHEM          +5.6%  24-Apr-26      2  +28.4%  +15.4%  N/Y/-
+STALLION         +5.4%  19-May-26      1  +21.1%  +19.6%  Y/Y/-
+BALAMINES        +5.4%  04-May-26      5  +68.0%  +68.4%  Y/Y/-
+PARAS            +5.4%  15-Apr-26      5  +19.4%  +31.6%  Y/Y/-
+ADANIENT         +4.9%  14-May-26      1  +30.6%  +28.8%  Y/Y/-
+CESC             +4.7%  20-Apr-26      3  +11.3%  +19.6%  N/Y/-
+SHILPAMED        +4.5%  15-May-26      2  +19.1%  +51.9%  Y/Y/-
+IOLCP            +4.4%  11-May-26      2  +45.1%  +62.6%  Y/Y/-
+GRWRHITECH       +4.4%  06-May-26      3  +42.6%  +30.2%  Y/Y/-
+FSL              +4.3%  06-May-26      3  +18.4%   +7.1%  Y/Y/-
+ATHERENERG       +4.2%  09-Apr-26      6  +12.3%  +23.2%  N/Y/-
+NEOGEN           +4.0%  22-Apr-26      2  +24.6%  +28.2%  Y/Y/-
+MARKSANS         +4.0%  23-Apr-26      4  +19.0%  +22.5%  Y/Y/-
+COHANCE          +3.9%  10-Apr-26      6  +32.9%  +35.6%  N/Y/-
+SENORES          +3.8%  15-May-26      2  +39.5%  +39.1%  Y/Y/-
+ACMESOLAR        +3.6%  27-Mar-26      3   +3.9%  +29.6%  N/Y/-
+ADANIGREEN       +3.6%  08-Apr-26      7  +30.0%  +42.3%  Y/Y/-
+IXIGO            +3.5%  22-May-26      1   -6.5%  -10.6%  Y/Y/-
+CARYSIL          +3.5%  20-May-26      1  +27.1%  +17.0%  Y/Y/-
+KIRLPNU          +3.3%  20-Apr-26      6  +35.1%  +45.6%  Y/Y/-
+ZYDUSLIFE        +3.3%  14-May-26      1  +14.2%  +17.9%  Y/Y/-
+SKYGOLD          +3.1%  29-Apr-26      4  +20.9%  +30.9%  Y/Y/-
+SUDARSCHEM       +3.1%  16-Apr-26      5  +22.7%  +12.4%  Y/Y/-
+RAMCOSYS         +3.0%  22-May-26      1   +8.5%   -6.4%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,28 +5,28 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-JNKINDIA        +10.4%  20-Apr-26        -       -  Y/Y/-
-KOLTEPATIL       +9.9%  20-Apr-26        -       -  Y/Y/-
-SWSOLAR          +9.3%  20-Apr-26        -       -  Y/Y/-
-KIRLPNU          +8.0%  20-Apr-26        -       -  Y/Y/-
-JYOTICNC         +5.1%  20-Apr-26        -       -  N/N/-
-CESC             +4.6%  20-Apr-26        -       -  Y/Y/-
-AEGISLOG         +4.4%  20-Apr-26        -       -  Y/Y/-
+JNKINDIA        +10.4%  20-Apr-26   +28.9%  +41.2%  Y/Y/-
+KOLTEPATIL       +9.9%  20-Apr-26    +4.2%   -0.1%  Y/Y/-
+SWSOLAR          +9.3%  20-Apr-26    -0.8%   +0.5%  Y/Y/-
+KIRLPNU          +8.0%  20-Apr-26   +10.0%  +20.7%  Y/Y/-
+JYOTICNC         +5.1%  20-Apr-26   -12.5%  -21.4%  N/N/-
+CESC             +4.6%  20-Apr-26    +9.7%  +11.8%  Y/Y/-
+AEGISLOG         +4.4%  20-Apr-26    +4.3%   +0.9%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-AEQUS           +13.8%  10-Apr-26      4       -       -  Y/Y/-
-TRITURBINE      +11.8%  17-Apr-26      1       -       -  Y/Y/-
-EMSLIMITED       +7.4%  11-Mar-26      1       -       -  Y/Y/-
-GRAPHITE         +4.8%  27-Mar-26      3       -       -  Y/Y/-
-BHARATWIRE       +4.6%  17-Apr-26      1       -       -  Y/Y/-
-ATHERENERG       +4.5%  09-Apr-26      3       -       -  Y/Y/-
-VMART            +4.2%  02-Apr-26      2       -       -  Y/Y/-
-TRENT            +3.3%  06-Apr-26      1       -       -  Y/Y/-
-RUBICON          +3.2%  09-Apr-26      3       -       -  Y/Y/-
-CUB              +3.1%  16-Mar-26      5       -       -  Y/N/-
+AEQUS           +13.8%  10-Apr-26      4  +22.2%  +26.9%  Y/Y/-
+TRITURBINE      +11.8%  17-Apr-26      1   +6.7%   +3.9%  Y/Y/-
+EMSLIMITED       +7.4%  11-Mar-26      1  +21.0%   -6.5%  Y/Y/-
+GRAPHITE         +4.8%  27-Mar-26      3   -4.1%   +9.9%  Y/Y/-
+BHARATWIRE       +4.6%  17-Apr-26      1  +25.8%  +30.3%  Y/Y/-
+ATHERENERG       +4.5%  09-Apr-26      3  +21.0%  +34.2%  Y/Y/-
+VMART            +4.2%  02-Apr-26      2  +12.2%   +2.6%  Y/Y/-
+TRENT            +3.3%  06-Apr-26      1   +6.6%   +7.0%  Y/Y/-
+RUBICON          +3.2%  09-Apr-26      3  +16.5%  +34.5%  Y/Y/-
+CUB              +3.1%  16-Mar-26      5   -7.6%   -4.2%  Y/N/-
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,45 +5,45 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-OMAXAUTO        +20.0%  05-May-26        -       -  Y/Y/-
-ADSL            +16.1%  05-May-26        -       -  Y/Y/-
-CREDITACC       +15.4%  05-May-26        -       -  Y/Y/-
-GARUDA          +12.4%  05-May-26        -       -  Y/Y/-
-SPANDANA        +11.1%  05-May-26        -       -  Y/Y/-
-STANLEY         +10.5%  05-May-26        -       -  Y/Y/-
-CAMS             +9.1%  05-May-26        -       -  Y/Y/-
-IFBAGRO          +8.0%  05-May-26        -       -  Y/Y/-
-SUMICHEM         +6.2%  05-May-26        -       -  Y/Y/-
-GOODLUCK         +5.7%  05-May-26        -       -  Y/Y/-
-GABRIEL          +5.2%  05-May-26        -       -  Y/Y/-
+OMAXAUTO        +20.0%  05-May-26   +57.5%  +34.6%  Y/Y/-
+ADSL            +16.1%  05-May-26   +13.9%   -5.8%  Y/Y/-
+CREDITACC       +15.4%  05-May-26    +6.0%   +0.6%  Y/Y/-
+GARUDA          +12.4%  05-May-26    +6.5%  +14.0%  Y/Y/-
+SPANDANA        +11.1%  05-May-26    +8.0%   -3.6%  Y/Y/-
+STANLEY         +10.5%  05-May-26    +4.0%   -8.4%  Y/Y/-
+CAMS             +9.1%  05-May-26    +8.1%   +6.2%  Y/Y/-
+IFBAGRO          +8.0%  05-May-26   +45.9%  -19.2%  Y/Y/-
+SUMICHEM         +6.2%  05-May-26   +10.2%  +10.7%  Y/Y/-
+GOODLUCK         +5.7%  05-May-26   +20.7%  +17.3%  Y/Y/-
+GABRIEL          +5.2%  05-May-26   +17.6%  +11.3%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-IDEAFORGE       +10.0%  22-Apr-26      5       -       -  Y/Y/-
-UNIVCABLES       +9.8%  04-May-26      1       -       -  Y/Y/-
-TITAGARH         +9.2%  07-Apr-26      2       -       -  Y/Y/-
-KMEW             +8.5%  04-May-26      1       -       -  Y/Y/-
-EMSLIMITED       +7.1%  11-Mar-26      2       -       -  Y/Y/-
-DYNAMATECH       +6.5%  22-Apr-26      2       -       -  Y/Y/-
-BBOX             +6.2%  28-Apr-26      2       -       -  Y/Y/-
-BAJAJCON         +5.8%  10-Apr-26      4       -       -  Y/Y/-
-AEROFLEX         +5.2%  24-Mar-26      8       -       -  Y/Y/-
-GRSE             +5.0%  01-Apr-26      5       -       -  Y/Y/-
-POWERMECH        +4.9%  10-Apr-26      3       -       -  Y/Y/-
-WALCHANNAG       +4.5%  22-Apr-26      4       -       -  Y/Y/-
-APOLLO           +4.2%  09-Apr-26      3       -       -  Y/Y/-
-SHARDACROP       +4.0%  07-Apr-26      5       -       -  N/N/-
-SYRMA            +3.9%  16-Apr-26      2       -       -  Y/Y/-
-RIIL             +3.7%  15-Apr-26      1       -       -  Y/Y/-
-BHARATWIRE       +3.6%  17-Apr-26      3       -       -  Y/Y/-
-DHAMPURSUG       +3.4%  30-Mar-26      2       -       -  Y/Y/-
-IRCON            +3.2%  17-Apr-26      1       -       -  Y/Y/-
-ADANIGREEN       +3.1%  08-Apr-26      4       -       -  Y/Y/-
-VEDL             +3.1%  04-May-26      1       -       -  N/N/-
-DATAPATTNS       +3.1%  23-Apr-26      1       -       -  Y/Y/-
-SENCO            +3.1%  06-Apr-26      3       -       -  Y/Y/-
+IDEAFORGE       +10.0%  22-Apr-26      5  +80.0%  +59.5%  Y/Y/-
+UNIVCABLES       +9.8%  04-May-26      1  +59.4%  +34.3%  Y/Y/-
+TITAGARH         +9.2%  07-Apr-26      2  +16.3%   -5.2%  Y/Y/-
+KMEW             +8.5%  04-May-26      1  +26.1%  +15.1%  Y/Y/-
+EMSLIMITED       +7.1%  11-Mar-26      2  +17.6%   +3.8%  Y/Y/-
+DYNAMATECH       +6.5%  22-Apr-26      2  +16.8%  +31.6%  Y/Y/-
+BBOX             +6.2%  28-Apr-26      2  +26.9%  +29.4%  Y/Y/-
+BAJAJCON         +5.8%  10-Apr-26      4  +33.7%  +37.2%  Y/Y/-
+AEROFLEX         +5.2%  24-Mar-26      8  +16.3%  +70.8%  Y/Y/-
+GRSE             +5.0%  01-Apr-26      5  +14.4%   +1.6%  Y/Y/-
+POWERMECH        +4.9%  10-Apr-26      3  +25.6%  +20.3%  Y/Y/-
+WALCHANNAG       +4.5%  22-Apr-26      4  +59.4%  +33.8%  Y/Y/-
+APOLLO           +4.2%  09-Apr-26      3  +45.5%  +14.4%  Y/Y/-
+SHARDACROP       +4.0%  07-Apr-26      5   -1.1%   +1.4%  N/N/-
+SYRMA            +3.9%  16-Apr-26      2  +33.8%  +34.9%  Y/Y/-
+RIIL             +3.7%  15-Apr-26      1  +18.8%  +11.9%  Y/Y/-
+BHARATWIRE       +3.6%  17-Apr-26      3  +46.1%  +37.2%  Y/Y/-
+DHAMPURSUG       +3.4%  30-Mar-26      2  +28.7%  +34.7%  Y/Y/-
+IRCON            +3.2%  17-Apr-26      1  +16.1%   -5.1%  Y/Y/-
+ADANIGREEN       +3.1%  08-Apr-26      4  +42.7%  +52.5%  Y/Y/-
+VEDL             +3.1%  04-May-26      1  -63.2%  -55.7%  N/N/-
+DATAPATTNS       +3.1%  23-Apr-26      1  +26.0%  +54.3%  Y/Y/-
+SENCO            +3.1%  06-Apr-26      3   +9.1%  +10.1%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

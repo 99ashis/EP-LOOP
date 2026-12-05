@@ -5,35 +5,35 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SHAREINDIA      +20.0%  07-Jul-26        -       -  Y/N/N
-NAUKRI          +13.1%  07-Jul-26        -       -  Y/Y/Y
+SHAREINDIA      +20.0%  07-Jul-26    -8.9%   -6.3%  Y/N/N
+NAUKRI          +13.1%  07-Jul-26    +7.0%   -8.1%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-ITDC            +20.0%  09-Apr-26      7       -       -  N/Y/Y
-IOLCP           +14.2%  11-May-26      8       -       -  Y/Y/Y
-PWL             +10.1%  04-Jun-26      7       -       -  Y/Y/Y
-RITES            +8.9%  05-Jun-26      2       -       -  Y/Y/Y
-WABAG            +7.2%  16-Jun-26      6       -       -  Y/Y/Y
-CYIENTDLM        +6.9%  22-Apr-26      5       -       -  Y/Y/Y
-TBZ              +5.6%  29-May-26      6       -       -  Y/Y/Y
-LATENTVIEW       +5.3%  02-Apr-26      3       -       -  N/N/N
-AEGISVOPAK       +5.1%  12-Jun-26      5       -       -  Y/Y/Y
-AEQUS            +4.5%  10-Apr-26     18       -       -  Y/Y/Y
-HLEGLAS          +4.4%  02-Jun-26      2       -       -  Y/Y/Y
-SPAL             +4.3%  18-Jun-26      4       -       -  Y/Y/Y
-JAYBARMARU       +4.2%  08-Jun-26      5       -       -  Y/Y/Y
-AKUMS            +4.0%  10-Jun-26      1       -       -  Y/Y/Y
-SAKSOFT          +4.0%  25-Jun-26      3       -       -  Y/Y/Y
-JUBLFOOD         +3.8%  08-Apr-26      6       -       -  Y/N/N
-GLAND            +3.5%  18-May-26      5       -       -  Y/Y/Y
-SKYGOLD          +3.4%  29-Apr-26     12       -       -  Y/Y/Y
-RELTD            +3.3%  19-Jun-26      2       -       -  Y/Y/Y
-NRBBEARING       +3.3%  08-Jun-26      2       -       -  N/Y/Y
-TATACHEM         +3.2%  02-Apr-26      6       -       -  N/N/N
-BLUEJET          +3.1%  25-May-26      5       -       -  Y/Y/Y
+ITDC            +20.0%  09-Apr-26      7   +3.1%  +31.8%  N/Y/Y
+IOLCP           +14.2%  11-May-26      8  +15.5%  +73.8%  Y/Y/Y
+PWL             +10.1%  04-Jun-26      7  +19.3%  +32.2%  Y/Y/Y
+RITES            +8.9%  05-Jun-26      2   +1.8%   +2.7%  Y/Y/Y
+WABAG            +7.2%  16-Jun-26      6  +42.0%  +53.0%  Y/Y/Y
+CYIENTDLM        +6.9%  22-Apr-26      5  +17.7%  +66.7%  Y/Y/Y
+TBZ              +5.6%  29-May-26      6  +37.1%  +32.0%  Y/Y/Y
+LATENTVIEW       +5.3%  02-Apr-26      3  -14.7%  -12.5%  N/N/N
+AEGISVOPAK       +5.1%  12-Jun-26      5  +32.9%  +50.4%  Y/Y/Y
+AEQUS            +4.5%  10-Apr-26     18   +4.3%  +78.4%  Y/Y/Y
+HLEGLAS          +4.4%  02-Jun-26      2  +15.2%  +28.8%  Y/Y/Y
+SPAL             +4.3%  18-Jun-26      4  +40.9%  +39.1%  Y/Y/Y
+JAYBARMARU       +4.2%  08-Jun-26      5  +49.8% +104.3%  Y/Y/Y
+AKUMS            +4.0%  10-Jun-26      1  +16.1%  +17.5%  Y/Y/Y
+SAKSOFT          +4.0%  25-Jun-26      3  +18.9%  +22.1%  Y/Y/Y
+JUBLFOOD         +3.8%  08-Apr-26      6   -3.1%   -4.0%  Y/N/N
+GLAND            +3.5%  18-May-26      5   +2.0%  +33.5%  Y/Y/Y
+SKYGOLD          +3.4%  29-Apr-26     12  +15.7%  +40.4%  Y/Y/Y
+RELTD            +3.3%  19-Jun-26      2  +33.7%  +20.9%  Y/Y/Y
+NRBBEARING       +3.3%  08-Jun-26      2  +10.6%  +66.5%  N/Y/Y
+TATACHEM         +3.2%  02-Apr-26      6  -11.5%   +1.6%  N/N/N
+BLUEJET          +3.1%  25-May-26      5  +24.1%  +47.1%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

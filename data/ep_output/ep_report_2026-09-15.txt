@@ -11,14 +11,14 @@ PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-EMUDHRA         +20.0%  02-Apr-26      6       -       -  N/N/Y
-FSL             +14.4%  06-May-26     10       -       -  N/N/N
-OPTIEMUS         +6.8%  24-Aug-26      1       -       -  Y/N/Y
-SHOPERSTOP       +6.1%  06-May-26      3       -       -  N/N/Y
-SONATSOFTW       +5.8%  16-Apr-26     10       -       -  N/N/N
-ACMESOLAR        +4.5%  27-Mar-26     13       -       -  Y/Y/Y
-ROSSTECH         +4.2%  10-Apr-26     13       -       -  Y/Y/Y
-GMMPFAUDLR       +3.1%  06-Aug-26      6       -       -  Y/Y/Y
+EMUDHRA         +20.0%  02-Apr-26      6   +9.0%   +8.0%  N/N/Y
+FSL             +14.4%  06-May-26     10  -15.5%   +4.6%  N/N/N
+OPTIEMUS         +6.8%  24-Aug-26      1   -8.7%  +29.4%  Y/N/Y
+SHOPERSTOP       +6.1%  06-May-26      3   -1.1%   +5.2%  N/N/Y
+SONATSOFTW       +5.8%  16-Apr-26     10  -15.0%  -12.5%  N/N/N
+ACMESOLAR        +4.5%  27-Mar-26     13  +13.5%  +22.7%  Y/Y/Y
+ROSSTECH         +4.2%  10-Apr-26     13  +29.8%  +18.0%  Y/Y/Y
+GMMPFAUDLR       +3.1%  06-Aug-26      6  +53.8%  +63.0%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

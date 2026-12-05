@@ -5,47 +5,47 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-KPEL            +20.0%  09-Nov-26   -29.4%       -  N/N/N         Results 13-Nov-26 (in 3d)
-SALZERELEC      +15.5%  09-Nov-26   -15.5%       -  N/N/N         Results 12-Nov-26 (in 2d)
-REPCOHOME       +11.9%  09-Nov-26    -9.2%       -  Y/N/N
-SPMLINFRA       +11.4%  09-Nov-26   -20.6%       -  N/N/N         Results 12-Nov-26 (in 2d)
-DATAPATTNS       +8.7%  09-Nov-26   -17.1%       -  N/N/N
-IREDA            +7.5%  09-Nov-26    -1.9%       -  Y/Y/N
-GLAXO            +6.7%  09-Nov-26   -14.5%       -  Y/N/N
+KPEL            +20.0%  09-Nov-26   -29.4%  -37.6%  N/N/N         Results 13-Nov-26 (in 3d)
+SALZERELEC      +15.5%  09-Nov-26   -15.5%  -15.5%  N/N/N         Results 12-Nov-26 (in 2d)
+REPCOHOME       +11.9%  09-Nov-26    -9.2%  -11.0%  Y/N/N
+SPMLINFRA       +11.4%  09-Nov-26   -20.6%  -25.2%  N/N/N         Results 12-Nov-26 (in 2d)
+DATAPATTNS       +8.7%  09-Nov-26   -17.1%  -13.3%  N/N/N
+IREDA            +7.5%  09-Nov-26    -1.9%   -5.2%  Y/Y/N
+GLAXO            +6.7%  09-Nov-26   -14.5%   -2.0%  Y/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-CHEMPLASTS      +11.4%  22-Sep-26      3   +4.2%       -  Y/Y/Y         Results 04-Nov-26 (3d ago)
-AARTIDRUGS      +11.1%  28-Oct-26      2   +0.1%       -  Y/Y/Y
-IOLCP           +10.1%  11-May-26     25  -13.6%       -  N/N/Y
-QUESS            +8.5%  05-Jun-26     10  -13.1%       -  N/N/Y
-BBL              +7.0%  27-Oct-26      1   +9.4%       -  Y/Y/Y
-SPARC            +7.0%  25-Mar-26     20   -8.2%       -  Y/Y/N
-RPEL             +6.0%  14-May-26     16   +1.8%       -  Y/Y/Y
-UNIONBANK        +5.6%  19-Oct-26      1   +1.6%       -  Y/Y/Y
-SANSERA          +5.4%  21-May-26     19   -8.7%       -  Y/Y/Y
-GLAND            +5.4%  18-May-26     14   +6.6%       -  Y/Y/Y
-SAILIFE          +5.3%  06-Nov-26      1   +8.6%       -  Y/Y/Y
-PNB              +5.3%  20-Jul-26      4   +4.7%       -  Y/Y/Y
-EXIDEIND         +5.1%  04-Nov-26      1  -18.4%       -  N/N/N
-KPL              +4.6%  10-Aug-26      6   -4.4%       -  Y/Y/Y
-AEGISLOG         +4.5%  11-Jun-26     26  -21.0%       -  N/N/N
-AEQUS            +4.5%  10-Apr-26     32  -12.3%       -  N/N/N
-ENTERO           +4.4%  24-Jun-26     15   +0.9%       -  Y/Y/Y
-GRAPHITE         +4.2%  23-Jul-26      9  -13.8%       -  N/N/Y
-PGEL             +3.9%  28-Oct-26      1   +2.5%       -  Y/Y/N
-LAURUSLABS       +3.5%  30-Oct-26      1  +12.8%       -  Y/Y/Y
-GOODLUCK         +3.5%  08-Sep-26      5   -1.6%       -  N/Y/N
-KTKBANK          +3.5%  20-May-26     12   -9.3%       -  Y/N/Y
-BLUESTONE        +3.5%  21-Jul-26     14  -19.2%       -  N/N/N
-HUDCO            +3.3%  04-Nov-26      2  -12.4%       -  Y/N/N
-ASTRAMICRO       +3.3%  25-May-26     17   -5.0%       -  N/N/N
-MANKIND          +3.3%  27-Oct-26      1   +0.8%       -  Y/Y/Y
-KALYANKJIL       +3.2%  15-Jun-26     18   -1.2%       -  Y/Y/Y
-VOLTAS           +3.2%  28-Oct-26      2   -5.0%       -  Y/Y/N
-SHRINGARMS       +3.0%  12-Oct-26      5  +44.9%       -  Y/Y/Y         Results 04-Nov-26 (3d ago)
+CHEMPLASTS      +11.4%  22-Sep-26      3   +4.2%  +24.6%  Y/Y/Y         Results 04-Nov-26 (3d ago)
+AARTIDRUGS      +11.1%  28-Oct-26      2   +0.1%   +2.6%  Y/Y/Y
+IOLCP           +10.1%  11-May-26     25  -13.6%  +12.6%  N/N/Y
+QUESS            +8.5%  05-Jun-26     10  -13.1%   -0.3%  N/N/Y
+BBL              +7.0%  27-Oct-26      1   +9.4%   +8.1%  Y/Y/Y
+SPARC            +7.0%  25-Mar-26     20   -8.2%   -4.8%  Y/Y/N
+RPEL             +6.0%  14-May-26     16   +1.8%  +37.7%  Y/Y/Y
+UNIONBANK        +5.6%  19-Oct-26      1   +1.6%   +3.4%  Y/Y/Y
+SANSERA          +5.4%  21-May-26     19   -8.7%  +18.2%  Y/Y/Y
+GLAND            +5.4%  18-May-26     14   +6.6%   +9.3%  Y/Y/Y
+SAILIFE          +5.3%  06-Nov-26      1   +8.6%  +24.5%  Y/Y/Y
+PNB              +5.3%  20-Jul-26      4   +4.7%  +11.9%  Y/Y/Y
+EXIDEIND         +5.1%  04-Nov-26      1  -18.4%  -25.1%  N/N/N
+KPL              +4.6%  10-Aug-26      6   -4.4%  +11.0%  Y/Y/Y
+AEGISLOG         +4.5%  11-Jun-26     26  -21.0%  -11.1%  N/N/N
+AEQUS            +4.5%  10-Apr-26     32  -12.3%   -7.9%  N/N/N
+ENTERO           +4.4%  24-Jun-26     15   +0.9%  +34.1%  Y/Y/Y
+GRAPHITE         +4.2%  23-Jul-26      9  -13.8%   +0.4%  N/N/Y
+PGEL             +3.9%  28-Oct-26      1   +2.5%  -10.4%  Y/Y/N
+LAURUSLABS       +3.5%  30-Oct-26      1  +12.8%  +26.9%  Y/Y/Y
+GOODLUCK         +3.5%  08-Sep-26      5   -1.6%  -58.4%  N/Y/N
+KTKBANK          +3.5%  20-May-26     12   -9.3%   +6.2%  Y/N/Y
+BLUESTONE        +3.5%  21-Jul-26     14  -19.2%  -14.2%  N/N/N
+HUDCO            +3.3%  04-Nov-26      2  -12.4%  -17.4%  Y/N/N
+ASTRAMICRO       +3.3%  25-May-26     17   -5.0%   -7.6%  N/N/N
+MANKIND          +3.3%  27-Oct-26      1   +0.8%   +5.7%  Y/Y/Y
+KALYANKJIL       +3.2%  15-Jun-26     18   -1.2%   -0.9%  Y/Y/Y
+VOLTAS           +3.2%  28-Oct-26      2   -5.0%  -13.2%  Y/Y/N
+SHRINGARMS       +3.0%  12-Oct-26      5  +44.9%  +33.6%  Y/Y/Y         Results 04-Nov-26 (3d ago)
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,42 +5,42 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-DOLLAR          +19.8%  23-Apr-26        -       -  Y/N/-
-RUPA            +17.5%  23-Apr-26        -       -  Y/Y/-
-SHAILY          +12.8%  23-Apr-26        -       -  N/N/-
-CAMLINFINE      +12.5%  23-Apr-26        -       -  Y/N/-
-INDOTECH        +10.0%  23-Apr-26        -       -  Y/Y/-
-DRREDDY          +9.4%  23-Apr-26        -       -  N/N/-
-MARINE           +8.8%  23-Apr-26        -       -  Y/Y/-
-AZAD             +8.2%  23-Apr-26        -       -  Y/Y/-
-OFSS             +8.2%  23-Apr-26        -       -  Y/Y/-
-TIPSMUSIC        +8.0%  23-Apr-26        -       -  Y/Y/-
-DATAPATTNS       +8.0%  23-Apr-26        -       -  Y/Y/-
-MARKSANS         +7.6%  23-Apr-26        -       -  Y/Y/-
-MANINFRA         +7.6%  23-Apr-26        -       -  Y/Y/-
-PPLPHARMA        +6.5%  23-Apr-26        -       -  Y/Y/-
-BBL              +6.5%  23-Apr-26        -       -  Y/Y/-
-TRUALT           +6.2%  23-Apr-26        -       -  Y/Y/-
-WELCORP          +5.7%  23-Apr-26        -       -  Y/Y/-
-JUBLINGREA       +5.3%  23-Apr-26        -       -  Y/Y/-
-GODAVARIB        +4.2%  23-Apr-26        -       -  Y/Y/-
+DOLLAR          +19.8%  23-Apr-26    -0.2%  -13.8%  Y/N/-
+RUPA            +17.5%  23-Apr-26    +4.2%   -5.2%  Y/Y/-
+SHAILY          +12.8%  23-Apr-26    +1.7%   -5.0%  N/N/-
+CAMLINFINE      +12.5%  23-Apr-26   -24.4%  -24.9%  Y/N/-
+INDOTECH        +10.0%  23-Apr-26   +60.4%  +70.1%  Y/Y/-
+DRREDDY          +9.4%  23-Apr-26    -8.6%   +4.1%  N/N/-
+MARINE           +8.8%  23-Apr-26   +15.2%  +23.2%  Y/Y/-
+AZAD             +8.2%  23-Apr-26   +18.2%  +33.0%  Y/Y/-
+OFSS             +8.2%  23-Apr-26   +18.4%   +3.7%  Y/Y/-
+TIPSMUSIC        +8.0%  23-Apr-26   +15.3%  +10.3%  Y/Y/-
+DATAPATTNS       +8.0%  23-Apr-26   +12.7%  +69.9%  Y/Y/-
+MARKSANS         +7.6%  23-Apr-26    +2.0%   +5.8%  Y/Y/-
+MANINFRA         +7.6%  23-Apr-26    +0.9%   -7.3%  Y/Y/-
+PPLPHARMA        +6.5%  23-Apr-26    -1.0%   -2.7%  Y/Y/-
+BBL              +6.5%  23-Apr-26   +20.8%  +10.6%  Y/Y/-
+TRUALT           +6.2%  23-Apr-26   +21.3%  +30.4%  Y/Y/-
+WELCORP          +5.7%  23-Apr-26   +37.3%  +50.0%  Y/Y/-
+JUBLINGREA       +5.3%  23-Apr-26   +22.4%   +4.0%  Y/Y/-
+GODAVARIB        +4.2%  23-Apr-26   +12.0%  +24.8%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-IRMENERGY       +13.4%  22-Apr-26      1       -       -  Y/Y/-
-LUXIND          +10.0%  06-Apr-26      7       -       -  Y/Y/-
-UTLSOLAR        +10.0%  15-Apr-26      2       -       -  Y/Y/-
-ONESOURCE        +9.8%  13-Apr-26      2       -       -  Y/Y/-
-JNKINDIA         +7.3%  20-Apr-26      1       -       -  Y/Y/-
-KRN              +6.8%  13-Apr-26      4       -       -  Y/Y/-
-ADFFOODS         +6.7%  17-Apr-26      1       -       -  Y/Y/-
-GODREJIND        +5.6%  01-Apr-26      1       -       -  Y/Y/-
-STOVEKRAFT       +3.9%  08-Apr-26      2       -       -  Y/Y/-
-JSFB             +3.9%  21-Apr-26      2       -       -  Y/Y/-
-CPPLUS           +3.9%  25-Mar-26      5       -       -  Y/Y/-
-AIIL             +3.5%  10-Mar-26      3       -       -  Y/Y/-
+IRMENERGY       +13.4%  22-Apr-26      1  +15.6%   +3.8%  Y/Y/-
+LUXIND          +10.0%  06-Apr-26      7  +78.9%  +76.8%  Y/Y/-
+UTLSOLAR        +10.0%  15-Apr-26      2  +46.6%  +24.1%  Y/Y/-
+ONESOURCE        +9.8%  13-Apr-26      2  +11.8%   -3.9%  Y/Y/-
+JNKINDIA         +7.3%  20-Apr-26      1  +51.3%  +64.1%  Y/Y/-
+KRN              +6.8%  13-Apr-26      4  +24.8%  +87.2%  Y/Y/-
+ADFFOODS         +6.7%  17-Apr-26      1  +22.3%  +28.7%  Y/Y/-
+GODREJIND        +5.6%  01-Apr-26      1   -0.2%   -6.3%  Y/Y/-
+STOVEKRAFT       +3.9%  08-Apr-26      2   +7.5%   +8.1%  Y/Y/-
+JSFB             +3.9%  21-Apr-26      2  +22.4%  +19.4%  Y/Y/-
+CPPLUS           +3.9%  25-Mar-26      5  +26.6%  +55.8%  Y/Y/-
+AIIL             +3.5%  10-Mar-26      3   +9.4%  -20.7%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

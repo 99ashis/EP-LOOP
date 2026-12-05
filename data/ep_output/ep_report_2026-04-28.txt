@@ -5,43 +5,43 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-AGI             +19.1%  28-Apr-26        -       -  Y/Y/-
-EMIL            +11.1%  28-Apr-26        -       -  Y/Y/-
-BBOX            +10.4%  28-Apr-26        -       -  Y/Y/-
-PIRAMALFIN       +9.0%  28-Apr-26        -       -  Y/Y/-
-UNIMECH          +8.4%  28-Apr-26        -       -  Y/Y/-
-RRKABEL          +6.7%  28-Apr-26        -       -  Y/Y/-
-JAINREC          +6.6%  28-Apr-26        -       -  N/Y/-
-INTELLECT        +6.4%  28-Apr-26        -       -  Y/Y/-
-PTC              +5.4%  28-Apr-26        -       -  Y/Y/-
+AGI             +19.1%  28-Apr-26    +8.6%  -14.8%  Y/Y/-
+EMIL            +11.1%  28-Apr-26   +14.7%  +25.3%  Y/Y/-
+BBOX            +10.4%  28-Apr-26   +11.4%  +20.4%  Y/Y/-
+PIRAMALFIN       +9.0%  28-Apr-26    +1.3%   +2.2%  Y/Y/-
+UNIMECH          +8.4%  28-Apr-26   +14.2%  +20.1%  Y/Y/-
+RRKABEL          +6.7%  28-Apr-26    +1.5%  +11.1%  Y/Y/-
+JAINREC          +6.6%  28-Apr-26    -2.8%  +10.6%  N/Y/-
+INTELLECT        +6.4%  28-Apr-26    +2.6%  -21.0%  Y/Y/-
+PTC              +5.4%  28-Apr-26   +21.3%  +23.4%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-COHANCE         +14.2%  10-Apr-26      3       -       -  Y/Y/-
-TATACHEM        +11.1%  02-Apr-26      4       -       -  Y/Y/-
-WALCHANNAG       +8.4%  22-Apr-26      2       -       -  Y/Y/-
-EPACK            +7.9%  27-Apr-26      1       -       -  Y/Y/-
-CHENNPETRO       +7.5%  16-Mar-26      6       -       -  N/Y/-
-INFOBEAN         +7.5%  10-Apr-26      2       -       -  Y/N/-
-IMFA             +7.2%  16-Apr-26      1       -       -  Y/Y/-
-RKFORGE          +6.9%  21-Apr-26      2       -       -  Y/Y/-
-KNRCON           +6.8%  01-Apr-26      2       -       -  Y/N/-
-FABTECH          +6.4%  27-Mar-26      1       -       -  Y/Y/-
-TMB              +5.9%  27-Apr-26      1       -       -  Y/Y/-
-HINDOILEXP       +5.7%  07-Apr-26      2       -       -  Y/Y/-
-KIRLPNU          +5.3%  20-Apr-26      2       -       -  Y/Y/-
-IRMENERGY        +4.9%  22-Apr-26      3       -       -  Y/Y/-
-SCI              +4.4%  16-Apr-26      2       -       -  Y/Y/-
-ASHAPURMIN       +4.2%  16-Apr-26      2       -       -  Y/Y/-
-BAJAJCON         +3.9%  10-Apr-26      3       -       -  Y/Y/-
-OLECTRA          +3.9%  18-Mar-26      6       -       -  Y/Y/-
-EIEL             +3.5%  01-Apr-26      4       -       -  Y/Y/-
-SHARDACROP       +3.4%  07-Apr-26      4       -       -  Y/Y/-
-GUJTHEM          +3.4%  24-Apr-26      1       -       -  Y/Y/-
-IDEAFORGE        +3.1%  22-Apr-26      2       -       -  Y/Y/-
-JSFB             +3.0%  21-Apr-26      4       -       -  Y/Y/-
+COHANCE         +14.2%  10-Apr-26      3  +44.0%  +12.7%  Y/Y/-
+TATACHEM        +11.1%  02-Apr-26      4   +2.2%   +0.7%  Y/Y/-
+WALCHANNAG       +8.4%  22-Apr-26      2  +31.0%  +43.9%  Y/Y/-
+EPACK            +7.9%  27-Apr-26      1   +5.7%  +13.7%  Y/Y/-
+CHENNPETRO       +7.5%  16-Mar-26      6   +5.2%  +17.9%  N/Y/-
+INFOBEAN         +7.5%  10-Apr-26      2  +26.0%  -78.0%  Y/N/-
+IMFA             +7.2%  16-Apr-26      1  +21.8%  +37.0%  Y/Y/-
+RKFORGE          +6.9%  21-Apr-26      2   -1.7%   +9.8%  Y/Y/-
+KNRCON           +6.8%  01-Apr-26      2   -3.0%   -9.5%  Y/N/-
+FABTECH          +6.4%  27-Mar-26      1   +1.0%   +0.5%  Y/Y/-
+TMB              +5.9%  27-Apr-26      1   +7.4%  +25.7%  Y/Y/-
+HINDOILEXP       +5.7%  07-Apr-26      2   +2.2%   +3.7%  Y/Y/-
+KIRLPNU          +5.3%  20-Apr-26      2  +27.2%  +35.1%  Y/Y/-
+IRMENERGY        +4.9%  22-Apr-26      3  +56.4%  +39.7%  Y/Y/-
+SCI              +4.4%  16-Apr-26      2  +16.3%  +43.4%  Y/Y/-
+ASHAPURMIN       +4.2%  16-Apr-26      2  +15.9%   -9.2%  Y/Y/-
+BAJAJCON         +3.9%  10-Apr-26      3  +17.5%  +46.1%  Y/Y/-
+OLECTRA          +3.9%  18-Mar-26      6  +30.6%  +24.6%  Y/Y/-
+EIEL             +3.5%  01-Apr-26      4  +45.8%  +22.2%  Y/Y/-
+SHARDACROP       +3.4%  07-Apr-26      4   +7.0%  +39.0%  Y/Y/-
+GUJTHEM          +3.4%  24-Apr-26      1  +16.8%  +12.3%  Y/Y/-
+IDEAFORGE        +3.1%  22-Apr-26      2  +21.8%  +36.5%  Y/Y/-
+JSFB             +3.0%  21-Apr-26      4  +32.1%  +27.3%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

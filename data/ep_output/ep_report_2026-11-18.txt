@@ -5,37 +5,37 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-OMPOWER         +20.0%  18-Nov-26   -28.3%       -  N/N/N
-SUBROS          +13.1%  18-Nov-26   -19.5%       -  Y/N/N
-VESUVIUS        +10.8%  18-Nov-26   -24.8%       -  N/N/N
-GREENLAM        +10.6%  18-Nov-26   -12.5%       -  N/N/N
-NDRAUTO          +7.8%  18-Nov-26    -8.2%       -  Y/Y/N
-INDIASHLTR       +5.3%  18-Nov-26   -12.0%       -  Y/N/N
-BBTC             +5.0%  18-Nov-26   -14.8%       -  Y/N/N
-FINEORG          +4.2%  18-Nov-26    -5.7%       -  Y/Y/Y
+OMPOWER         +20.0%  18-Nov-26   -28.3%  -24.9%  N/N/N
+SUBROS          +13.1%  18-Nov-26   -19.5%  -18.7%  Y/N/N
+VESUVIUS        +10.8%  18-Nov-26   -24.8%  -23.4%  N/N/N
+GREENLAM        +10.6%  18-Nov-26   -12.5%  -20.9%  N/N/N
+NDRAUTO          +7.8%  18-Nov-26    -8.2%   -9.5%  Y/Y/N
+INDIASHLTR       +5.3%  18-Nov-26   -12.0%   -6.3%  Y/N/N
+BBTC             +5.0%  18-Nov-26   -14.8%  -14.9%  Y/N/N
+FINEORG          +4.2%  18-Nov-26    -5.7%   +1.4%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-APOLLOPIPE      +10.5%  11-Mar-26     18  -12.4%       -  N/N/N
-GREAVESCOT       +9.5%  17-Nov-26      1   -1.2%       -  Y/Y/Y
-INOXINDIA        +7.8%  10-Apr-26     28  -18.2%       -  Y/N/N
-FAZE3Q           +7.0%  04-Nov-26      2  +23.1%       -  Y/Y/Y
-KDDL             +6.9%  20-May-26      9   +7.6%       -  Y/Y/Y
-URBANCO          +6.9%  03-Aug-26      9   -5.6%       -  Y/Y/Y
-ASHOKA           +6.6%  11-Nov-26      1   -6.3%       -  Y/Y/N
-SUNTV            +5.6%  22-Sep-26      8   +1.0%       -  Y/Y/Y
-SGFIN            +5.1%  16-Apr-26     19  +16.6%       -  Y/Y/Y
-ICIL             +4.8%  18-Jun-26     13  +15.0%       -  Y/Y/Y
-RAYMONDREL       +4.5%  04-May-26     26  -15.5%       -  Y/N/N
-VIJAYA           +4.5%  08-May-26     17   -6.2%       -  Y/Y/Y
-KPL              +4.0%  10-Aug-26      9   +4.5%       -  Y/Y/Y
-SMLMAH           +3.9%  29-Jul-26     19  -23.4%       -  Y/N/Y
-OPTIEMUS         +3.6%  24-Aug-26     13   -9.3%       -  Y/Y/Y
-STYLEBAAZA       +3.6%  13-Nov-26      2  +32.4%       -  Y/Y/-
-KROSS            +3.2%  21-Sep-26      8   -1.7%       -  N/Y/Y
-RATNAVEER        +3.1%  17-Jun-26     21   -5.0%       -  Y/Y/Y
+APOLLOPIPE      +10.5%  11-Mar-26     18  -12.4%  -16.0%  N/N/N
+GREAVESCOT       +9.5%  17-Nov-26      1   -1.2%  +23.0%  Y/Y/Y
+INOXINDIA        +7.8%  10-Apr-26     28  -18.2%   +0.2%  Y/N/N
+FAZE3Q           +7.0%  04-Nov-26      2  +23.1%  +15.1%  Y/Y/Y
+KDDL             +6.9%  20-May-26      9   +7.6%  +13.6%  Y/Y/Y
+URBANCO          +6.9%  03-Aug-26      9   -5.6%   +7.5%  Y/Y/Y
+ASHOKA           +6.6%  11-Nov-26      1   -6.3%   -5.0%  Y/Y/N
+SUNTV            +5.6%  22-Sep-26      8   +1.0%  +35.3%  Y/Y/Y
+SGFIN            +5.1%  16-Apr-26     19  +16.6%  +12.7%  Y/Y/Y
+ICIL             +4.8%  18-Jun-26     13  +15.0%  +22.1%  Y/Y/Y
+RAYMONDREL       +4.5%  04-May-26     26  -15.5%   +4.0%  Y/N/N
+VIJAYA           +4.5%  08-May-26     17   -6.2%   -3.4%  Y/Y/Y
+KPL              +4.0%  10-Aug-26      9   +4.5%  +15.3%  Y/Y/Y
+SMLMAH           +3.9%  29-Jul-26     19  -23.4%   +0.4%  Y/N/Y
+OPTIEMUS         +3.6%  24-Aug-26     13   -9.3%  +44.6%  Y/Y/Y
+STYLEBAAZA       +3.6%  13-Nov-26      2  +32.4%  +21.3%  Y/Y/-
+KROSS            +3.2%  21-Sep-26      8   -1.7%  +37.9%  N/Y/Y
+RATNAVEER        +3.1%  17-Jun-26     21   -5.0%  +41.6%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

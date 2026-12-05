@@ -5,25 +5,25 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-JBMA            +18.8%  18-Mar-26        -       -  N/N/-
-OLECTRA         +16.9%  18-Mar-26        -       -  N/N/-
-RAYMONDREL      +10.8%  18-Mar-26        -       -  N/N/-
-WAAREEENER      +10.5%  18-Mar-26        -       -  Y/Y/-
-ANGELONE         +8.9%  18-Mar-26        -       -  N/N/-
-ABREL            +8.6%  18-Mar-26        -       -  N/N/-
-KSB              +6.6%  18-Mar-26        -       -  Y/Y/-
+JBMA            +18.8%  18-Mar-26    -6.4%       -  N/N/-
+OLECTRA         +16.9%  18-Mar-26   -11.0%       -  N/N/-
+RAYMONDREL      +10.8%  18-Mar-26   -12.5%       -  N/N/-
+WAAREEENER      +10.5%  18-Mar-26    +8.3%       -  Y/Y/-
+ANGELONE         +8.9%  18-Mar-26   -85.8%       -  N/N/-
+ABREL            +8.6%  18-Mar-26    -1.1%       -  N/N/-
+KSB              +6.6%  18-Mar-26   +14.1%       -  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-CAPACITE         +6.0%  17-Mar-26      1       -       -  N/N/-
-CUB              +4.6%  16-Mar-26      1       -       -  N/N/-
-IGIL             +4.6%  17-Mar-26      1       -       -  N/Y/-
-VIKRAMSOLR       +4.5%  10-Mar-26      1       -       -  Y/N/-
-JINDALPOLY       +3.9%  10-Mar-26      4       -       -  Y/Y/-
-JARO             +3.3%  16-Mar-26      1       -       -  Y/Y/-
-SHAILY           +3.1%  17-Mar-26      1       -       -  Y/Y/-
+CAPACITE         +6.0%  17-Mar-26      1   +2.8%       -  N/N/-
+CUB              +4.6%  16-Mar-26      1  -10.8%       -  N/N/-
+IGIL             +4.6%  17-Mar-26      1  +10.2%       -  N/Y/-
+VIKRAMSOLR       +4.5%  10-Mar-26      1   -2.0%       -  Y/N/-
+JINDALPOLY       +3.9%  10-Mar-26      4 +153.3%       -  Y/Y/-
+JARO             +3.3%  16-Mar-26      1   +0.5%       -  Y/Y/-
+SHAILY           +3.1%  17-Mar-26      1  +26.9%       -  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

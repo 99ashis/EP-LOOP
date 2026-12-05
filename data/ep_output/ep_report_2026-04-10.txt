@@ -5,46 +5,46 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-NIACL           +19.8%  10-Apr-26        -       -  Y/N/-
-COHANCE         +19.3%  10-Apr-26        -       -  Y/N/-
-HIRECT          +19.0%  10-Apr-26        -       -  N/N/-
-INFOBEAN        +17.6%  10-Apr-26        -       -  Y/N/-
-AEQUS           +15.2%  10-Apr-26        -       -  Y/N/-
-ROSSTECH        +14.8%  10-Apr-26        -       -  Y/Y/-
-AVANTIFEED      +13.5%  10-Apr-26        -       -  Y/Y/-
-SHRIPISTON      +11.9%  10-Apr-26        -       -  Y/Y/-
-BAJAJCON        +10.0%  10-Apr-26        -       -  Y/Y/-
-SAATVIKGL        +9.8%  10-Apr-26        -       -  Y/Y/-
-ABDL             +9.2%  10-Apr-26        -       -  Y/N/-
-POWERMECH        +8.8%  10-Apr-26        -       -  Y/Y/-
-ADANIENSOL       +7.3%  10-Apr-26        -       -  Y/Y/-
-INOXINDIA        +6.6%  10-Apr-26        -       -  Y/Y/-
-ABREL            +5.6%  10-Apr-26        -       -  Y/Y/-
-ACE              +5.0%  10-Apr-26        -       -  Y/Y/-
+NIACL           +19.8%  10-Apr-26    -7.5%   -7.4%  Y/N/-
+COHANCE         +19.3%  10-Apr-26    +9.6%  -28.8%  Y/N/-
+HIRECT          +19.0%  10-Apr-26   -40.2%  -43.8%  N/N/-
+INFOBEAN        +17.6%  10-Apr-26   -76.4%  -76.1%  Y/N/-
+AEQUS           +15.2%  10-Apr-26    -7.8%   -2.8%  Y/N/-
+ROSSTECH        +14.8%  10-Apr-26   +24.5%  +37.4%  Y/Y/-
+AVANTIFEED      +13.5%  10-Apr-26    +1.0%  +53.3%  Y/Y/-
+SHRIPISTON      +11.9%  10-Apr-26   +15.7%   +3.8%  Y/Y/-
+BAJAJCON        +10.0%  10-Apr-26    +8.4%  +48.2%  Y/Y/-
+SAATVIKGL        +9.8%  10-Apr-26   +10.1%   +6.2%  Y/Y/-
+ABDL             +9.2%  10-Apr-26    -1.0%   -4.0%  Y/N/-
+POWERMECH        +8.8%  10-Apr-26    +0.9%   -5.1%  Y/Y/-
+ADANIENSOL       +7.3%  10-Apr-26   +13.9%  +12.6%  Y/Y/-
+INOXINDIA        +6.6%  10-Apr-26   +13.8%  +15.5%  Y/Y/-
+ABREL            +5.6%  10-Apr-26    +4.9%  -14.5%  Y/Y/-
+ACE              +5.0%  10-Apr-26    +6.0%   +1.2%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-ASTEC           +17.7%  25-Mar-26      1       -       -  N/N/-
-ITDC            +15.3%  09-Apr-26      1       -       -  Y/Y/-
-HINDOILEXP       +9.3%  07-Apr-26      1       -       -  Y/Y/-
-LUXIND           +9.3%  06-Apr-26      3       -       -  Y/Y/-
-VIKRAMSOLR       +7.3%  10-Mar-26      4       -       -  Y/Y/-
-TATACHEM         +6.2%  02-Apr-26      1       -       -  Y/N/-
-MANINDS          +6.0%  08-Apr-26      1       -       -  Y/Y/-
-ATGL             +5.7%  11-Mar-26      3       -       -  Y/Y/-
-AEROFLEX         +5.3%  24-Mar-26      3       -       -  Y/Y/-
-ATHERENERG       +5.2%  09-Apr-26      1       -       -  Y/Y/-
-AETHER           +5.0%  20-Mar-26      2       -       -  Y/Y/-
-CARBORUNIV       +4.7%  02-Apr-26      2       -       -  Y/Y/-
-OLECTRA          +4.7%  18-Mar-26      5       -       -  Y/Y/-
-ASHOKLEY         +4.5%  08-Apr-26      1       -       -  Y/N/-
-JUBLFOOD         +4.0%  08-Apr-26      1       -       -  N/N/-
-ADANIGREEN       +3.9%  08-Apr-26      1       -       -  Y/Y/-
-DEEPINDS         +3.6%  20-Mar-26      4       -       -  Y/Y/-
-ANTHEM           +3.4%  27-Mar-26      3       -       -  Y/Y/-
-THERMAX          +3.0%  09-Apr-26      1       -       -  Y/Y/-
+ASTEC           +17.7%  25-Mar-26      1   -5.7%  -10.3%  N/N/-
+ITDC            +15.3%  09-Apr-26      1   +5.3%   -1.8%  Y/Y/-
+HINDOILEXP       +9.3%  07-Apr-26      1  +12.8%   -0.6%  Y/Y/-
+LUXIND           +9.3%  06-Apr-26      3  +37.9%  +24.6%  Y/Y/-
+VIKRAMSOLR       +7.3%  10-Mar-26      4   +9.7%   -8.7%  Y/Y/-
+TATACHEM         +6.2%  02-Apr-26      1   -3.5%   -8.9%  Y/N/-
+MANINDS          +6.0%  08-Apr-26      1   +8.4%  +22.9%  Y/Y/-
+ATGL             +5.7%  11-Mar-26      3  +11.7%   +4.5%  Y/Y/-
+AEROFLEX         +5.3%  24-Mar-26      3  +28.7%  +46.6%  Y/Y/-
+ATHERENERG       +5.2%  09-Apr-26      1  +21.5%  +26.7%  Y/Y/-
+AETHER           +5.0%  20-Mar-26      2  +23.1%  +21.9%  Y/Y/-
+CARBORUNIV       +4.7%  02-Apr-26      2   +7.2%  +12.1%  Y/Y/-
+OLECTRA          +4.7%  18-Mar-26      5  +17.3%   +1.3%  Y/Y/-
+ASHOKLEY         +4.5%  08-Apr-26      1  -12.6%   -0.2%  Y/N/-
+JUBLFOOD         +4.0%  08-Apr-26      1  -13.8%  -12.1%  N/N/-
+ADANIGREEN       +3.9%  08-Apr-26      1  +13.7%  +10.7%  Y/Y/-
+DEEPINDS         +3.6%  20-Mar-26      4  +24.1%  +12.2%  Y/Y/-
+ANTHEM           +3.4%  27-Mar-26      3  +11.4%  +18.1%  Y/Y/-
+THERMAX          +3.0%  09-Apr-26      1  +18.0%  +23.4%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

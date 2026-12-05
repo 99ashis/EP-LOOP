@@ -5,28 +5,28 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-OMNI             +7.9%  01-Oct-26        -       -  Y/N/Y
-SCHNEIDER        +6.0%  01-Oct-26        -       -  N/N/-
+OMNI             +7.9%  01-Oct-26    +3.0%  +17.5%  Y/N/Y
+SCHNEIDER        +6.0%  01-Oct-26    +0.4%  -13.8%  N/N/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-GKSL             +8.5%  17-Aug-26      3       -       -  Y/Y/Y
-RAMRAT           +5.9%  17-Apr-26     10       -       -  Y/Y/Y
-INOXINDIA        +5.6%  10-Apr-26     24       -       -  N/Y/Y
-WELSPUNLIV       +5.2%  15-May-26     15       -       -  Y/Y/Y
-BOSCH-HCIL       +4.8%  18-Jun-26      4       -       -  Y/Y/Y
-PIXTRANS         +4.8%  25-Jun-26      3       -       -  N/N/Y
-DPABHUSHAN       +4.8%  08-Jul-26      6       -       -  Y/Y/Y
-OPTIEMUS         +4.7%  24-Aug-26      5       -       -  Y/Y/Y
-SGFIN            +4.5%  16-Apr-26     13       -       -  N/N/N
-RATNAVEER        +4.4%  17-Jun-26     16       -       -  Y/Y/Y
-COFORGE          +4.4%  06-May-26     11       -       -  N/N/Y
-AXISCADES        +3.4%  29-Sep-26      2       -       -  Y/Y/Y
-ROLEXRINGS       +3.3%  06-Aug-26      6       -       -  Y/Y/Y
-SUDARSCHEM       +3.1%  16-Apr-26     16       -       -  N/Y/Y
-BECTORFOOD       +3.0%  16-Jul-26      8       -       -  N/N/Y
+GKSL             +8.5%  17-Aug-26      3  +22.6%  +44.4%  Y/Y/Y
+RAMRAT           +5.9%  17-Apr-26     10  +29.2%  +49.7%  Y/Y/Y
+INOXINDIA        +5.6%  10-Apr-26     24  +10.8%  +19.2%  N/Y/Y
+WELSPUNLIV       +5.2%  15-May-26     15  +33.8%  +38.9%  Y/Y/Y
+BOSCH-HCIL       +4.8%  18-Jun-26      4  +14.3%  +46.3%  Y/Y/Y
+PIXTRANS         +4.8%  25-Jun-26      3   -2.4%   +4.5%  N/N/Y
+DPABHUSHAN       +4.8%  08-Jul-26      6  +28.7%  +92.2%  Y/Y/Y
+OPTIEMUS         +4.7%  24-Aug-26      5  +45.3%  +53.0%  Y/Y/Y
+SGFIN            +4.5%  16-Apr-26     13   -3.6%   -5.0%  N/N/N
+RATNAVEER        +4.4%  17-Jun-26     16  +37.1%  +91.4%  Y/Y/Y
+COFORGE          +4.4%  06-May-26     11   +4.6%  +20.9%  N/N/Y
+AXISCADES        +3.4%  29-Sep-26      2  +44.8%  +50.5%  Y/Y/Y
+ROLEXRINGS       +3.3%  06-Aug-26      6  +13.3%  +40.2%  Y/Y/Y
+SUDARSCHEM       +3.1%  16-Apr-26     16  +12.4%  +35.9%  N/Y/Y
+BECTORFOOD       +3.0%  16-Jul-26      8  -14.8%  +25.0%  N/N/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

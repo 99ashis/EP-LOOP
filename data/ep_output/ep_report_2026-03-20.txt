@@ -5,31 +5,31 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-FIRSTCRY        +19.4%  20-Mar-26        -       -  N/N/-
-KIOCL           +14.4%  20-Mar-26        -       -  N/N/-
-RIIL            +12.3%  20-Mar-26        -       -  N/N/-
-DEEPINDS        +12.0%  20-Mar-26        -       -  Y/N/-
-CENTUM           +9.6%  20-Mar-26        -       -  Y/Y/-
-AWL              +9.0%  20-Mar-26        -       -  N/N/-
-AETHER           +8.1%  20-Mar-26        -       -  Y/Y/-
-GMDCLTD          +7.8%  20-Mar-26        -       -  N/N/-
-SHRIPISTON       +6.2%  20-Mar-26        -       -  N/N/-
-MAPMYINDIA       +6.0%  20-Mar-26        -       -  N/N/-
-ESCORTS          +6.0%  20-Mar-26        -       -  N/N/-
-BAYERCROP        +5.6%  20-Mar-26        -       -  N/N/-
-TEGA             +5.2%  20-Mar-26        -       -  N/N/-
-DOMS             +4.8%  20-Mar-26        -       -  N/N/-
+FIRSTCRY        +19.4%  20-Mar-26   -12.9%       -  N/N/-
+KIOCL           +14.4%  20-Mar-26    -5.5%       -  N/N/-
+RIIL            +12.3%  20-Mar-26    -4.7%       -  N/N/-
+DEEPINDS        +12.0%  20-Mar-26    -3.2%       -  Y/N/-
+CENTUM           +9.6%  20-Mar-26   +25.1%       -  Y/Y/-
+AWL              +9.0%  20-Mar-26    -8.9%       -  N/N/-
+AETHER           +8.1%  20-Mar-26   +13.0%       -  Y/Y/-
+GMDCLTD          +7.8%  20-Mar-26    -3.3%       -  N/N/-
+SHRIPISTON       +6.2%  20-Mar-26    +4.5%       -  N/N/-
+MAPMYINDIA       +6.0%  20-Mar-26   -23.0%       -  N/N/-
+ESCORTS          +6.0%  20-Mar-26   -10.0%       -  N/N/-
+BAYERCROP        +5.6%  20-Mar-26    +9.3%       -  N/N/-
+TEGA             +5.2%  20-Mar-26    -0.3%       -  N/N/-
+DOMS             +4.8%  20-Mar-26    -2.1%       -  N/N/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-GUJALKALI       +10.6%  19-Mar-26      1       -       -  Y/Y/-
-HAPPSTMNDS      +10.6%  10-Mar-26      1       -       -  Y/N/-
-OLECTRA          +9.7%  18-Mar-26      1       -       -  Y/N/-
-SHAILY           +4.6%  17-Mar-26      2       -       -  Y/Y/-
-CHENNPETRO       +4.4%  16-Mar-26      2       -       -  Y/Y/-
-JARO             +3.3%  16-Mar-26      2       -       -  Y/Y/-
+GUJALKALI       +10.6%  19-Mar-26      1  +11.7%       -  Y/Y/-
+HAPPSTMNDS      +10.6%  10-Mar-26      1   +3.3%       -  Y/N/-
+OLECTRA          +9.7%  18-Mar-26      1   +3.9%       -  Y/N/-
+SHAILY           +4.6%  17-Mar-26      2  +21.1%       -  Y/Y/-
+CHENNPETRO       +4.4%  16-Mar-26      2  +25.6%       -  Y/Y/-
+JARO             +3.3%  16-Mar-26      2   +7.8%       -  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

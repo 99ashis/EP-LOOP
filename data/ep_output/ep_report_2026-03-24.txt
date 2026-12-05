@@ -5,23 +5,23 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-GOCLCORP        +17.4%  24-Mar-26        -       -  N/N/-
-BLS             +17.0%  24-Mar-26        -       -  N/N/-
-ALKYLAMINE      +14.1%  24-Mar-26        -       -  N/N/-
-AEROFLEX        +12.9%  24-Mar-26        -       -  N/Y/-
-LINDEINDIA       +9.3%  24-Mar-26        -       -  N/Y/-
-ACUTAAS          +7.4%  24-Mar-26        -       -  Y/Y/-
+GOCLCORP        +17.4%  24-Mar-26    -3.5%       -  N/N/-
+BLS             +17.0%  24-Mar-26   -12.3%       -  N/N/-
+ALKYLAMINE      +14.1%  24-Mar-26    -7.4%       -  N/N/-
+AEROFLEX        +12.9%  24-Mar-26   +32.1%       -  N/Y/-
+LINDEINDIA       +9.3%  24-Mar-26   +23.4%       -  N/Y/-
+ACUTAAS          +7.4%  24-Mar-26   +26.0%       -  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-AETHER          +12.9%  20-Mar-26      1       -       -  Y/Y/-
-ZYDUSWELL        +6.3%  16-Mar-26      1       -       -  Y/Y/-
-CGCL             +6.1%  10-Mar-26      1       -       -  N/N/-
-SHAILY           +5.4%  17-Mar-26      3       -       -  Y/Y/-
-OLECTRA          +4.5%  18-Mar-26      2       -       -  Y/Y/-
-DOMS             +3.9%  20-Mar-26      1       -       -  Y/N/-
+AETHER          +12.9%  20-Mar-26      1  +19.1%       -  Y/Y/-
+ZYDUSWELL        +6.3%  16-Mar-26      1  +18.5%       -  Y/Y/-
+CGCL             +6.1%  10-Mar-26      1   +4.1%       -  N/N/-
+SHAILY           +5.4%  17-Mar-26      3  +21.7%       -  Y/Y/-
+OLECTRA          +4.5%  18-Mar-26      2  +12.0%       -  Y/Y/-
+DOMS             +3.9%  20-Mar-26      1   +3.1%       -  Y/N/-
 
 SUSTAINED EP
 ------------------------------------------------------------

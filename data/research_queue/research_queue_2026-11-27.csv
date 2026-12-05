@@ -1,4 +1,7 @@
 SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
-JLHL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-20,317.4,3,345.3,15.87
+JLHL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-20,317.4,4,345.3,15.87
 DHAMPURSUG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-26,180.01,1,195.46,8.58
-GLENMARK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-06,2590.0,12,2834.9,3.46
+SPORTKING,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-23,239.18,3,249.03,7.91
+GLENMARK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-06,2590.0,13,2834.9,3.46
+ABREL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-12,1198.0,,,
+HINDOILEXP,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-11-12,188.79,,,

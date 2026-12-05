@@ -5,23 +5,23 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SBCL            +13.0%  24-Apr-26        -       -  Y/Y/-
-GUJTHEM         +10.9%  24-Apr-26        -       -  Y/Y/-
-ATLANTAELE      +10.0%  24-Apr-26        -       -  Y/Y/-
+SBCL            +13.0%  24-Apr-26   +22.1%  +24.0%  Y/Y/-
+GUJTHEM         +10.9%  24-Apr-26    +7.4%   +3.1%  Y/Y/-
+ATLANTAELE      +10.0%  24-Apr-26   +74.7% +115.3%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-SHAILY          +14.5%  23-Apr-26      1       -       -  Y/Y/-
-GUJALKALI        +6.7%  19-Mar-26      8       -       -  Y/Y/-
-CAMLINFINE       +5.8%  23-Apr-26      1       -       -  Y/N/-
-UTLSOLAR         +5.8%  15-Apr-26      3       -       -  Y/Y/-
-COCHINSHIP       +4.5%  01-Apr-26      4       -       -  Y/Y/-
-ADFFOODS         +4.4%  17-Apr-26      2       -       -  Y/Y/-
-ADANIENSOL       +3.7%  10-Apr-26      4       -       -  Y/Y/-
-WALCHANNAG       +3.2%  22-Apr-26      1       -       -  Y/Y/-
-ONESOURCE        +3.1%  13-Apr-26      3       -       -  Y/Y/-
+SHAILY          +14.5%  23-Apr-26      1  +12.8%  +12.7%  Y/Y/-
+GUJALKALI        +6.7%  19-Mar-26      8  +58.2%  +57.5%  Y/Y/-
+CAMLINFINE       +5.8%  23-Apr-26      1  -13.9%  -11.1%  Y/N/-
+UTLSOLAR         +5.8%  15-Apr-26      3  +54.7%  +39.1%  Y/Y/-
+COCHINSHIP       +4.5%  01-Apr-26      4   +5.4%   +8.7%  Y/Y/-
+ADFFOODS         +4.4%  17-Apr-26      2  +30.1%  +41.0%  Y/Y/-
+ADANIENSOL       +3.7%  10-Apr-26      4  +35.7%  +51.5%  Y/Y/-
+WALCHANNAG       +3.2%  22-Apr-26      1  +26.8%  +38.5%  Y/Y/-
+ONESOURCE        +3.1%  13-Apr-26      3  +18.0%   +7.7%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

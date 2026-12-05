@@ -5,35 +5,35 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SAPPHIRE        +19.0%  29-Apr-26        -       -  Y/N/-
-DEVYANI         +13.8%  29-Apr-26        -       -  Y/N/-
-WHEELS          +13.3%  29-Apr-26        -       -  Y/Y/-
-BANDHANBNK      +11.0%  29-Apr-26        -       -  Y/Y/-
-EMCURE           +7.6%  29-Apr-26        -       -  Y/Y/-
-GODFRYPHLP       +7.5%  29-Apr-26        -       -  Y/Y/-
-CONCORDBIO       +5.8%  29-Apr-26        -       -  Y/N/-
-SKYGOLD          +5.1%  29-Apr-26        -       -  Y/Y/-
-WELENT           +4.4%  29-Apr-26        -       -  Y/Y/-
+SAPPHIRE        +19.0%  29-Apr-26    -1.4%   -3.9%  Y/N/-
+DEVYANI         +13.8%  29-Apr-26    -3.1%   +0.7%  Y/N/-
+WHEELS          +13.3%  29-Apr-26   +12.6%  +49.3%  Y/Y/-
+BANDHANBNK      +11.0%  29-Apr-26    -5.4%  +20.1%  Y/Y/-
+EMCURE           +7.6%  29-Apr-26    -0.2%   +8.6%  Y/Y/-
+GODFRYPHLP       +7.5%  29-Apr-26    -3.6%   +5.1%  Y/Y/-
+CONCORDBIO       +5.8%  29-Apr-26   -10.7%  -12.0%  Y/N/-
+SKYGOLD          +5.1%  29-Apr-26   +24.6%  +38.7%  Y/Y/-
+WELENT           +4.4%  29-Apr-26    +4.4%  +12.0%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-AGIIL           +10.1%  09-Apr-26      3       -       -  Y/Y/-
-MTARTECH         +6.9%  15-Apr-26      3       -       -  Y/Y/-
-GRSE             +6.9%  01-Apr-26      4       -       -  Y/Y/-
-CHENNPETRO       +6.3%  16-Mar-26      7       -       -  Y/Y/-
-IDEAFORGE        +6.1%  22-Apr-26      3       -       -  Y/Y/-
-RPSGVENT         +4.9%  25-Mar-26      5       -       -  N/Y/-
-COCHINSHIP       +4.6%  01-Apr-26      5       -       -  Y/Y/-
-SGFIN            +4.2%  16-Apr-26      2       -       -  Y/Y/-
-AEROFLEX         +4.2%  24-Mar-26      7       -       -  Y/Y/-
-GUJALKALI        +4.0%  19-Mar-26      9       -       -  Y/Y/-
-APOLLOPIPE       +3.8%  11-Mar-26      7       -       -  N/Y/-
-EMIL             +3.6%  28-Apr-26      1       -       -  Y/Y/-
-GMDCLTD          +3.6%  20-Mar-26      3       -       -  Y/Y/-
-WELCORP          +3.3%  23-Apr-26      1       -       -  Y/Y/-
-MAZDOCK          +3.2%  01-Apr-26      1       -       -  Y/Y/-
+AGIIL           +10.1%  09-Apr-26      3  +11.8%  +40.2%  Y/Y/-
+MTARTECH         +6.9%  15-Apr-26      3  +44.7% +109.5%  Y/Y/-
+GRSE             +6.9%  01-Apr-26      4  +14.1%  +20.7%  Y/Y/-
+CHENNPETRO       +6.3%  16-Mar-26      7  +15.0%  +28.0%  Y/Y/-
+IDEAFORGE        +6.1%  22-Apr-26      3  +27.7%  +39.4%  Y/Y/-
+RPSGVENT         +4.9%  25-Mar-26      5  +27.9%  +15.4%  N/Y/-
+COCHINSHIP       +4.6%  01-Apr-26      5  +12.8%  +11.6%  Y/Y/-
+SGFIN            +4.2%  16-Apr-26      2  +34.5%  +56.0%  Y/Y/-
+AEROFLEX         +4.2%  24-Mar-26      7  +21.9%  +80.6%  Y/Y/-
+GUJALKALI        +4.0%  19-Mar-26      9  +55.7%  +59.3%  Y/Y/-
+APOLLOPIPE       +3.8%  11-Mar-26      7   -1.2%  +57.7%  N/Y/-
+EMIL             +3.6%  28-Apr-26      1  +28.1%  +43.1%  Y/Y/-
+GMDCLTD          +3.6%  20-Mar-26      3  +28.4%  +35.2%  Y/Y/-
+WELCORP          +3.3%  23-Apr-26      1  +44.0%  +70.1%  Y/Y/-
+MAZDOCK          +3.2%  01-Apr-26      1   +6.9%  +15.2%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

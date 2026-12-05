@@ -5,40 +5,40 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ORIENTHOT       +17.5%  23-Jun-26        -       -  Y/Y/Y
-STERTOOLS       +12.3%  23-Jun-26        -       -  Y/Y/Y
-PACEDIGITK      +12.1%  23-Jun-26        -       -  N/Y/Y
-GARUDA          +11.1%  23-Jun-26        -       -  Y/N/N
-POKARNA          +7.0%  23-Jun-26        -       -  Y/Y/Y
-GENUSPOWER       +7.0%  23-Jun-26        -       -  Y/Y/-
-COSMOFIRST       +5.5%  23-Jun-26        -       -  Y/Y/Y
+ORIENTHOT       +17.5%  23-Jun-26   +10.7%  +22.0%  Y/Y/Y
+STERTOOLS       +12.3%  23-Jun-26    -7.1%  +28.9%  Y/Y/Y
+PACEDIGITK      +12.1%  23-Jun-26    -3.5%   +2.8%  N/Y/Y
+GARUDA          +11.1%  23-Jun-26   -14.9%   -2.0%  Y/N/N
+POKARNA          +7.0%  23-Jun-26   +14.5%  +13.9%  Y/Y/Y
+GENUSPOWER       +7.0%  23-Jun-26    -1.8%  +26.1%  Y/Y/-
+COSMOFIRST       +5.5%  23-Jun-26    -5.7%  +14.9%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-COHANCE         +13.0%  10-Apr-26      7       -       -  N/N/Y
-EMSLIMITED       +9.2%  11-Mar-26      6       -       -  Y/Y/Y
-MEESHO           +8.5%  09-Apr-26      8       -       -  N/N/Y
-SHILPAMED        +7.9%  15-May-26      7       -       -  Y/Y/Y
-PPLPHARMA        +6.5%  23-Apr-26      3       -       -  N/N/N
-INDOBORAX        +6.1%  21-May-26      1       -       -  Y/Y/Y
-PANACEABIO       +5.5%  04-Jun-26      3       -       -  Y/Y/Y
-JARO             +5.4%  13-May-26      3       -       -  N/Y/Y
-GLAND            +5.1%  18-May-26      3       -       -  N/Y/Y
-NEULANDLAB       +5.1%  04-May-26      2       -       -  Y/Y/Y
-ATHERENERG       +4.8%  09-Apr-26     11       -       -  N/Y/Y
-KIRLOSENG        +4.8%  15-May-26      7       -       -  Y/Y/Y
-SBCL             +4.4%  24-Apr-26     10       -       -  Y/Y/Y
-SANSERA          +4.3%  21-May-26      2       -       -  Y/Y/Y
-GOCOLORS         +4.2%  21-May-26      9       -       -  Y/Y/Y
-DENTA            +3.9%  22-Jun-26      1       -       -  Y/Y/Y
-MARKSANS         +3.9%  23-Apr-26      8       -       -  Y/Y/Y
-SHANTIGOLD       +3.8%  06-May-26      3       -       -  N/Y/Y
-UFBL             +3.6%  20-May-26      6       -       -  Y/Y/Y
-SUPRIYA          +3.6%  27-Apr-26      9       -       -  Y/Y/Y
-THEMISMED        +3.3%  22-Jun-26      1       -       -  Y/Y/Y
-PWL              +3.0%  04-Jun-26      3       -       -  Y/Y/Y
+COHANCE         +13.0%  10-Apr-26      7  -17.6%  +26.4%  N/N/Y
+EMSLIMITED       +9.2%  11-Mar-26      6  +11.6%  +28.4%  Y/Y/Y
+MEESHO           +8.5%  09-Apr-26      8  -14.5%  +10.0%  N/N/Y
+SHILPAMED        +7.9%  15-May-26      7  +24.8%  +60.5%  Y/Y/Y
+PPLPHARMA        +6.5%  23-Apr-26      3  -12.5%   +5.5%  N/N/N
+INDOBORAX        +6.1%  21-May-26      1  +32.6%  +38.9%  Y/Y/Y
+PANACEABIO       +5.5%  04-Jun-26      3  +34.2%  +49.9%  Y/Y/Y
+JARO             +5.4%  13-May-26      3  +32.0%   -0.4%  N/Y/Y
+GLAND            +5.1%  18-May-26      3  +14.2%  +25.3%  N/Y/Y
+NEULANDLAB       +5.1%  04-May-26      2   -3.1%  +34.5%  Y/Y/Y
+ATHERENERG       +4.8%  09-Apr-26     11   +4.3%  +14.0%  N/Y/Y
+KIRLOSENG        +4.8%  15-May-26      7  +37.6%  +64.5%  Y/Y/Y
+SBCL             +4.4%  24-Apr-26     10  +16.2%  +74.3%  Y/Y/Y
+SANSERA          +4.3%  21-May-26      2  +18.1%  +28.3%  Y/Y/Y
+GOCOLORS         +4.2%  21-May-26      9  +22.8%  +22.3%  Y/Y/Y
+DENTA            +3.9%  22-Jun-26      1  +10.0%  +25.4%  Y/Y/Y
+MARKSANS         +3.9%  23-Apr-26      8  +28.9%  +41.5%  Y/Y/Y
+SHANTIGOLD       +3.8%  06-May-26      3   -5.8%   +7.6%  N/Y/Y
+UFBL             +3.6%  20-May-26      6  +73.6% +175.3%  Y/Y/Y
+SUPRIYA          +3.6%  27-Apr-26      9  +30.6%  +49.7%  Y/Y/Y
+THEMISMED        +3.3%  22-Jun-26      1  +19.8%  +46.8%  Y/Y/Y
+PWL              +3.0%  04-Jun-26      3  +15.6%  +31.2%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

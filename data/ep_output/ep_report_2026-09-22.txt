@@ -5,56 +5,56 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-TRANSRAILL      +15.2%  22-Sep-26        -       -  N/N/N
-CHEMPLASTS       +9.7%  22-Sep-26        -       -  Y/N/N
-CAPILLARY        +7.2%  22-Sep-26        -       -  Y/Y/Y
-SUNTV            +7.1%  22-Sep-26        -       -  N/N/N
-JAINREC          +6.8%  22-Sep-26        -       -  N/N/N
+TRANSRAILL      +15.2%  22-Sep-26    -8.9%  -18.0%  N/N/N
+CHEMPLASTS       +9.7%  22-Sep-26    +2.3%   -9.9%  Y/N/N
+CAPILLARY        +7.2%  22-Sep-26    -5.4%   +1.6%  Y/Y/Y
+SUNTV            +7.1%  22-Sep-26    -2.4%   -9.8%  N/N/N
+JAINREC          +6.8%  22-Sep-26    -8.0%  -20.9%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-OPTIEMUS        +20.0%  24-Aug-26      2       -       -  Y/Y/Y
-GABRIEL         +14.0%  15-Jun-26     13       -       -  N/N/Y
-KLBRENG-B       +12.9%  21-Aug-26      2       -       -  Y/Y/Y
-ASTEC           +10.4%  08-Sep-26      3       -       -  Y/Y/Y
-BLUESTONE       +10.1%  21-Jul-26     12       -       -  Y/Y/Y
-ROSSTECH         +9.9%  10-Apr-26     15       -       -  Y/Y/Y
-MEESHO           +9.6%  09-Apr-26     15       -       -  Y/Y/Y
-RPTECH           +8.8%  16-Jun-26     13       -       -  Y/N/Y
-ITDC             +8.2%  09-Apr-26     13       -       -  N/N/Y
-KPIGREEN         +7.8%  21-Sep-26      1       -       -  Y/N/N
-INDSWFTLAB       +6.9%  29-May-26     20       -       -  Y/Y/Y
-SANSERA          +6.7%  21-May-26     14       -       -  Y/Y/Y
-ENGINERSIN       +6.1%  21-Sep-26      1       -       -  Y/Y/Y
-NPST             +5.5%  16-Sep-26      1       -       -  Y/Y/Y
-APOLLO           +5.5%  09-Apr-26     21       -       -  N/N/N
-PROTEAN          +5.5%  21-Sep-26      1       -       -  Y/Y/Y
-KTKBANK          +5.4%  20-May-26      8       -       -  N/Y/Y
-RBLBANK          +5.2%  03-Sep-26      1       -       -  Y/Y/Y
-JSWINFRA         +5.2%  18-Sep-26      1       -       -  Y/Y/Y
-CEMPRO           +5.0%  30-Apr-26     20       -       -  N/N/Y
-TBZ              +5.0%  29-May-26     23       -       -  Y/Y/Y
-FINCABLES        +4.9%  11-Aug-26      7       -       -  Y/Y/Y
-AEQUS            +4.9%  10-Apr-26     27       -       -  N/N/Y
-DEEPINDS         +4.9%  20-Mar-26     21       -       -  N/Y/Y
-IKS              +4.8%  30-Apr-26      6       -       -  Y/N/Y
-CPPLUS           +4.8%  25-Mar-26     24       -       -  N/N/Y
-REDINGTON        +4.7%  18-Jun-26     12       -       -  Y/Y/Y
-SUDEEPPHRM       +4.6%  29-May-26     12       -       -  N/Y/Y
-AARTIPHARM       +4.4%  10-Aug-26      5       -       -  Y/Y/Y
-SMLMAH           +4.0%  29-Jul-26     12       -       -  Y/Y/Y
-SHADOWFAX        +3.8%  15-May-26     17       -       -  Y/Y/Y
-EPACKPEB         +3.6%  11-Jun-26     13       -       -  Y/Y/Y
-SMSPHARMA        +3.6%  18-Sep-26      2       -       -  Y/Y/Y
-STYLAMIND        +3.6%  07-May-26      8       -       -  N/N/Y
-RAIN             +3.5%  11-May-26     16       -       -  Y/N/Y
-BLSE             +3.4%  01-Jul-26      6       -       -  N/Y/Y
-AGI              +3.2%  28-Apr-26      7       -       -  Y/Y/Y
-COALINDIA        +3.2%  02-Sep-26      1       -       -  Y/N/N
-SAREGAMA         +3.1%  14-May-26     14       -       -  N/N/Y
-RHIM             +3.0%  03-Jun-26      7       -       -  N/N/N
+OPTIEMUS        +20.0%  24-Aug-26      2   +8.7%  +27.0%  Y/Y/Y
+GABRIEL         +14.0%  15-Jun-26     13  -10.4%   +6.1%  N/N/Y
+KLBRENG-B       +12.9%  21-Aug-26      2  +21.9%   -4.2%  Y/Y/Y
+ASTEC           +10.4%  08-Sep-26      3  +19.5%   +0.3%  Y/Y/Y
+BLUESTONE       +10.1%  21-Jul-26     12   +7.4%  +59.7%  Y/Y/Y
+ROSSTECH         +9.9%  10-Apr-26     15  +28.0%  +46.9%  Y/Y/Y
+MEESHO           +9.6%  09-Apr-26     15  +18.1%  +18.6%  Y/Y/Y
+RPTECH           +8.8%  16-Jun-26     13   -5.7%   +5.1%  Y/N/Y
+ITDC             +8.2%  09-Apr-26     13   -3.5%   +9.9%  N/N/Y
+KPIGREEN         +7.8%  21-Sep-26      1   -9.7%  -18.3%  Y/N/N
+INDSWFTLAB       +6.9%  29-May-26     20  +69.7%  +90.0%  Y/Y/Y
+SANSERA          +6.7%  21-May-26     14  +14.8%  +37.7%  Y/Y/Y
+ENGINERSIN       +6.1%  21-Sep-26      1  +22.1%  +14.4%  Y/Y/Y
+NPST             +5.5%  16-Sep-26      1  +22.5%  +14.0%  Y/Y/Y
+APOLLO           +5.5%  09-Apr-26     21   -1.0%   +1.4%  N/N/N
+PROTEAN          +5.5%  21-Sep-26      1   +7.5%   -0.4%  Y/Y/Y
+KTKBANK          +5.4%  20-May-26      8   +5.1%  +19.5%  N/Y/Y
+RBLBANK          +5.2%  03-Sep-26      1   +6.8%   +9.6%  Y/Y/Y
+JSWINFRA         +5.2%  18-Sep-26      1   +7.7%   +7.1%  Y/Y/Y
+CEMPRO           +5.0%  30-Apr-26     20   +7.6%   +4.7%  N/N/Y
+TBZ              +5.0%  29-May-26     23 +135.7% +242.4%  Y/Y/Y
+FINCABLES        +4.9%  11-Aug-26      7  +40.2%  +26.5%  Y/Y/Y
+AEQUS            +4.9%  10-Apr-26     27   -3.1%   +2.2%  N/N/Y
+DEEPINDS         +4.9%  20-Mar-26     21  +17.3%  +54.1%  N/Y/Y
+IKS              +4.8%  30-Apr-26      6   +6.2%   +5.7%  Y/N/Y
+CPPLUS           +4.8%  25-Mar-26     24   -2.5%   -1.0%  N/N/Y
+REDINGTON        +4.7%  18-Jun-26     12  +14.1%  +38.0%  Y/Y/Y
+SUDEEPPHRM       +4.6%  29-May-26     12  +23.1%  +42.5%  N/Y/Y
+AARTIPHARM       +4.4%  10-Aug-26      5  +27.0%  +23.6%  Y/Y/Y
+SMLMAH           +4.0%  29-Jul-26     12  +20.0%  +59.0%  Y/Y/Y
+SHADOWFAX        +3.8%  15-May-26     17  +16.6%  +24.3%  Y/Y/Y
+EPACKPEB         +3.6%  11-Jun-26     13   +1.7%   +1.8%  Y/Y/Y
+SMSPHARMA        +3.6%  18-Sep-26      2  +27.0%  +25.0%  Y/Y/Y
+STYLAMIND        +3.6%  07-May-26      8   -6.0%   -2.8%  N/N/Y
+RAIN             +3.5%  11-May-26     16   -1.2%  +15.5%  Y/N/Y
+BLSE             +3.4%  01-Jul-26      6   +5.8%  +41.9%  N/Y/Y
+AGI              +3.2%  28-Apr-26      7  +19.0%  +20.1%  Y/Y/Y
+COALINDIA        +3.2%  02-Sep-26      1   +3.5%   -3.7%  Y/N/N
+SAREGAMA         +3.1%  14-May-26     14   -2.4%   +2.7%  N/N/Y
+RHIM             +3.0%  03-Jun-26      7   -7.3%   -1.1%  N/N/N
 
 SUSTAINED EP
 ------------------------------------------------------------

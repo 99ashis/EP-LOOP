@@ -5,106 +5,110 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SOLEX           +20.0%  03-Dec-26   -16.3%  -23.7%  N/N/N
-KITEX           +14.8%  03-Dec-26    -0.1%   -4.8%  N/Y/N
-SKMEGGPROD      +13.7%  03-Dec-26    -8.3%  -18.7%  N/N/N
-KECL            +13.2%  03-Dec-26   -15.5%  -20.0%  Y/N/-
-SHIPROCKET      +10.2%  03-Dec-26   -26.0%  -12.3%  N/N/-
-KAYNES           +8.7%  03-Dec-26   -26.6%  -33.6%  N/N/N
-FORTIS           +8.3%  03-Dec-26    -2.3%  -15.3%  Y/Y/N
-ARVSMART         +7.3%  03-Dec-26    -1.1%   -3.6%  Y/Y/Y
+SOLEX           +20.0%  03-Dec-26   -12.6%  -19.9%  N/N/N
+SKMEGGPROD      +13.7%  03-Dec-26    -4.6%  -21.4%  N/Y/N
+KECL            +13.2%  03-Dec-26   -14.3%  -16.4%  Y/N/-
+SHIPROCKET      +10.2%  03-Dec-26   -21.2%  -19.3%  N/N/-
+MOMSBELIEF       +9.6%  03-Dec-26    -6.2%       -  Y/-/-
+KAYNES           +8.7%  03-Dec-26   -25.5%  -28.1%  N/N/N
+FORTIS           +8.3%  03-Dec-26    +1.4%  -15.5%  Y/Y/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-MARSONS         +14.4%  30-Oct-26      3   +7.5%  +11.6%  N/Y/Y
-EXICOM          +13.5%  21-May-26     21  -24.9%  -28.4%  N/N/N
-EMUDHRA          +8.1%  27-Oct-26      3  -41.0%  -35.7%  Y/N/N
-CYIENT           +7.7%  19-Aug-26     11   -4.6%   +8.4%  Y/Y/Y
-COHANCE          +7.1%  10-Apr-26     16   +2.3%   +5.8%  Y/Y/Y
-SUDEEPPHRM       +6.7%  29-May-26     18  +24.6%  +15.0%  Y/Y/Y
-URBANCO          +5.8%  03-Aug-26     11   +4.5%   +7.7%  Y/Y/Y
-FSL              +5.6%  06-May-26     15  -15.5%   -1.1%  N/N/N
-IDEAFORGE        +5.4%  27-Nov-26      1   +1.6%   +1.2%  Y/Y/-
-SETL             +5.0%  05-Jun-26     28   -7.0%   +3.2%  Y/Y/Y
-YATHARTH         +4.8%  24-Aug-26      9   +1.7%  +10.8%  Y/Y/Y
-FINEORG          +4.4%  18-Nov-26      1   -3.1%   +6.4%  Y/Y/Y
-SAREGAMA         +4.0%  14-May-26     16  +11.6%  +20.3%  N/Y/Y
-SUVEN            +4.0%  18-May-26     20   -6.0%  -22.2%  Y/Y/N
-TDPOWERSYS       +3.6%  11-Nov-26      2  -27.0%  -15.5%  Y/N/N
-UNOMINDA         +3.6%  05-Nov-26      1  +15.4%   +5.9%  Y/Y/Y
-ZENSARTECH       +3.6%  29-Oct-26      3   +2.3%  +10.9%  N/Y/Y
-PTCIL            +3.5%  01-Jun-26     13   -5.1%  +17.5%  Y/Y/Y
-APOLLO           +3.5%  09-Apr-26     30   -0.9%  +11.2%  Y/Y/Y
-KDDL             +3.5%  20-May-26     10  +12.9%  +16.3%  Y/Y/Y
-AVALON           +3.5%  08-May-26     24  -23.4%  -14.8%  Y/N/N
-GLAXO            +3.3%  09-Nov-26      1   +4.8%   -9.4%  Y/Y/Y
-AEQUS            +3.3%  10-Apr-26     34  -19.6%   -6.0%  Y/N/N
-SONACOMS         +3.2%  27-Oct-26      2   +8.1%  +13.0%  Y/Y/Y
-ANGELONE         +3.1%  18-Mar-26     22  +14.2%  +27.6%  Y/Y/Y
-AARTIPHARM       +3.0%  10-Aug-26     13   +8.6%  +21.4%  Y/Y/Y
-SHAILY           +3.0%  23-Apr-26     14   -2.7%   +0.3%  Y/Y/Y
+KITEX           +14.8%  30-Nov-26      2  +23.1%  +24.8%  Y/Y/Y
+MARSONS         +14.4%  30-Oct-26      4  +15.5%  +19.8%  N/Y/Y
+EXICOM          +13.5%  21-May-26     21  -21.6%  -27.7%  N/N/N
+SHAKTIPUMP       +8.7%  01-Dec-26      1  -24.8%  -29.1%  N/N/N
+EMUDHRA          +8.1%  27-Oct-26      3  -41.0%  -32.3%  Y/N/N
+CYIENT           +7.7%  19-Aug-26     12   -5.4%   +5.7%  Y/Y/Y
+ARVSMART         +7.3%  01-Dec-26      1   -1.2%   -2.1%  Y/Y/Y
+COHANCE          +7.1%  10-Apr-26     16   -3.2%   +2.5%  Y/Y/Y
+SUDEEPPHRM       +6.7%  29-May-26     19  +27.0%   +5.9%  Y/Y/Y
+URBANCO          +5.8%  03-Aug-26     12   +9.0%   +4.1%  Y/Y/Y
+FSL              +5.6%  06-May-26     15  -11.3%   -2.8%  N/N/N
+IDEAFORGE        +5.4%  27-Nov-26      2   +6.3%   +4.9%  Y/Y/-
+SETL             +5.0%  05-Jun-26     28   -1.2%   -1.2%  Y/Y/Y
+YATHARTH         +4.8%  24-Aug-26      9   +2.2%   +9.5%  Y/Y/Y
+FINEORG          +4.4%  18-Nov-26      1   -2.9%   +7.9%  Y/Y/Y
+SAREGAMA         +4.0%  14-May-26     16  +11.8%  +23.0%  N/Y/Y
+SUVEN            +4.0%  18-May-26     22  -11.8%  -25.2%  Y/Y/N
+TDPOWERSYS       +3.6%  11-Nov-26      4  -19.2%  -14.7%  Y/N/N
+UNOMINDA         +3.6%  05-Nov-26      1  +16.5%   +8.1%  Y/Y/Y
+ZENSARTECH       +3.6%  29-Oct-26      4   -3.2%  +12.0%  N/Y/Y
+PTCIL            +3.5%  01-Jun-26     14   -0.8%  +12.9%  Y/Y/Y
+APOLLO           +3.5%  09-Apr-26     30   -5.6%  +11.3%  Y/Y/Y
+KDDL             +3.5%  20-May-26     11  +14.0%  +17.6%  Y/Y/Y
+AVALON           +3.5%  08-May-26     25   -9.9%  -14.5%  Y/N/N
+GLAXO            +3.3%  09-Nov-26      1   +4.4%   -5.8%  Y/Y/Y
+AEQUS            +3.3%  10-Apr-26     34  -17.8%   -7.2%  Y/N/N
+SONACOMS         +3.2%  27-Oct-26      3   +9.4%  +16.4%  Y/Y/Y
+ANGELONE         +3.1%  18-Mar-26     22  +19.2%  +33.1%  Y/Y/Y
+AARTIPHARM       +3.0%  10-Aug-26     14  +10.9%  +16.2%  Y/Y/Y
+SHAILY           +3.0%  23-Apr-26     14   -0.1%   +2.2%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT  VS NEW EP
 ---------------------------------------------------
-MARKSANS         +2.9%  23-Apr-26     29     +48.4%
+ENRIN            +3.0%  30-Nov-26      1      +2.6%
+MARKSANS         +2.9%  23-Apr-26     30     +48.4%
 LEAPIND          +2.9%  17-Nov-26      2      +6.6%
 DRREDDY          +2.9%  26-Oct-26      5      +7.2%
-BBOX             +2.6%  28-Apr-26     27     +47.6%
-TIPSMUSIC        +2.6%  12-Oct-26      4     +17.6%
-JKTYRE           +2.6%  05-Nov-26      5      +3.6%
-CRAFTSMAN        +2.5%  08-Apr-26     35     +68.2%
+BBOX             +2.6%  28-Apr-26     28     +47.6%
+TIPSMUSIC        +2.6%  12-Oct-26      5     +17.6%
+JKTYRE           +2.6%  05-Nov-26      6      +3.6%
+CRAFTSMAN        +2.5%  08-Apr-26     36     +68.2%
 SHRINGARMS       +2.5%  12-Oct-26      6      +3.8%
 ZENTEC           +2.5%  09-Apr-26     28     +29.3%
-MOTILALOFS       +2.4%  17-Aug-26     18     +30.7%
-MEESHO           +2.4%  09-Apr-26     27     +60.0%
+MOTILALOFS       +2.4%  17-Aug-26     19     +30.7%
+MEESHO           +2.4%  09-Apr-26     28     +60.0%
 POWERMECH        +2.4%  10-Apr-26     28     +11.4%
 SHADOWFAX        +2.3%  15-May-26     31     +69.7%
-KROSS            +2.3%  21-Sep-26      6      +7.3%
-VOLTAS           +2.3%  28-Oct-26      7     +20.0%
-FLUOROCHEM       +2.2%  30-Apr-26     30     +38.3%
-AEROFLEX         +2.2%  24-Mar-26     24    +101.9%
+KROSS            +2.3%  21-Sep-26      7      +7.3%
+VOLTAS           +2.3%  28-Oct-26      8     +20.0%
+FLUOROCHEM       +2.2%  30-Apr-26     31     +38.3%
+AEROFLEX         +2.2%  24-Mar-26     25    +101.9%
 CYIENTDLM        +2.2%  22-Apr-26     30    +134.3%
-VIJAYA           +2.1%  08-May-26     17     +25.0%
+VIJAYA           +2.1%  08-May-26     18     +25.0%
 PPLPHARMA        +2.1%  23-Apr-26     37     +54.1%
 AEGISLOG         +2.0%  11-Jun-26     20     +48.2%
-ICIL             +2.0%  18-Jun-26     18     +67.2%
+ICIL             +2.0%  18-Jun-26     19     +67.2%
 INDGN            +1.9%  03-Aug-26     14     +25.6%
 AKUMS            +1.9%  10-Jun-26     26     +38.2%
-ABDL             +1.9%  10-Apr-26     37     +76.3%
-AGIIL            +1.9%  27-Oct-26      4     +39.6%
-ASTRAMICRO       +1.8%  25-May-26     30     +41.5%
+ABDL             +1.9%  10-Apr-26     38     +76.3%
+AGIIL            +1.9%  27-Oct-26      5     +39.6%
+ASTRAMICRO       +1.8%  25-May-26     31     +41.5%
 GOKEX            +1.8%  27-Nov-26      1      +0.2%
-GRAPHITE         +1.8%  23-Jul-26     20     +26.8%
-KPRMILL          +1.8%  12-Mar-26     29     +33.9%
+GRAPHITE         +1.8%  23-Jul-26     21     +26.8%
+KPRMILL          +1.8%  12-Mar-26     30     +33.9%
 RKFORGE          +1.8%  21-Apr-26     29     +47.6%
-SENORES          +1.7%  15-May-26     23     +16.0%
-HONASA           +1.7%  27-May-26     25     +30.5%
-HUBTOWN          +1.7%  28-Oct-26      2     +41.0%
+SENORES          +1.7%  15-May-26     24     +16.0%
+HONASA           +1.7%  27-May-26     26     +30.5%
+HUBTOWN          +1.7%  28-Oct-26      4     +41.0%
 SSWL             +1.7%  01-Jul-26     18     +82.1%
-MEDANTA          +1.6%  04-Nov-26      4      +4.8%
-MARICO           +1.6%  03-Nov-26      8      +6.9%
+MEDANTA          +1.6%  04-Nov-26      5      +4.8%
+MARICO           +1.6%  03-Nov-26      9      +6.9%
 DALMIASUG        +1.5%  03-Aug-26     10     +23.0%
-SANSERA          +1.5%  21-May-26     31     +77.9%
-ATHERENERG       +1.4%  09-Apr-26     27    +141.2%
-ENGINERSIN       +1.4%  02-Nov-26      3      +7.2%
-JLHL             +1.4%  20-Nov-26      1      +3.5%
-ACUTAAS          +1.3%  27-Oct-26      5     +10.5%
-POWERINDIA       +1.3%  13-Nov-26      1      +3.5%
-PWL              +1.3%  04-Jun-26     18     +29.9%
-CPPLUS           +1.3%  25-Mar-26     32    +139.3%
-IGIL             +1.3%  17-Mar-26     29     +54.3%
-PARAGMILK        +1.3%  21-Aug-26     19     +50.1%
+SANSERA          +1.5%  21-May-26     33     +77.9%
+ATHERENERG       +1.4%  09-Apr-26     28    +141.2%
+ENGINERSIN       +1.4%  02-Nov-26      4      +7.2%
+JLHL             +1.4%  20-Nov-26      2      +3.5%
+ACUTAAS          +1.3%  27-Oct-26      6     +10.5%
+POWERINDIA       +1.3%  13-Nov-26      2      +3.5%
+PWL              +1.3%  04-Jun-26     19     +29.9%
+CPPLUS           +1.3%  25-Mar-26     33    +139.3%
+IGIL             +1.3%  17-Mar-26     30     +54.3%
+PARAGMILK        +1.3%  21-Aug-26     20     +50.1%
 NYKAA            +1.3%  18-Jun-26     28     +22.4%
-DATAPATTNS       +1.3%  09-Nov-26      2      +9.9%
-TATACONSUM       +1.2%  27-Oct-26      5     +12.6%
+DATAPATTNS       +1.3%  09-Nov-26      3      +9.9%
+TATACONSUM       +1.2%  27-Oct-26      6     +12.6%
 TECHNOE          +1.2%  02-Dec-26      1      +1.2%
 TATATECH         +1.2%  19-Nov-26      1      +0.4%
 REDINGTON        +1.2%  18-Jun-26     25     +17.0%
 AVANTEL          +1.2%  11-Nov-26      4      +0.1%
 AZAD             +1.2%  09-Jul-26     15      +4.6%
-PINELABS         +1.1%  27-May-26     24     +18.9%
-ABREL            +1.0%  12-Nov-26      4     +10.2%
+PINELABS         +1.1%  27-May-26     26     +18.9%
+CHALET           +1.1%  23-Nov-26      2      +2.8%
+ABREL            +1.0%  12-Nov-26      5     +10.2%

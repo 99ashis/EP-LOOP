@@ -5,44 +5,44 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ANTELOPUS       +20.0%  02-Sep-26        -       -  N/N/Y
-XPROINDIA       +13.2%  02-Sep-26        -       -  Y/N/N
-INDOCO          +12.3%  02-Sep-26        -       -  Y/Y/Y
-SAILIFE          +4.5%  02-Sep-26        -       -  Y/Y/Y
-COALINDIA        +4.0%  02-Sep-26        -       -  N/N/N
+ANTELOPUS       +20.0%  02-Sep-26    -8.7%  -17.1%  N/N/Y
+XPROINDIA       +13.2%  02-Sep-26   -17.8%   -7.8%  Y/N/N
+INDOCO          +12.3%  02-Sep-26    -0.8%  +16.9%  Y/Y/Y
+SAILIFE          +4.5%  02-Sep-26   +17.9%  +21.8%  Y/Y/Y
+COALINDIA        +4.0%  02-Sep-26    -6.8%  -18.9%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-TBZ             +14.0%  29-May-26     16       -       -  Y/Y/Y
-CENTENKA        +10.7%  21-May-26      3       -       -  N/N/Y
-UFLEX            +8.8%  22-Jul-26      4       -       -  Y/Y/Y
-WINDLAS          +8.8%  11-Aug-26      3       -       -  Y/Y/Y
-RISHABH          +7.2%  19-May-26      9       -       -  Y/Y/Y
-NIACL            +7.2%  10-Apr-26      9       -       -  Y/Y/Y
-HERITGFOOD       +7.1%  06-Aug-26      2       -       -  N/Y/Y
-KERNEX           +6.2%  29-May-26     19       -       -  N/N/N
-VINDHYATEL       +6.2%  15-Apr-26     17       -       -  Y/Y/Y
-AEGISVOPAK       +6.0%  12-Jun-26     11       -       -  N/N/Y
-WELENT           +5.1%  21-Aug-26      2       -       -  Y/Y/Y
-RAYMOND          +5.0%  06-May-26     12       -       -  Y/Y/Y
-SUPRIYA          +4.7%  27-Apr-26     16       -       -  N/N/N
-OMAXE            +4.7%  26-Aug-26      3       -       -  Y/Y/Y
-SHILPAMED        +4.4%  15-May-26     18       -       -  Y/Y/Y
-DEEPINDS         +4.3%  20-Mar-26     17       -       -  N/Y/Y
-JINDRILL         +4.3%  07-Apr-26     13       -       -  N/Y/Y
-REDINGTON        +3.9%  18-Jun-26      9       -       -  Y/Y/Y
-EMSLIMITED       +3.9%  11-Mar-26     12       -       -  N/N/Y
-INNOVACAP        +3.8%  04-May-26      3       -       -  Y/Y/Y
-SHANTIGOLD       +3.6%  06-May-26      9       -       -  N/Y/Y
-GIPCL            +3.6%  25-Aug-26      2       -       -  Y/Y/Y
-ASIANENE         +3.2%  17-Aug-26      4       -       -  Y/Y/Y
-BEML             +3.2%  10-Aug-26      2       -       -  Y/Y/Y
-ICIL             +3.2%  18-Jun-26      5       -       -  Y/Y/Y
-MEESHO           +3.1%  09-Apr-26     13       -       -  Y/Y/Y
-MARKSANS         +3.1%  23-Apr-26     15       -       -  Y/Y/Y
-ARVIND           +3.0%  07-May-26     11       -       -  Y/Y/Y
+TBZ             +14.0%  29-May-26     16  +41.3% +119.6%  Y/Y/Y
+CENTENKA        +10.7%  21-May-26      3   +0.0%   +4.3%  N/N/Y
+UFLEX            +8.8%  22-Jul-26      4  +46.8%  +48.0%  Y/Y/Y
+WINDLAS          +8.8%  11-Aug-26      3  +14.6%  +18.6%  Y/Y/Y
+RISHABH          +7.2%  19-May-26      9   +6.7%  +31.4%  Y/Y/Y
+NIACL            +7.2%  10-Apr-26      9   +4.3%  +19.0%  Y/Y/Y
+HERITGFOOD       +7.1%  06-Aug-26      2   +7.3%   +7.0%  N/Y/Y
+KERNEX           +6.2%  29-May-26     19  -23.3%  -18.6%  N/N/N
+VINDHYATEL       +6.2%  15-Apr-26     17  +33.2%  +30.0%  Y/Y/Y
+AEGISVOPAK       +6.0%  12-Jun-26     11   -6.3%  +41.3%  N/N/Y
+WELENT           +5.1%  21-Aug-26      2  +13.7%  +27.6%  Y/Y/Y
+RAYMOND          +5.0%  06-May-26     12   +4.6%  +19.2%  Y/Y/Y
+SUPRIYA          +4.7%  27-Apr-26     16   -7.0%  -17.9%  N/N/N
+OMAXE            +4.7%  26-Aug-26      3  +36.8%  +67.0%  Y/Y/Y
+SHILPAMED        +4.4%  15-May-26     18  +39.1%  +61.8%  Y/Y/Y
+DEEPINDS         +4.3%  20-Mar-26     17  +41.4%  +24.9%  N/Y/Y
+JINDRILL         +4.3%  07-Apr-26     13   +3.8%   -4.7%  N/Y/Y
+REDINGTON        +3.9%  18-Jun-26      9  +29.6%  +47.0%  Y/Y/Y
+EMSLIMITED       +3.9%  11-Mar-26     12  -11.7%  +10.8%  N/N/Y
+INNOVACAP        +3.8%  04-May-26      3   +9.0%  +17.5%  Y/Y/Y
+SHANTIGOLD       +3.6%  06-May-26      9  +10.3%   +1.5%  N/Y/Y
+GIPCL            +3.6%  25-Aug-26      2  +22.6%  +16.4%  Y/Y/Y
+ASIANENE         +3.2%  17-Aug-26      4  +39.3%  +24.4%  Y/Y/Y
+BEML             +3.2%  10-Aug-26      2  +10.3%   +7.9%  Y/Y/Y
+ICIL             +3.2%  18-Jun-26      5   +9.4%  +29.4%  Y/Y/Y
+MEESHO           +3.1%  09-Apr-26     13   +7.1%  +16.9%  Y/Y/Y
+MARKSANS         +3.1%  23-Apr-26     15  +23.9%  +31.3%  Y/Y/Y
+ARVIND           +3.0%  07-May-26     11   +5.0%   +7.8%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

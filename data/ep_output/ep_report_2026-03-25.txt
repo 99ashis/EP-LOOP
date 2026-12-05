@@ -5,30 +5,30 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-RPSGVENT        +20.0%  25-Mar-26        -       -  N/N/-
-ASTEC           +19.0%  25-Mar-26        -       -  N/N/-
-SPARC           +17.5%  25-Mar-26        -       -  N/N/-
-PCBL            +15.7%  25-Mar-26        -       -  N/N/-
-TRIVENI         +10.0%  25-Mar-26        -       -  Y/Y/-
-FINOPB          +10.0%  25-Mar-26        -       -  N/N/-
-BIRLACORPN       +9.2%  25-Mar-26        -       -  N/N/-
-BLISSGVS         +8.5%  25-Mar-26        -       -  N/Y/-
-DEEPAKFERT       +8.5%  25-Mar-26        -       -  N/N/-
-CPPLUS           +8.1%  25-Mar-26        -       -  Y/Y/-
-BALRAMCHIN       +6.6%  25-Mar-26        -       -  N/Y/-
+RPSGVENT        +20.0%  25-Mar-26   -11.9%       -  N/N/-
+ASTEC           +19.0%  25-Mar-26    -6.5%       -  N/N/-
+SPARC           +17.5%  25-Mar-26    -7.9%       -  N/N/-
+PCBL            +15.7%  25-Mar-26   -11.5%       -  N/N/-
+TRIVENI         +10.0%  25-Mar-26    +8.1%       -  Y/Y/-
+FINOPB          +10.0%  25-Mar-26   -40.7%       -  N/N/-
+BIRLACORPN       +9.2%  25-Mar-26   -13.6%       -  N/N/-
+BLISSGVS         +8.5%  25-Mar-26   +12.5%       -  N/Y/-
+DEEPAKFERT       +8.5%  25-Mar-26    -3.6%       -  N/N/-
+CPPLUS           +8.1%  25-Mar-26   +20.7%       -  Y/Y/-
+BALRAMCHIN       +6.6%  25-Mar-26   +16.2%       -  N/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-CUB              +7.4%  16-Mar-26      2       -       -  N/N/-
-GOCLCORP         +6.9%  24-Mar-26      1       -       -  Y/Y/-
-AIIL             +6.8%  10-Mar-26      2       -       -  Y/N/-
-DEEPINDS         +5.7%  20-Mar-26      1       -       -  Y/Y/-
-ANGELONE         +4.9%  18-Mar-26      1       -       -  N/N/-
-ZYDUSWELL        +4.0%  16-Mar-26      2       -       -  Y/Y/-
-ACUTAAS          +3.8%  24-Mar-26      1       -       -  Y/Y/-
-NLCINDIA         +3.1%  12-Mar-26      1       -       -  Y/Y/-
+CUB              +7.4%  16-Mar-26      2   -7.7%       -  N/N/-
+GOCLCORP         +6.9%  24-Mar-26      1   +8.8%       -  Y/Y/-
+AIIL             +6.8%  10-Mar-26      2   +9.8%       -  Y/N/-
+DEEPINDS         +5.7%  20-Mar-26      1  +10.1%       -  Y/Y/-
+ANGELONE         +4.9%  18-Mar-26      1  -80.5%       -  N/N/-
+ZYDUSWELL        +4.0%  16-Mar-26      2  +19.2%       -  Y/Y/-
+ACUTAAS          +3.8%  24-Mar-26      1  +32.6%       -  Y/Y/-
+NLCINDIA         +3.1%  12-Mar-26      1   +9.9%       -  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

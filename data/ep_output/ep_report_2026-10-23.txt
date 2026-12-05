@@ -11,20 +11,20 @@ PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-SSWL            +20.0%  01-Jul-26     13  +11.5%       -  N/Y/Y         Results 23-Oct-26 (today)
-ANTELOPUS       +13.0%  02-Sep-26      8   +8.4%       -  N/Y/Y
-NOVARTIND        +8.3%  08-Sep-26      4   +9.0%       -  N/N/Y
-IGIL             +7.9%  17-Mar-26     11  +17.4%       -  Y/Y/Y
-CYIENT           +7.8%  19-Aug-26      9   +9.8%       -  Y/Y/Y         Results 22-Oct-26 (1d ago)
-KOLTEPATIL       +6.2%  06-Aug-26      3   +3.5%       -  Y/N/Y
-WESTLIFE         +6.1%  21-Jul-26      4   +6.7%       -  N/N/Y         Results 23-Oct-26 (today)
-GRWRHITECH       +5.6%  06-May-26     15   +2.1%       -  N/N/N
-SGMART           +5.3%  08-May-26     14   -0.3%       -  Y/N/Y
-CAPILLARY        +4.3%  22-Sep-26      3  +21.9%       -  N/Y/Y
-KROSS            +4.1%  21-Sep-26      6  +47.1%       -  Y/Y/Y         Results 19-Oct-26 (3d ago)
-NAZARA           +3.7%  15-May-26      6  +11.1%       -  N/Y/Y
-DPABHUSHAN       +3.2%  08-Jul-26     11  +54.9%       -  Y/Y/Y
-ROSSTECH         +3.2%  10-Apr-26     18  +24.6%       -  N/Y/Y
+SSWL            +20.0%  01-Jul-26     13  +11.5%  +39.2%  N/Y/Y         Results 23-Oct-26 (today)
+ANTELOPUS       +13.0%  02-Sep-26      8   +8.4%  +21.2%  N/Y/Y
+NOVARTIND        +8.3%  08-Sep-26      4   +9.0%   +9.6%  N/N/Y
+IGIL             +7.9%  17-Mar-26     11  +17.4%  +13.4%  Y/Y/Y
+CYIENT           +7.8%  19-Aug-26      9   +9.8%  +44.9%  Y/Y/Y         Results 22-Oct-26 (1d ago)
+KOLTEPATIL       +6.2%  06-Aug-26      3   +3.5%  +17.9%  Y/N/Y
+WESTLIFE         +6.1%  21-Jul-26      4   +6.7%  +21.5%  N/N/Y         Results 23-Oct-26 (today)
+GRWRHITECH       +5.6%  06-May-26     15   +2.1%   -0.7%  N/N/N
+SGMART           +5.3%  08-May-26     14   -0.3%  +11.3%  Y/N/Y
+CAPILLARY        +4.3%  22-Sep-26      3  +21.9%   +8.6%  N/Y/Y
+KROSS            +4.1%  21-Sep-26      6  +47.1%  +61.1%  Y/Y/Y         Results 19-Oct-26 (3d ago)
+NAZARA           +3.7%  15-May-26      6  +11.1%  +34.2%  N/Y/Y
+DPABHUSHAN       +3.2%  08-Jul-26     11  +54.9%  +56.2%  Y/Y/Y
+ROSSTECH         +3.2%  10-Apr-26     18  +24.6%  +45.5%  N/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -1,7 +1,8 @@
 SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
-IDEAFORGE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-27,789.2,2,880.15,5.37
-FINEORG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-18,5519.0,7,5989.5,4.37
-UNOMINDA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-05,1335.0,15,1430.0,3.62
-GLAXO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-09,2710.0,13,2980.1,3.32
-ENGINERSIN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-02,289.65,18,310.45,1.37
-STYLEBAAZA,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-11-13,468.75,,,
+SHAKTIPUMP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-01,362.6,2,382.75,8.74
+ARVSMART,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-01,687.2,2,700.05,7.35
+FINEORG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-18,5519.0,10,5989.5,4.37
+UNOMINDA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-05,1335.0,18,1430.0,3.62
+GLAXO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-09,2710.0,16,2980.1,3.32
+DATAPATTNS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-09,4025.0,16,4425.0,1.26
+DHAMPURSUG,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-26,180.01,,,

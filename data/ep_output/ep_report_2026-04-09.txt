@@ -5,36 +5,36 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ITDC            +20.0%  09-Apr-26        -       -  Y/N/-
-AWHCL           +14.4%  09-Apr-26        -       -  Y/N/-
-APOLLO          +11.8%  09-Apr-26        -       -  Y/N/-
-ITI             +11.5%  09-Apr-26        -       -  Y/N/-
-MEESHO           +8.3%  09-Apr-26        -       -  Y/Y/-
-PRECAM           +8.2%  09-Apr-26        -       -  Y/N/-
-THERMAX          +7.4%  09-Apr-26        -       -  Y/Y/-
-RUBICON          +7.2%  09-Apr-26        -       -  Y/Y/-
-AGIIL            +6.5%  09-Apr-26        -       -  Y/Y/-
-ATHERENERG       +6.4%  09-Apr-26        -       -  Y/Y/-
-ZENTEC           +5.7%  09-Apr-26        -       -  Y/Y/-
-ANANDRATHI       +4.6%  09-Apr-26        -       -  Y/Y/-
+ITDC            +20.0%  09-Apr-26   -12.5%  -16.8%  Y/N/-
+AWHCL           +14.4%  09-Apr-26    -7.6%   -2.8%  Y/N/-
+APOLLO          +11.8%  09-Apr-26    -5.1%  -14.1%  Y/N/-
+ITI             +11.5%  09-Apr-26    -0.3%   -6.0%  Y/N/-
+MEESHO           +8.3%  09-Apr-26    +2.4%   -8.4%  Y/Y/-
+PRECAM           +8.2%  09-Apr-26    -5.2%  -13.2%  Y/N/-
+THERMAX          +7.4%  09-Apr-26   +14.4%  +14.4%  Y/Y/-
+RUBICON          +7.2%  09-Apr-26    +5.8%  +28.0%  Y/Y/-
+AGIIL            +6.5%  09-Apr-26   +33.7%  +37.2%  Y/Y/-
+ATHERENERG       +6.4%  09-Apr-26   +10.0%  +18.8%  Y/Y/-
+ZENTEC           +5.7%  09-Apr-26   +14.3%  +15.2%  Y/Y/-
+ANANDRATHI       +4.6%  09-Apr-26   +17.4%  +15.7%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-SPARC            +7.3%  25-Mar-26      2       -       -  Y/Y/-
-ANGELONE         +5.3%  18-Mar-26      4       -       -  Y/N/-
-FACT             +5.3%  10-Mar-26      3       -       -  Y/Y/-
-GUJALKALI        +5.2%  19-Mar-26      4       -       -  Y/Y/-
-AEROFLEX         +4.9%  24-Mar-26      2       -       -  Y/Y/-
-VIKRAMSOLR       +4.3%  10-Mar-26      3       -       -  Y/N/-
-ANTHEM           +4.3%  27-Mar-26      2       -       -  Y/Y/-
-JBMA             +4.3%  18-Mar-26      1       -       -  Y/Y/-
-OLECTRA          +4.2%  18-Mar-26      4       -       -  Y/Y/-
-STOVEKRAFT       +4.0%  08-Apr-26      1       -       -  Y/Y/-
-WAAREEENER       +3.4%  18-Mar-26      1       -       -  Y/Y/-
-KAJARIACER       +3.4%  01-Apr-26      2       -       -  Y/Y/-
-COCHINSHIP       +3.2%  01-Apr-26      1       -       -  Y/N/-
+SPARC            +7.3%  25-Mar-26      2   +9.0%   +8.0%  Y/Y/-
+ANGELONE         +5.3%  18-Mar-26      4  -84.4%  -81.1%  Y/N/-
+FACT             +5.3%  10-Mar-26      3   +9.4%   +0.9%  Y/Y/-
+GUJALKALI        +5.2%  19-Mar-26      4  +30.6%  +26.1%  Y/Y/-
+AEROFLEX         +4.9%  24-Mar-26      2  +19.5%  +41.2%  Y/Y/-
+VIKRAMSOLR       +4.3%  10-Mar-26      3   -6.2%  -11.5%  Y/N/-
+ANTHEM           +4.3%  27-Mar-26      2   +4.2%  +15.2%  Y/Y/-
+JBMA             +4.3%  18-Mar-26      1   +6.7%   -1.6%  Y/Y/-
+OLECTRA          +4.2%  18-Mar-26      4  +12.3%   -1.4%  Y/Y/-
+STOVEKRAFT       +4.0%  08-Apr-26      1  +10.1%   +1.9%  Y/Y/-
+WAAREEENER       +3.4%  18-Mar-26      1  +13.7%  +26.4%  Y/Y/-
+KAJARIACER       +3.4%  01-Apr-26      2  +11.0%  +13.4%  Y/Y/-
+COCHINSHIP       +3.2%  01-Apr-26      1   -4.4%   -6.2%  Y/N/-
 
 SUSTAINED EP
 ------------------------------------------------------------

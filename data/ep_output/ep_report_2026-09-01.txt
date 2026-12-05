@@ -5,43 +5,43 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-TNPETRO          +9.6%  01-Sep-26        -       -  Y/Y/Y
-ENGINERSIN       +6.9%  01-Sep-26        -       -  Y/Y/Y
+TNPETRO          +9.6%  01-Sep-26   +27.8%  +35.9%  Y/Y/Y
+ENGINERSIN       +6.9%  01-Sep-26   +13.5%   +5.8%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-TBZ             +20.0%  29-May-26     15       -       -  Y/Y/Y
-SSWL            +16.9%  01-Jul-26      5       -       -  N/Y/Y
-SOTL            +12.0%  03-Jun-26     12       -       -  N/Y/Y
-SAKAR           +11.9%  15-May-26      8       -       -  N/N/Y
-DYCL            +10.0%  18-Jun-26     10       -       -  Y/Y/Y
-MARINE           +7.9%  23-Apr-26     15       -       -  Y/Y/Y
-CAPLIPOINT       +7.7%  14-May-26      8       -       -  N/N/Y
-YATRA            +7.0%  11-Aug-26      2       -       -  N/N/N
-DIVGIITTS        +6.9%  30-Jun-26      4       -       -  Y/Y/Y
-WSTCSTPAPR       +6.8%  12-Aug-26      1       -       -  Y/Y/Y
-WELCORP          +6.8%  23-Apr-26     14       -       -  Y/Y/Y
-GODREJAGRO       +6.3%  25-Aug-26      1       -       -  Y/Y/Y
-EBGNG            +6.2%  22-Jun-26     11       -       -  Y/Y/Y
-SMLMAH           +6.0%  29-Jul-26      6       -       -  N/Y/Y
-RAIN             +5.7%  11-May-26     14       -       -  N/N/Y
-AEROFLEX         +5.1%  24-Mar-26     30       -       -  Y/Y/Y
-SETL             +4.8%  05-Jun-26     17       -       -  Y/Y/Y
-CPPLUS           +4.5%  25-Mar-26     22       -       -  Y/Y/Y
-GRAPHITE         +4.3%  23-Jul-26      2       -       -  N/Y/Y
-WAKEFIT          +4.2%  18-Aug-26      3       -       -  Y/Y/Y
-ADANIGREEN       +4.1%  08-Apr-26     13       -       -  N/N/N
-GMMPFAUDLR       +4.0%  06-Aug-26      2       -       -  Y/Y/Y
-SGMART           +4.0%  08-May-26     10       -       -  Y/Y/Y
-BALAMINES        +3.7%  04-May-26     22       -       -  Y/Y/Y
-KENNAMET         +3.7%  12-Aug-26      6       -       -  Y/Y/-
-ANTHEM           +3.5%  27-Mar-26      9       -       -  Y/Y/Y
-PANAMAPET        +3.3%  18-Jun-26      8       -       -  N/Y/Y
-NAUKRI           +3.3%  07-Jul-26      5       -       -  N/Y/Y
-ADANIPOWER       +3.2%  12-Mar-26     14       -       -  N/N/N
-LUMAXIND         +3.0%  03-Aug-26      3       -       -  Y/Y/Y
+TBZ             +20.0%  29-May-26     15  +19.1%  +78.5%  Y/Y/Y
+SSWL            +16.9%  01-Jul-26      5  +10.1%  +30.3%  N/Y/Y
+SOTL            +12.0%  03-Jun-26     12  +16.3%  +18.4%  N/Y/Y
+SAKAR           +11.9%  15-May-26      8   -4.4%   +7.3%  N/N/Y
+DYCL            +10.0%  18-Jun-26     10  +10.2%  +47.7%  Y/Y/Y
+MARINE           +7.9%  23-Apr-26     15  +57.0%  +56.7%  Y/Y/Y
+CAPLIPOINT       +7.7%  14-May-26      8   -5.5%  +19.4%  N/N/Y
+YATRA            +7.0%  11-Aug-26      2   -2.3%   +3.3%  N/N/N
+DIVGIITTS        +6.9%  30-Jun-26      4  +29.4%  +47.6%  Y/Y/Y
+WSTCSTPAPR       +6.8%  12-Aug-26      1  +17.9%  +14.8%  Y/Y/Y
+WELCORP          +6.8%  23-Apr-26     14  +47.5%  +67.8%  Y/Y/Y
+GODREJAGRO       +6.3%  25-Aug-26      1   +7.1%   +1.7%  Y/Y/Y
+EBGNG            +6.2%  22-Jun-26     11   +9.2%  +41.3%  Y/Y/Y
+SMLMAH           +6.0%  29-Jul-26      6  +27.7%  +30.6%  N/Y/Y
+RAIN             +5.7%  11-May-26     14   -8.3%   -5.3%  N/N/Y
+AEROFLEX         +5.1%  24-Mar-26     30  +28.9%  +20.8%  Y/Y/Y
+SETL             +4.8%  05-Jun-26     17  +27.8% +134.4%  Y/Y/Y
+CPPLUS           +4.5%  25-Mar-26     22   -0.5%   -2.5%  Y/Y/Y
+GRAPHITE         +4.3%  23-Jul-26      2   +9.8%   -4.8%  N/Y/Y
+WAKEFIT          +4.2%  18-Aug-26      3  +14.4%  +22.1%  Y/Y/Y
+ADANIGREEN       +4.1%  08-Apr-26     13  -21.1%  -24.8%  N/N/N
+GMMPFAUDLR       +4.0%  06-Aug-26      2  +29.4%  +27.9%  Y/Y/Y
+SGMART           +4.0%  08-May-26     10  +18.0%  +35.2%  Y/Y/Y
+BALAMINES        +3.7%  04-May-26     22   +1.6%   +9.3%  Y/Y/Y
+KENNAMET         +3.7%  12-Aug-26      6  +57.4%  +49.2%  Y/Y/-
+ANTHEM           +3.5%  27-Mar-26      9  +12.3%  +12.9%  Y/Y/Y
+PANAMAPET        +3.3%  18-Jun-26      8   +3.5%  +32.3%  N/Y/Y
+NAUKRI           +3.3%  07-Jul-26      5   +9.7%  +28.4%  N/Y/Y
+ADANIPOWER       +3.2%  12-Mar-26     14  -10.5%  -19.3%  N/N/N
+LUMAXIND         +3.0%  03-Aug-26      3  +19.8%  +12.2%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

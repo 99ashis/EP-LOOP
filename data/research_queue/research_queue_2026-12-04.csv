@@ -1,8 +1,6 @@
 SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
-TATAINVEST,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-17,609.55,9,640.7,4.42
-ACI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-13,455.05,11,480.15,3.72
-KFINTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-27,869.65,23,982.0,2.73
-LEAPIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-17,134.26,9,145.96,1.97
-ZENSARTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-29,537.3,21,558.45,1.28
-SIGNATURE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-17,835.6,9,867.55,1.02
-KOPRAN,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-25,289.52,,,
+KFINTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-27,869.65,26,982.0,2.73
+WIPRO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-16,184.4,32,195.49,2.59
+LEAPIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-17,134.26,12,145.96,1.97
+ZENSARTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-29,537.3,24,558.45,1.28
+IDEAFORGE,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-27,789.2,,,

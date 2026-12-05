@@ -5,22 +5,22 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-PLATIND         +11.6%  19-Oct-26    -6.9%       -  N/N/N
-GANESHCP         +8.5%  19-Oct-26    -1.2%       -  Y/N/N
-UNIONBANK        +5.2%  19-Oct-26    -4.0%       -  N/N/N
-KARURVYSYA       +4.0%  19-Oct-26    +6.7%       -  Y/Y/Y
+PLATIND         +11.6%  19-Oct-26    -6.9%   -6.9%  N/N/N
+GANESHCP         +8.5%  19-Oct-26    -1.2%   -5.7%  Y/N/N
+UNIONBANK        +5.2%  19-Oct-26    -4.0%   +4.4%  N/N/N
+KARURVYSYA       +4.0%  19-Oct-26    +6.7%   +8.7%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-KROSS            +9.4%  21-Sep-26      4  +35.2%       -  Y/Y/Y         Results 19-Oct-26 (today)
-MVGJL            +7.0%  07-Sep-26      3  +43.4%       -  Y/Y/Y
-EUROPRATIK       +7.0%  16-Oct-26      1  -25.4%       -  N/N/N
-ONWARDTEC        +6.1%  16-Oct-26      1  +54.3%       -  Y/Y/Y         Results 16-Oct-26 (1d ago)
-INDNIPPON        +5.2%  09-Jul-26      4  +12.5%       -  N/N/Y
-PNB              +4.8%  20-Jul-26      2   +3.5%       -  Y/Y/Y
-TIPSMUSIC        +3.3%  12-Oct-26      3  +22.4%       -  Y/Y/Y         Results 15-Oct-26 (2d ago)
+KROSS            +9.4%  21-Sep-26      4  +35.2%  +32.9%  Y/Y/Y         Results 19-Oct-26 (today)
+MVGJL            +7.0%  07-Sep-26      3  +43.4%  +47.3%  Y/Y/Y
+EUROPRATIK       +7.0%  16-Oct-26      1  -25.4%  -36.3%  N/N/N
+ONWARDTEC        +6.1%  16-Oct-26      1  +54.3%  +53.9%  Y/Y/Y         Results 16-Oct-26 (1d ago)
+INDNIPPON        +5.2%  09-Jul-26      4  +12.5%   -1.2%  N/N/Y
+PNB              +4.8%  20-Jul-26      2   +3.5%   +8.8%  Y/Y/Y
+TIPSMUSIC        +3.3%  12-Oct-26      3  +22.4%  +23.7%  Y/Y/Y         Results 15-Oct-26 (2d ago)
 
 SUSTAINED EP
 ------------------------------------------------------------

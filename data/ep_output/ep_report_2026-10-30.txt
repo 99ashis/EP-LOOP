@@ -5,30 +5,30 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-BOROLTD         +20.0%  30-Oct-26    -1.5%       -  N/N/N
-MARSONS         +19.8%  30-Oct-26    +4.7%       -  Y/Y/Y
-DHANUKA         +12.0%  30-Oct-26    -6.2%       -  N/N/N
-LAURUSLABS       +7.2%  30-Oct-26   +18.8%       -  Y/Y/Y
+BOROLTD         +20.0%  30-Oct-26    -1.5%  +10.1%  N/N/N
+MARSONS         +19.8%  30-Oct-26    +4.7%  +20.1%  Y/Y/Y
+DHANUKA         +12.0%  30-Oct-26    -6.2%   -6.7%  N/N/N
+LAURUSLABS       +7.2%  30-Oct-26   +18.8%  +31.7%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-ATHERENERG       +5.6%  09-Apr-26     27   +8.4%       -  Y/Y/Y
-KRISHNADEF       +5.5%  05-Oct-26      2  +14.3%       -  N/Y/N
-TRENT            +5.4%  06-Oct-26      2   +7.2%       -  Y/Y/N         Results 29-Oct-26 (1d ago)
-PASHUPATI        +5.3%  26-Oct-26      4  +62.1%       -  Y/Y/Y
-SMSPHARMA        +5.3%  18-Sep-26      6  +20.8%       -  Y/Y/Y         Results 04-Nov-26 (in 3d)
-ZYDUSLIFE        +5.2%  14-May-26      6  +10.2%       -  Y/Y/Y
-POONAWALLA       +4.6%  29-Oct-26      1   +4.0%       -  Y/N/N
-URBANCO          +4.5%  03-Aug-26      7   -5.2%       -  N/N/N
-WIPRO            +4.3%  16-Oct-26      3  +14.2%       -  Y/Y/Y
-COFORGE          +4.2%  06-May-26     14  +12.9%       -  Y/Y/Y
-SHAILY           +3.7%  23-Apr-26     12   -1.6%       -  N/N/N
-PPLPHARMA        +3.5%  23-Apr-26     12  +15.8%       -  Y/Y/Y
-KIRIINDUS        +3.4%  19-Aug-26     12   +2.1%       -  Y/Y/Y
-RUBICON          +3.3%  09-Apr-26     22  -11.7%       -  Y/N/Y
-WELSPUNLIV       +3.3%  15-May-26     17   +7.6%       -  N/Y/Y         Results 30-Oct-26 (today)
+ATHERENERG       +5.6%  09-Apr-26     27   +8.4%  +38.5%  Y/Y/Y
+KRISHNADEF       +5.5%  05-Oct-26      2  +14.3%   +2.2%  N/Y/N
+TRENT            +5.4%  06-Oct-26      2   +7.2%   +1.6%  Y/Y/N         Results 29-Oct-26 (1d ago)
+PASHUPATI        +5.3%  26-Oct-26      4  +62.1%  +57.6%  Y/Y/Y
+SMSPHARMA        +5.3%  18-Sep-26      6  +20.8%  +41.5%  Y/Y/Y         Results 04-Nov-26 (in 3d)
+ZYDUSLIFE        +5.2%  14-May-26      6  +10.2%  +13.5%  Y/Y/Y
+POONAWALLA       +4.6%  29-Oct-26      1   +4.0%   +1.4%  Y/N/N
+URBANCO          +4.5%  03-Aug-26      7   -5.2%   +7.8%  N/N/N
+WIPRO            +4.3%  16-Oct-26      3  +14.2%   +8.6%  Y/Y/Y
+COFORGE          +4.2%  06-May-26     14  +12.9%  +18.8%  Y/Y/Y
+SHAILY           +3.7%  23-Apr-26     12   -1.6%   +7.8%  N/N/N
+PPLPHARMA        +3.5%  23-Apr-26     12  +15.8%  +23.6%  Y/Y/Y
+KIRIINDUS        +3.4%  19-Aug-26     12   +2.1%  +30.4%  Y/Y/Y
+RUBICON          +3.3%  09-Apr-26     22  -11.7%  +11.7%  Y/N/Y
+WELSPUNLIV       +3.3%  15-May-26     17   +7.6%  +45.0%  N/Y/Y         Results 30-Oct-26 (today)
 
 SUSTAINED EP
 ------------------------------------------------------------

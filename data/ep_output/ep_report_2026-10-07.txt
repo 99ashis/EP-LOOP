@@ -5,53 +5,53 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-MONQ50          +18.0%  07-Oct-26   +53.0%       -  N/Y/Y
-NELCAST         +17.5%  07-Oct-26   +11.3%       -  Y/Y/N
-MBEL            +13.8%  07-Oct-26    -1.1%       -  N/N/N
-MARSONS         +11.1%  07-Oct-26    +5.4%       -  N/Y/N
-KNACK            +7.4%  07-Oct-26    +2.6%       -  Y/Y/-
-ARFIN            +7.0%  07-Oct-26   +18.2%       -  Y/Y/Y
-BHARTIHEXA       +6.6%  07-Oct-26    -7.2%       -  N/N/N
+MONQ50          +18.0%  07-Oct-26   +53.0%  +56.7%  N/Y/Y
+NELCAST         +17.5%  07-Oct-26   +11.3%   -6.1%  Y/Y/N
+MBEL            +13.8%  07-Oct-26    -1.1%  -15.2%  N/N/N
+MARSONS         +11.1%  07-Oct-26    +5.4%   +5.2%  N/Y/N
+KNACK            +7.4%  07-Oct-26    +2.6%   -0.9%  Y/Y/-
+ARFIN            +7.0%  07-Oct-26   +18.2%  +12.4%  Y/Y/Y
+BHARTIHEXA       +6.6%  07-Oct-26    -7.2%   -8.7%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-PNGSREVA        +15.3%  04-Aug-26      5   +4.1%       -  Y/Y/Y
-CHENNPETRO      +14.7%  16-Mar-26     25   +6.5%       -  N/Y/Y
-JAYKAY           +9.8%  21-Sep-26      4  +60.5%       -  Y/Y/Y
-WALCHANNAG       +9.7%  22-Apr-26     17   -4.5%       -  N/N/N
-CHEMPLASTS       +8.6%  22-Sep-26      2  +24.5%       -  Y/Y/Y
-EPACKPEB         +7.9%  11-Jun-26     15  +11.4%       -  Y/Y/Y
-PVRINOX          +7.6%  24-Jul-26      8   +8.3%       -  Y/Y/Y
-PTCIL            +6.8%  01-Jun-26     10  +17.7%       -  Y/Y/Y
-EBGNG            +6.7%  22-Jun-26     15  +18.7%       -  Y/Y/Y
-PANAMAPET        +6.5%  18-Jun-26     11   +9.5%       -  Y/Y/Y
-DEEPINDS         +6.2%  20-Mar-26     22  +14.5%       -  N/Y/Y
-ASTEC            +6.2%  08-Sep-26      5  +22.7%       -  N/Y/Y
-CUPID            +6.1%  09-Jul-26     14  +19.6%       -  Y/Y/Y
-TATVA            +6.1%  20-Jul-26      4  +21.8%       -  Y/Y/Y
-GANDHAR          +5.9%  06-May-26     11  +18.4%       -  Y/Y/Y
-PWL              +5.8%  04-Jun-26     16  +14.8%       -  Y/Y/Y
-CELLO            +5.8%  06-Oct-26      1   +7.8%       -  Y/Y/Y
-MOBIKWIK         +5.8%  11-Sep-26      3  +28.7%       -  Y/Y/Y
-BBOX             +5.3%  28-Apr-26     21  +13.9%       -  Y/Y/N
-CYIENTDLM        +5.2%  22-Apr-26     20  +35.9%       -  Y/Y/Y
-JAMNAAUTO        +5.2%  24-Sep-26      2  +24.4%       -  Y/Y/Y
-ELLEN            +5.0%  12-Aug-26      8  +11.6%       -  N/Y/Y
-EMIL             +5.0%  01-Jul-26     11  +13.5%       -  Y/Y/Y
-GLAND            +4.8%  18-May-26     11  +12.3%       -  Y/Y/Y
-MRPL             +4.7%  10-Jul-26      8   +4.5%       -  Y/Y/Y
-AEGISLOG         +4.6%  11-Jun-26     20   +4.1%       -  Y/Y/Y
-KROSS            +4.2%  21-Sep-26      2  +28.1%       -  Y/Y/Y
-DPABHUSHAN       +4.1%  08-Jul-26      8  +52.3%       -  Y/Y/Y
-KALYANKJIL       +3.8%  15-Jun-26     14   -3.5%       -  N/N/Y
-KSHINTL          +3.7%  27-May-26     10   +8.1%       -  N/Y/Y
-SYRMA            +3.7%  16-Apr-26     16  +22.7%       -  Y/Y/Y
-SOTL             +3.6%  03-Jun-26     14  +20.1%       -  Y/Y/Y
-THELEELA         +3.4%  15-Jun-26      7   +9.4%       -  Y/Y/Y
-SUNFLAG          +3.3%  28-Sep-26      3  +35.4%       -  Y/Y/Y
-WELENT           +3.1%  21-Aug-26      7  +19.4%       -  N/Y/Y
+PNGSREVA        +15.3%  04-Aug-26      5   +4.1%  +34.7%  Y/Y/Y
+CHENNPETRO      +14.7%  16-Mar-26     25   +6.5%  +24.0%  N/Y/Y
+JAYKAY           +9.8%  21-Sep-26      4  +60.5%  +34.5%  Y/Y/Y
+WALCHANNAG       +9.7%  22-Apr-26     17   -4.5%  -16.9%  N/N/N
+CHEMPLASTS       +8.6%  22-Sep-26      2  +24.5%   +9.5%  Y/Y/Y
+EPACKPEB         +7.9%  11-Jun-26     15  +11.4%   -1.8%  Y/Y/Y
+PVRINOX          +7.6%  24-Jul-26      8   +8.3%  +29.6%  Y/Y/Y
+PTCIL            +6.8%  01-Jun-26     10  +17.7%  +36.3%  Y/Y/Y
+EBGNG            +6.7%  22-Jun-26     15  +18.7%  +13.0%  Y/Y/Y
+PANAMAPET        +6.5%  18-Jun-26     11   +9.5%  +22.7%  Y/Y/Y
+DEEPINDS         +6.2%  20-Mar-26     22  +14.5%  +65.9%  N/Y/Y
+ASTEC            +6.2%  08-Sep-26      5  +22.7%   +7.2%  N/Y/Y
+CUPID            +6.1%  09-Jul-26     14  +19.6%  +57.7%  Y/Y/Y
+TATVA            +6.1%  20-Jul-26      4  +21.8%  +46.4%  Y/Y/Y
+GANDHAR          +5.9%  06-May-26     11  +18.4%  +44.0%  Y/Y/Y
+PWL              +5.8%  04-Jun-26     16  +14.8%   -5.7%  Y/Y/Y
+CELLO            +5.8%  06-Oct-26      1   +7.8%   +5.0%  Y/Y/Y
+MOBIKWIK         +5.8%  11-Sep-26      3  +28.7%  +14.2%  Y/Y/Y
+BBOX             +5.3%  28-Apr-26     21  +13.9%   -4.0%  Y/Y/N
+CYIENTDLM        +5.2%  22-Apr-26     20  +35.9%  +77.0%  Y/Y/Y
+JAMNAAUTO        +5.2%  24-Sep-26      2  +24.4%  +10.5%  Y/Y/Y
+ELLEN            +5.0%  12-Aug-26      8  +11.6%  +23.2%  N/Y/Y
+EMIL             +5.0%  01-Jul-26     11  +13.5%  +54.8%  Y/Y/Y
+GLAND            +4.8%  18-May-26     11  +12.3%  +26.1%  Y/Y/Y
+MRPL             +4.7%  10-Jul-26      8   +4.5%  +12.4%  Y/Y/Y
+AEGISLOG         +4.6%  11-Jun-26     20   +4.1%  +16.9%  Y/Y/Y
+KROSS            +4.2%  21-Sep-26      2  +28.1%  +41.1%  Y/Y/Y
+DPABHUSHAN       +4.1%  08-Jul-26      8  +52.3%  +87.0%  Y/Y/Y
+KALYANKJIL       +3.8%  15-Jun-26     14   -3.5%  +20.0%  N/N/Y
+KSHINTL          +3.7%  27-May-26     10   +8.1%  +26.7%  N/Y/Y
+SYRMA            +3.7%  16-Apr-26     16  +22.7%  +21.0%  Y/Y/Y
+SOTL             +3.6%  03-Jun-26     14  +20.1%  +32.6%  Y/Y/Y
+THELEELA         +3.4%  15-Jun-26      7   +9.4%  +21.2%  Y/Y/Y
+SUNFLAG          +3.3%  28-Sep-26      3  +35.4%  +38.9%  Y/Y/Y
+WELENT           +3.1%  21-Aug-26      7  +19.4%  +21.9%  N/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

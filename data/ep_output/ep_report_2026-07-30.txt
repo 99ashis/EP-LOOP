@@ -5,29 +5,29 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-BALKRISIND      +10.8%  30-Jul-26        -       -  N/N/N
-63MOONS          +8.8%  30-Jul-26        -       -  Y/Y/Y
-LTFOODS          +4.9%  30-Jul-26        -       -  N/N/N
-ATULAUTO         +4.2%  30-Jul-26        -       -  Y/Y/Y
+BALKRISIND      +10.8%  30-Jul-26    -8.2%   -7.9%  N/N/N
+63MOONS          +8.8%  30-Jul-26   +14.9%   +2.0%  Y/Y/Y
+LTFOODS          +4.9%  30-Jul-26    -2.3%  -14.4%  N/N/N
+ATULAUTO         +4.2%  30-Jul-26    +5.6%   -2.6%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-SMLMAH          +20.0%  29-Jul-26      1       -       -  Y/Y/Y
-KRISHANA         +9.4%  23-Jul-26      3       -       -  N/N/N
-REDINGTON        +8.2%  18-Jun-26      4       -       -  Y/Y/Y
-GOCOLORS         +6.2%  21-May-26     13       -       -  N/N/Y
-MACPOWER         +5.5%  29-Jun-26      2       -       -  Y/Y/Y
-RPTECH           +5.1%  16-Jun-26      6       -       -  Y/Y/Y
-GAEL             +5.0%  24-Jul-26      3       -       -  Y/Y/Y
-AVALON           +4.9%  08-May-26      8       -       -  N/Y/Y
-KTKBANK          +4.2%  20-May-26      4       -       -  Y/Y/Y
-SHK              +4.0%  21-Jul-26      2       -       -  Y/Y/Y
-EXIDEIND         +3.9%  22-Apr-26      8       -       -  Y/Y/Y
-JINDRILL         +3.9%  07-Apr-26     10       -       -  N/N/Y
-WALCHANNAG       +3.9%  22-Apr-26     15       -       -  N/N/Y
-ZEEL             +3.8%  04-Jun-26      6       -       -  Y/Y/Y
+SMLMAH          +20.0%  29-Jul-26      1  +14.4%  +21.1%  Y/Y/Y
+KRISHANA         +9.4%  23-Jul-26      3  -77.4%  -75.4%  N/N/N
+REDINGTON        +8.2%  18-Jun-26      4  +16.3%  +27.3%  Y/Y/Y
+GOCOLORS         +6.2%  21-May-26     13  -16.1%  +14.7%  N/N/Y
+MACPOWER         +5.5%  29-Jun-26      2  +38.8%  +12.5%  Y/Y/Y
+RPTECH           +5.1%  16-Jun-26      6  +15.2%  +60.0%  Y/Y/Y
+GAEL             +5.0%  24-Jul-26      3   +2.3%   +3.8%  Y/Y/Y
+AVALON           +4.9%  08-May-26      8   -5.0%  +44.9%  N/Y/Y
+KTKBANK          +4.2%  20-May-26      4   -1.6%   -0.6%  Y/Y/Y
+SHK              +4.0%  21-Jul-26      2  +12.1%  +10.2%  Y/Y/Y
+EXIDEIND         +3.9%  22-Apr-26      8  +10.6%  +19.1%  Y/Y/Y
+JINDRILL         +3.9%  07-Apr-26     10   -3.1%   +6.5%  N/N/Y
+WALCHANNAG       +3.9%  22-Apr-26     15  -17.7%  -13.2%  N/N/Y
+ZEEL             +3.8%  04-Jun-26      6   -4.3%  +16.8%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

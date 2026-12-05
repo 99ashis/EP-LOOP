@@ -5,39 +5,39 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-NPST            +11.9%  16-Sep-26        -       -  N/Y/Y
-CSBBANK         +10.9%  16-Sep-26        -       -  N/N/N
-FOSECOIND       +10.0%  16-Sep-26        -       -  Y/Y/Y
-PATANJALI        +7.8%  16-Sep-26        -       -  N/N/N
-SAMHI            +4.9%  16-Sep-26        -       -  N/N/N
+NPST            +11.9%  16-Sep-26   +13.2%   +7.2%  N/Y/Y
+CSBBANK         +10.9%  16-Sep-26    -5.4%  -16.0%  N/N/N
+FOSECOIND       +10.0%  16-Sep-26   +25.1%  +21.2%  Y/Y/Y
+PATANJALI        +7.8%  16-Sep-26    -1.4%  -16.8%  N/N/N
+SAMHI            +4.9%  16-Sep-26   -10.4%  -10.2%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-ANTELOPUS       +10.7%  02-Sep-26      4       -       -  Y/Y/Y
-IOLCP            +8.4%  11-May-26     19       -       -  N/Y/Y
-EMUDHRA          +8.3%  02-Apr-26      7       -       -  Y/Y/Y
-PARAGMILK        +6.7%  21-Aug-26      5       -       -  Y/Y/Y
-ROSSTECH         +6.7%  10-Apr-26     14       -       -  Y/Y/Y
-RACLGEAR         +5.5%  11-Sep-26      1       -       -  Y/Y/Y
-ELLEN            +5.5%  12-Aug-26      4       -       -  Y/Y/Y
-TBZ              +4.4%  29-May-26     20       -       -  Y/Y/Y
-AEGISLOG         +4.4%  11-Jun-26     16       -       -  Y/Y/Y
-TMB              +4.1%  27-Apr-26     11       -       -  N/Y/Y
-WELENT           +4.1%  21-Aug-26      5       -       -  Y/Y/Y
-URBANCO          +4.0%  03-Aug-26      4       -       -  N/Y/Y
-HAPPYFORGE       +3.9%  22-Jun-26      6       -       -  N/Y/Y
-HERITGFOOD       +3.8%  06-Aug-26      5       -       -  Y/Y/Y
-JSFB             +3.7%  21-Apr-26     17       -       -  N/N/N
-KRISHANA         +3.6%  23-Jul-26      4       -       -  N/Y/N
-SBCL             +3.6%  24-Apr-26     17       -       -  N/Y/Y
-ECLERX           +3.5%  03-Jul-26     10       -       -  N/Y/Y
-PAYTM            +3.5%  10-Aug-26      5       -       -  Y/Y/Y
-BLUESTONE        +3.3%  21-Jul-26     11       -       -  N/Y/Y
-SSWL             +3.3%  01-Jul-26      7       -       -  Y/Y/Y
-TI               +3.1%  29-Jul-26      4       -       -  N/Y/Y
-GRAPHITE         +3.0%  23-Jul-26      4       -       -  Y/Y/Y
+ANTELOPUS       +10.7%  02-Sep-26      4  +32.3%  +39.3%  Y/Y/Y
+IOLCP            +8.4%  11-May-26     19  +23.9%  +40.8%  N/Y/Y
+EMUDHRA          +8.3%  02-Apr-26      7  +29.6%  +31.8%  Y/Y/Y
+PARAGMILK        +6.7%  21-Aug-26      5  +17.4%  +12.7%  Y/Y/Y
+ROSSTECH         +6.7%  10-Apr-26     14  +24.1%  +26.0%  Y/Y/Y
+RACLGEAR         +5.5%  11-Sep-26      1  +41.5%  +36.0%  Y/Y/Y
+ELLEN            +5.5%  12-Aug-26      4  +35.6%  +29.0%  Y/Y/Y
+TBZ              +4.4%  29-May-26     20  +87.9% +180.5%  Y/Y/Y
+AEGISLOG         +4.4%  11-Jun-26     16   +0.9%  +34.2%  Y/Y/Y
+TMB              +4.1%  27-Apr-26     11   +6.4%  +14.1%  N/Y/Y
+WELENT           +4.1%  21-Aug-26      5  +27.1%  +32.8%  Y/Y/Y
+URBANCO          +4.0%  03-Aug-26      4  +13.8%  +24.4%  N/Y/Y
+HAPPYFORGE       +3.9%  22-Jun-26      6  +27.6%  +44.5%  N/Y/Y
+HERITGFOOD       +3.8%  06-Aug-26      5  +23.1%  +22.2%  Y/Y/Y
+JSFB             +3.7%  21-Apr-26     17  -10.9%   +9.1%  N/N/N
+KRISHANA         +3.6%  23-Jul-26      4   +3.8%  -71.0%  N/Y/N
+SBCL             +3.6%  24-Apr-26     17  +39.2%  +39.5%  N/Y/Y
+ECLERX           +3.5%  03-Jul-26     10   +4.1%  +36.4%  N/Y/Y
+PAYTM            +3.5%  10-Aug-26      5  +28.3%  +61.6%  Y/Y/Y
+BLUESTONE        +3.3%  21-Jul-26     11   +8.8%  +61.4%  N/Y/Y
+SSWL             +3.3%  01-Jul-26      7  +12.2%  +50.9%  Y/Y/Y
+TI               +3.1%  29-Jul-26      4  +15.2%  +18.1%  N/Y/Y
+GRAPHITE         +3.0%  23-Jul-26      4  +24.4%  +25.1%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

@@ -5,27 +5,27 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-KSCL            +10.3%  24-Sep-26        -       -  N/N/N
-SEDEMAC          +9.2%  24-Sep-26        -       -  Y/Y/Y
-JAGSNPHARM       +8.1%  24-Sep-26        -       -  N/N/Y
-GREAVESCOT       +7.7%  24-Sep-26        -       -  Y/N/Y
-JAMNAAUTO        +6.8%  24-Sep-26        -       -  Y/Y/Y
-CELLO            +4.8%  24-Sep-26        -       -  N/N/N
+KSCL            +10.3%  24-Sep-26    -7.9%  -19.9%  N/N/N
+SEDEMAC          +9.2%  24-Sep-26    +1.2%   +5.1%  Y/Y/Y
+JAGSNPHARM       +8.1%  24-Sep-26    +0.8%   -5.0%  N/N/Y
+GREAVESCOT       +7.7%  24-Sep-26    +7.3%   -6.1%  Y/N/Y
+JAMNAAUTO        +6.8%  24-Sep-26    +6.4%   -1.1%  Y/Y/Y
+CELLO            +4.8%  24-Sep-26   -11.2%  -12.2%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-KABRAEXTRU      +10.0%  10-Aug-26      9       -       -  Y/Y/Y
-ABDL             +8.5%  10-Apr-26     14       -       -  Y/Y/Y
-RAYMOND          +8.0%  06-May-26     19       -       -  Y/Y/Y
-BLUSPRING        +6.0%  17-Jun-26      6       -       -  Y/Y/Y
-RAYMONDREL       +5.5%  04-May-26     21       -       -  Y/Y/Y
-SUNTV            +4.6%  22-Sep-26      1       -       -  Y/Y/N
-CAPILLARY        +4.0%  22-Sep-26      1       -       -  Y/Y/Y
-GNA              +4.0%  13-Jul-26      7       -       -  Y/Y/Y
-EMUDHRA          +3.4%  02-Apr-26      9       -       -  Y/Y/Y
-ARVIND           +3.2%  07-May-26     12       -       -  N/Y/Y
+KABRAEXTRU      +10.0%  10-Aug-26      9  +47.2% +172.1%  Y/Y/Y
+ABDL             +8.5%  10-Apr-26     14   +9.1%   -1.5%  Y/Y/Y
+RAYMOND          +8.0%  06-May-26     19  +81.7%  +91.8%  Y/Y/Y
+BLUSPRING        +6.0%  17-Jun-26      6  +15.7%  +19.7%  Y/Y/Y
+RAYMONDREL       +5.5%  04-May-26     21  +13.3%   +8.7%  Y/Y/Y
+SUNTV            +4.6%  22-Sep-26      1   +4.5%   -4.7%  Y/Y/N
+CAPILLARY        +4.0%  22-Sep-26      1   +7.5%   +6.5%  Y/Y/Y
+GNA              +4.0%  13-Jul-26      7  +14.2%  +35.5%  Y/Y/Y
+EMUDHRA          +3.4%  02-Apr-26      9  +24.5%  +43.3%  Y/Y/Y
+ARVIND           +3.2%  07-May-26     12   -0.3%   -6.3%  N/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

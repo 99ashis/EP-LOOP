@@ -5,70 +5,70 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-KRONOX          +20.0%  20-Aug-26        -       -  N/Y/Y
-SOLARA          +16.4%  20-Aug-26        -       -  Y/Y/Y
-UTTAMSUGAR      +11.7%  20-Aug-26        -       -  Y/Y/Y
-HUBTOWN         +10.4%  20-Aug-26        -       -  N/N/N
-MANGLMCEM        +9.7%  20-Aug-26        -       -  N/N/N
-GENUSPOWER       +8.1%  20-Aug-26        -       -  N/N/Y
-DHAMPURSUG       +7.7%  20-Aug-26        -       -  Y/Y/Y
-EPL              +7.7%  20-Aug-26        -       -  Y/Y/Y
-SAMBHV           +6.9%  20-Aug-26        -       -  Y/Y/Y
-ZAGGLE           +6.2%  20-Aug-26        -       -  N/N/N
-GOODLUCK         +5.6%  20-Aug-26        -       -  N/N/Y
+KRONOX          +20.0%  20-Aug-26    +5.2%  +11.4%  N/Y/Y
+SOLARA          +16.4%  20-Aug-26    -3.8%   -2.8%  Y/Y/Y
+UTTAMSUGAR      +11.7%  20-Aug-26   +27.6%  +20.6%  Y/Y/Y
+HUBTOWN         +10.4%  20-Aug-26   -12.9%  -15.6%  N/N/N
+MANGLMCEM        +9.7%  20-Aug-26    -5.2%   +4.2%  N/N/N
+GENUSPOWER       +8.1%  20-Aug-26    +0.5%   -6.7%  N/N/Y
+DHAMPURSUG       +7.7%  20-Aug-26   +23.1%  +19.2%  Y/Y/Y
+EPL              +7.7%  20-Aug-26    +5.2%  +12.4%  Y/Y/Y
+SAMBHV           +6.9%  20-Aug-26    +5.4%  +12.4%  Y/Y/Y
+ZAGGLE           +6.2%  20-Aug-26    -9.8%  -16.4%  N/N/N
+GOODLUCK         +5.6%  20-Aug-26    -8.3%   -5.8%  N/N/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-BALRAMCHIN      +17.9%  03-Aug-26      3       -       -  Y/Y/Y
-INDOBORAX       +14.8%  21-May-26      9       -       -  Y/Y/Y
-SUVEN           +12.3%  18-May-26     16       -       -  Y/Y/Y
-VERANDA          +9.5%  13-May-26      3       -       -  N/N/Y
-RATNAVEER        +7.5%  17-Jun-26      7       -       -  Y/Y/Y
-NETWEB           +7.0%  29-May-26      9       -       -  Y/Y/Y
-KIRIINDUS        +7.0%  19-Aug-26      1       -       -  Y/Y/Y
-DALMIASUG        +6.8%  03-Aug-26      5       -       -  Y/Y/Y
-NIBE             +6.6%  22-May-26      9       -       -  N/N/Y
-PRABHA           +6.6%  18-Aug-26      2       -       -  Y/Y/Y
-BRIGADE          +6.5%  09-Jul-26      5       -       -  Y/Y/N
-COHANCE          +6.4%  10-Apr-26      9       -       -  Y/Y/Y
-MEESHO           +6.4%  09-Apr-26     12       -       -  Y/Y/Y
-ROLEXRINGS       +6.4%  06-Aug-26      3       -       -  Y/Y/Y
-EBGNG            +6.2%  22-Jun-26      9       -       -  Y/Y/Y
-KABRAEXTRU       +5.7%  10-Aug-26      2       -       -  Y/Y/Y
-GAEL             +5.5%  24-Jul-26      5       -       -  Y/Y/Y
-MANINDS          +5.3%  08-Apr-26     15       -       -  Y/Y/Y
-HERITGFOOD       +5.2%  06-Aug-26      1       -       -  Y/Y/Y
-KPL              +5.2%  10-Aug-26      3       -       -  Y/Y/-
-SHANTIGOLD       +5.1%  06-May-26      7       -       -  Y/Y/Y
-CPPLUS           +5.0%  25-Mar-26     20       -       -  N/N/Y
-APOLLOPIPE       +4.7%  11-Mar-26     15       -       -  Y/Y/Y
-CARBORUNIV       +4.6%  02-Apr-26     11       -       -  N/N/Y
-SUDARSCHEM       +4.5%  16-Apr-26     13       -       -  Y/Y/Y
-ACMESOLAR        +4.5%  27-Mar-26     11       -       -  Y/Y/Y
-EPACKPEB         +4.4%  11-Jun-26     10       -       -  N/N/Y
-ARVIND           +4.4%  07-May-26     10       -       -  N/N/Y
-IOLCP            +4.3%  11-May-26     13       -       -  Y/Y/Y
-RAYMOND          +4.2%  06-May-26     11       -       -  Y/Y/Y
-WELSPUNLIV       +4.1%  15-May-26     11       -       -  Y/Y/Y
-WABAG            +4.1%  16-Jun-26     11       -       -  Y/N/Y
-DECNGOLD         +4.0%  06-Aug-26      2       -       -  Y/Y/-
-CARTRADE         +4.0%  06-May-26     14       -       -  N/Y/Y
-REDINGTON        +3.9%  18-Jun-26      7       -       -  Y/Y/Y
-COFORGE          +3.8%  06-May-26      9       -       -  Y/Y/Y
-AMAGI            +3.8%  17-Jun-26     10       -       -  N/N/Y
-TRIVENI          +3.7%  01-Jul-26      8       -       -  -/-/-
-INDSWFTLAB       +3.6%  29-May-26     15       -       -  Y/Y/Y
-EPIGRAL          +3.5%  13-Jul-26      2       -       -  N/N/N
-PIRAMALFIN       +3.4%  28-Apr-26      5       -       -  N/N/Y
-DEVYANI          +3.4%  05-Aug-26      4       -       -  Y/Y/Y
-KTKBANK          +3.4%  20-May-26      7       -       -  Y/Y/Y
-KIRLOSENG        +3.4%  15-May-26     10       -       -  N/N/Y
-PPLPHARMA        +3.4%  23-Apr-26      8       -       -  Y/Y/Y
-MOTILALOFS       +3.3%  17-Aug-26      1       -       -  Y/Y/Y
-SAPPHIRE         +3.3%  05-Aug-26      3       -       -  Y/Y/Y
-SUPRIYA          +3.0%  27-Apr-26     15       -       -  N/N/N
+BALRAMCHIN      +17.9%  03-Aug-26      3  +13.9%  +20.1%  Y/Y/Y
+INDOBORAX       +14.8%  21-May-26      9   +2.3%  +28.0%  Y/Y/Y
+SUVEN           +12.3%  18-May-26     16   +2.8%  +20.7%  Y/Y/Y
+VERANDA          +9.5%  13-May-26      3   -5.6%   -3.7%  N/N/Y
+RATNAVEER        +7.5%  17-Jun-26      7  +36.5%  +39.6%  Y/Y/Y
+NETWEB           +7.0%  29-May-26      9  +19.3%  +29.8%  Y/Y/Y
+KIRIINDUS        +7.0%  19-Aug-26      1  +11.6%   +6.8%  Y/Y/Y
+DALMIASUG        +6.8%  03-Aug-26      5  +32.0%  +38.0%  Y/Y/Y
+NIBE             +6.6%  22-May-26      9   -6.8%   -1.9%  N/N/Y
+PRABHA           +6.6%  18-Aug-26      2  +30.5%  +22.5%  Y/Y/Y
+BRIGADE          +6.5%  09-Jul-26      5  +14.8%  -14.2%  Y/Y/N
+COHANCE          +6.4%  10-Apr-26      9   +1.6%   +0.8%  Y/Y/Y
+MEESHO           +6.4%  09-Apr-26     12   +1.8%   -1.7%  Y/Y/Y
+ROLEXRINGS       +6.4%  06-Aug-26      3  +24.6%  +19.6%  Y/Y/Y
+EBGNG            +6.2%  22-Jun-26      9  -10.2%  +30.1%  Y/Y/Y
+KABRAEXTRU       +5.7%  10-Aug-26      2  +76.5% +114.9%  Y/Y/Y
+GAEL             +5.5%  24-Jul-26      5   +7.0%   +4.7%  Y/Y/Y
+MANINDS          +5.3%  08-Apr-26     15  +14.9%  +12.8%  Y/Y/Y
+HERITGFOOD       +5.2%  06-Aug-26      1   +7.7%   +6.4%  Y/Y/Y
+KPL              +5.2%  10-Aug-26      3  +32.3%  +52.6%  Y/Y/-
+SHANTIGOLD       +5.1%  06-May-26      7   +8.1%   +5.7%  Y/Y/Y
+CPPLUS           +5.0%  25-Mar-26     20   -9.2%  +27.2%  N/N/Y
+APOLLOPIPE       +4.7%  11-Mar-26     15  +21.0%   +8.6%  Y/Y/Y
+CARBORUNIV       +4.6%  02-Apr-26     11   -1.5%   +0.8%  N/N/Y
+SUDARSCHEM       +4.5%  16-Apr-26     13  +22.0%   +6.7%  Y/Y/Y
+ACMESOLAR        +4.5%  27-Mar-26     11   +2.1%  +24.6%  Y/Y/Y
+EPACKPEB         +4.4%  11-Jun-26     10  -11.1%  +14.6%  N/N/Y
+ARVIND           +4.4%  07-May-26     10   -3.8%   +5.1%  N/N/Y
+IOLCP            +4.3%  11-May-26     13   -8.2%  +24.6%  Y/Y/Y
+RAYMOND          +4.2%  06-May-26     11   +3.8%  +10.8%  Y/Y/Y
+WELSPUNLIV       +4.1%  15-May-26     11   +9.2%  +28.8%  Y/Y/Y
+WABAG            +4.1%  16-Jun-26     11   -7.1%  +34.1%  Y/N/Y
+DECNGOLD         +4.0%  06-Aug-26      2  +20.6%  +55.3%  Y/Y/-
+CARTRADE         +4.0%  06-May-26     14   -1.8%  +53.6%  N/Y/Y
+REDINGTON        +3.9%  18-Jun-26      7  +22.6%  +47.5%  Y/Y/Y
+COFORGE          +3.8%  06-May-26      9  +23.3%  +27.7%  Y/Y/Y
+AMAGI            +3.8%  17-Jun-26     10   -5.2%  +35.4%  N/N/Y
+TRIVENI          +3.7%  01-Jul-26      8  +22.4%  +46.2%  -/-/-
+INDSWFTLAB       +3.6%  29-May-26     15  +40.8% +141.7%  Y/Y/Y
+EPIGRAL          +3.5%  13-Jul-26      2   +7.5%  -14.8%  N/N/N
+PIRAMALFIN       +3.4%  28-Apr-26      5   -5.2%   +3.9%  N/N/Y
+DEVYANI          +3.4%  05-Aug-26      4  +24.7%  +21.2%  Y/Y/Y
+KTKBANK          +3.4%  20-May-26      7  +21.2%  +20.6%  Y/Y/Y
+KIRLOSENG        +3.4%  15-May-26     10  -10.7%  +20.1%  N/N/Y
+PPLPHARMA        +3.4%  23-Apr-26      8  +22.6%  +14.8%  Y/Y/Y
+MOTILALOFS       +3.3%  17-Aug-26      1   +1.5%   +6.3%  Y/Y/Y
+SAPPHIRE         +3.3%  05-Aug-26      3  +25.2%  +24.4%  Y/Y/Y
+SUPRIYA          +3.0%  27-Apr-26     15  -10.7%   +0.8%  N/N/N
 
 SUSTAINED EP
 ------------------------------------------------------------

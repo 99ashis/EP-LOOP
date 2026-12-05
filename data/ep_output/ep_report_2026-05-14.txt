@@ -5,50 +5,50 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-SAREGAMA        +14.8%  14-May-26        -       -  N/N/-
-RPEL            +10.9%  14-May-26        -       -  Y/Y/-
-DIACABS         +10.0%  14-May-26        -       -  Y/Y/-
-CAPLIPOINT       +9.9%  14-May-26        -       -  Y/Y/-
-ADANIENT         +8.6%  14-May-26        -       -  Y/Y/-
-GMRP&UI          +8.6%  14-May-26        -       -  N/N/-
-CIPLA            +8.2%  14-May-26        -       -  Y/Y/-
-GNFC             +6.1%  14-May-26        -       -  Y/Y/-
-ZYDUSLIFE        +5.6%  14-May-26        -       -  Y/Y/-
-BERGEPAINT       +5.2%  14-May-26        -       -  Y/Y/-
+SAREGAMA        +14.8%  14-May-26    -3.2%   +1.2%  N/N/-
+RPEL            +10.9%  14-May-26   +13.5%   +2.9%  Y/Y/-
+DIACABS         +10.0%  14-May-26   +32.1%  +37.5%  Y/Y/-
+CAPLIPOINT       +9.9%  14-May-26   +11.2%  +12.2%  Y/Y/-
+ADANIENT         +8.6%  14-May-26   +28.2%  +17.9%  Y/Y/-
+GMRP&UI          +8.6%  14-May-26    -1.7%   +5.6%  N/N/-
+CIPLA            +8.2%  14-May-26    +2.5%   +4.7%  Y/Y/-
+GNFC             +6.1%  14-May-26   +18.7%   +6.0%  Y/Y/-
+ZYDUSLIFE        +5.6%  14-May-26    -0.2%  +11.7%  Y/Y/-
+BERGEPAINT       +5.2%  14-May-26   +15.2%  +16.5%  Y/Y/-
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-BALAMINES       +20.0%  04-May-26      1       -       -  Y/Y/-
-NLCINDIA        +13.9%  12-Mar-26      6       -       -  Y/Y/-
-MTARTECH        +12.2%  15-Apr-26      7       -       -  Y/Y/-
-IDEAFORGE       +10.0%  22-Apr-26      7       -       -  Y/Y/-
-GODREJIND        +7.5%  01-Apr-26      3       -       -  Y/Y/-
-AEQUS            +7.1%  10-Apr-26      9       -       -  Y/Y/-
-AGIIL            +6.2%  09-Apr-26      4       -       -  N/Y/-
-POCL             +5.8%  13-May-26      1       -       -  Y/Y/-
-AIIL             +5.7%  10-Mar-26      4       -       -  Y/Y/-
-ENGINERSIN       +5.6%  17-Apr-26      3       -       -  N/Y/-
-MOLDTKPAC        +5.5%  13-May-26      1       -       -  Y/Y/-
-SBCL             +5.3%  24-Apr-26      3       -       -  N/Y/-
-ADANIPOWER       +5.0%  12-Mar-26      7       -       -  N/Y/-
-VEDL             +4.8%  04-May-26      4       -       -  N/N/-
-SIEMENS          +4.6%  15-Apr-26      3       -       -  N/Y/-
-CEMPRO           +4.4%  30-Apr-26      3       -       -  Y/Y/-
-KIRLPNU          +4.4%  20-Apr-26      4       -       -  Y/Y/-
-AJANTPHARM       +4.3%  06-May-26      1       -       -  Y/Y/-
-TEXRAIL          +4.2%  13-May-26      1       -       -  Y/Y/-
-RRKABEL          +4.1%  28-Apr-26      3       -       -  Y/Y/-
-KRN              +3.8%  13-Apr-26      7       -       -  N/Y/-
-CAMLINFINE       +3.8%  23-Apr-26      5       -       -  N/N/-
-MANINDS          +3.6%  08-Apr-26      5       -       -  N/Y/-
-ENDURANCE        +3.5%  07-May-26      2       -       -  Y/Y/-
-ADANIGREEN       +3.5%  08-Apr-26      6       -       -  Y/Y/-
-BLISSGVS         +3.5%  25-Mar-26      6       -       -  Y/Y/-
-BBOX             +3.4%  28-Apr-26      5       -       -  Y/Y/-
-SENCO            +3.1%  06-Apr-26      6       -       -  N/Y/-
-AZAD             +3.0%  23-Apr-26      3       -       -  Y/Y/-
+BALAMINES       +20.0%  04-May-26      1  +23.5%  +26.0%  Y/Y/-
+NLCINDIA        +13.9%  12-Mar-26      6  +17.6%  +31.9%  Y/Y/-
+MTARTECH        +12.2%  15-Apr-26      7  +86.0%  +91.7%  Y/Y/-
+IDEAFORGE       +10.0%  22-Apr-26      7  +86.4%  +83.1%  Y/Y/-
+GODREJIND        +7.5%  01-Apr-26      3  +28.7%   +9.1%  Y/Y/-
+AEQUS            +7.1%  10-Apr-26      9  +53.9%  +38.6%  Y/Y/-
+AGIIL            +6.2%  09-Apr-26      4  +17.7%  +57.2%  N/Y/-
+POCL             +5.8%  13-May-26      1  +28.4%  +21.7%  Y/Y/-
+AIIL             +5.7%  10-Mar-26      4  -13.3%   +1.9%  Y/Y/-
+ENGINERSIN       +5.6%  17-Apr-26      3  +18.6%  +37.0%  N/Y/-
+MOLDTKPAC        +5.5%  13-May-26      1  +31.9%  +17.4%  Y/Y/-
+SBCL             +5.3%  24-Apr-26      3  +46.5%  +17.0%  N/Y/-
+ADANIPOWER       +5.0%  12-Mar-26      7  +35.0%  +49.3%  N/Y/-
+VEDL             +4.8%  04-May-26      4  -55.9%  -47.4%  N/N/-
+SIEMENS          +4.6%  15-Apr-26      3   +9.7%  +19.3%  N/Y/-
+CEMPRO           +4.4%  30-Apr-26      3  +53.4%  +40.6%  Y/Y/-
+KIRLPNU          +4.4%  20-Apr-26      4  +28.7%  +29.0%  Y/Y/-
+AJANTPHARM       +4.3%  06-May-26      1   +4.3%  +13.8%  Y/Y/-
+TEXRAIL          +4.2%  13-May-26      1  +31.7%   +7.3%  Y/Y/-
+RRKABEL          +4.1%  28-Apr-26      3  +41.1%  +44.0%  Y/Y/-
+KRN              +3.8%  13-Apr-26      7  +20.3%  +60.1%  N/Y/-
+CAMLINFINE       +3.8%  23-Apr-26      5   +1.5%  -23.1%  N/N/-
+MANINDS          +3.6%  08-Apr-26      5  +49.6%  +46.9%  N/Y/-
+ENDURANCE        +3.5%  07-May-26      2   +4.2%   +6.2%  Y/Y/-
+ADANIGREEN       +3.5%  08-Apr-26      6  +55.9%  +45.5%  Y/Y/-
+BLISSGVS         +3.5%  25-Mar-26      6  +20.6%  +40.1%  Y/Y/-
+BBOX             +3.4%  28-Apr-26      5  +68.1%  +50.9%  Y/Y/-
+SENCO            +3.1%  06-Apr-26      6   +6.0%   -3.1%  N/Y/-
+AZAD             +3.0%  23-Apr-26      3  +39.6%  +38.7%  Y/Y/-
 
 SUSTAINED EP
 ------------------------------------------------------------

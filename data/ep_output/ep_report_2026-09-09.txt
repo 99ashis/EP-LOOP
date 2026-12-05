@@ -5,46 +5,46 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-GOACARBON       +20.0%  09-Sep-26        -       -  Y/Y/Y
-RESPONIND       +14.4%  09-Sep-26        -       -  N/N/N
-JSL              +6.0%  09-Sep-26        -       -  Y/Y/Y
+GOACARBON       +20.0%  09-Sep-26    +3.8%   -2.0%  Y/Y/Y
+RESPONIND       +14.4%  09-Sep-26   -14.3%  -16.6%  N/N/N
+JSL              +6.0%  09-Sep-26    +2.0%   +4.4%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-NOVARTIND       +20.0%  08-Sep-26      1       -       -  Y/Y/-
-INDNIPPON       +17.0%  09-Jul-26      2       -       -  Y/N/Y
-GRAPHITE        +15.0%  23-Jul-26      3       -       -  Y/Y/Y
-ASTEC           +14.8%  08-Sep-26      1       -       -  Y/Y/N
-WHEELS          +14.0%  29-Apr-26     15       -       -  Y/Y/Y
-SHAREINDIA      +10.8%  07-Jul-26      3       -       -  N/N/Y
-CHENNPETRO      +10.1%  16-Mar-26     23       -       -  Y/Y/Y
-ELLEN           +10.0%  12-Aug-26      2       -       -  N/Y/Y
-HUHTAMAKI        +6.8%  21-Jul-26      3       -       -  N/N/Y
-MRPL             +6.7%  10-Jul-26      5       -       -  N/Y/Y
-ANTELOPUS        +6.4%  02-Sep-26      3       -       -  Y/Y/Y
-WABAG            +6.1%  16-Jun-26     13       -       -  Y/N/Y
-EPACKPEB         +6.0%  11-Jun-26     11       -       -  Y/N/Y
-AEGISLOG         +5.9%  11-Jun-26     14       -       -  N/N/Y
-QUESS            +5.2%  05-Jun-26      8       -       -  N/Y/Y
-ADANIENT         +5.1%  14-May-26      6       -       -  N/N/Y
-BECTORFOOD       +5.1%  16-Jul-26      7       -       -  N/Y/Y
-EIEL             +5.0%  01-Apr-26     14       -       -  N/N/N
-SARDAEN          +5.0%  13-Aug-26      1       -       -  Y/Y/N
-SETL             +5.0%  05-Jun-26     21       -       -  Y/Y/Y
-PAYTM            +4.9%  10-Aug-26      3       -       -  Y/Y/Y
-VINDHYATEL       +4.4%  15-Apr-26     18       -       -  Y/Y/Y
-WESTLIFE         +4.3%  21-Jul-26      2       -       -  N/Y/Y
-SMLMAH           +4.1%  29-Jul-26      9       -       -  Y/Y/Y
-FINCABLES        +3.9%  11-Aug-26      5       -       -  Y/Y/Y
-ARTEMISMED       +3.6%  29-Jul-26      4       -       -  Y/Y/Y
-CRAFTSMAN        +3.5%  08-Apr-26     12       -       -  Y/Y/Y
-METROPOLIS       +3.4%  08-May-26      4       -       -  Y/Y/Y
-SUDARSCHEM       +3.3%  16-Apr-26     14       -       -  Y/Y/Y
-PINELABS         +3.3%  27-May-26     12       -       -  Y/Y/Y
-PANAMAPET        +3.2%  18-Jun-26      9       -       -  N/Y/Y
-ADANIPOWER       +3.1%  12-Mar-26     15       -       -  Y/N/N
+NOVARTIND       +20.0%  08-Sep-26      1  +15.4%  +39.8%  Y/Y/-
+INDNIPPON       +17.0%  09-Jul-26      2   -3.5%  +21.9%  Y/N/Y
+GRAPHITE        +15.0%  23-Jul-26      3  +13.2%  +10.2%  Y/Y/Y
+ASTEC           +14.8%  08-Sep-26      1   +2.1%  -14.1%  Y/Y/N
+WHEELS          +14.0%  29-Apr-26     15  +48.7%  +30.1%  Y/Y/Y
+SHAREINDIA      +10.8%  07-Jul-26      3   -4.6%  +22.5%  N/N/Y
+CHENNPETRO      +10.1%  16-Mar-26     23  +23.5%  +19.5%  Y/Y/Y
+ELLEN           +10.0%  12-Aug-26      2  +17.5%  +14.6%  N/Y/Y
+HUHTAMAKI        +6.8%  21-Jul-26      3  -16.0%  +42.0%  N/N/Y
+MRPL             +6.7%  10-Jul-26      5   +8.1%   +1.4%  N/Y/Y
+ANTELOPUS        +6.4%  02-Sep-26      3  +32.2%  +37.4%  Y/Y/Y
+WABAG            +6.1%  16-Jun-26     13   +6.1%  +22.3%  Y/N/Y
+EPACKPEB         +6.0%  11-Jun-26     11   -7.5%   -9.0%  Y/N/Y
+AEGISLOG         +5.9%  11-Jun-26     14   -0.1%  +27.9%  N/N/Y
+QUESS            +5.2%  05-Jun-26      8  +11.3%  +36.5%  N/Y/Y
+ADANIENT         +5.1%  14-May-26      6   -1.6%   -0.6%  N/N/Y
+BECTORFOOD       +5.1%  16-Jul-26      7   +9.7%  +24.3%  N/Y/Y
+EIEL             +5.0%  01-Apr-26     14   -9.3%   +2.9%  N/N/N
+SARDAEN          +5.0%  13-Aug-26      1   +1.9%   -1.6%  Y/Y/N
+SETL             +5.0%  05-Jun-26     21  +50.0% +138.5%  Y/Y/Y
+PAYTM            +4.9%  10-Aug-26      3  +27.7%  +48.0%  Y/Y/Y
+VINDHYATEL       +4.4%  15-Apr-26     18  +49.6%  +26.1%  Y/Y/Y
+WESTLIFE         +4.3%  21-Jul-26      2  +15.3%  +12.8%  N/Y/Y
+SMLMAH           +4.1%  29-Jul-26      9  +66.0%  +56.3%  Y/Y/Y
+FINCABLES        +3.9%  11-Aug-26      5  +33.9%  +23.8%  Y/Y/Y
+ARTEMISMED       +3.6%  29-Jul-26      4  +23.4%  +28.5%  Y/Y/Y
+CRAFTSMAN        +3.5%  08-Apr-26     12  +22.8%  +21.2%  Y/Y/Y
+METROPOLIS       +3.4%  08-May-26      4   -0.5%   +9.8%  Y/Y/Y
+SUDARSCHEM       +3.3%  16-Apr-26     14  +18.4%  +35.1%  Y/Y/Y
+PINELABS         +3.3%  27-May-26     12  +10.9%   +9.4%  Y/Y/Y
+PANAMAPET        +3.2%  18-Jun-26      9   +7.1%  +25.7%  N/Y/Y
+ADANIPOWER       +3.1%  12-Mar-26     15   +0.1%   -6.4%  Y/N/N
 
 SUSTAINED EP
 ------------------------------------------------------------

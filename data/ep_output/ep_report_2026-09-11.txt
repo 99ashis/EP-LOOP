@@ -5,45 +5,45 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-AWFIS           +17.5%  11-Sep-26        -       -  N/N/N
-SMSPHARMA       +11.0%  11-Sep-26        -       -  Y/Y/Y
-RACLGEAR        +10.6%  11-Sep-26        -       -  Y/Y/Y
-MOBIKWIK         +7.7%  11-Sep-26        -       -  Y/N/N
-BLACKBUCK        +7.2%  11-Sep-26        -       -  N/Y/Y
-SIKA             +5.9%  11-Sep-26        -       -  Y/N/N
-SUNTV            +4.5%  11-Sep-26        -       -  N/N/N
+AWFIS           +17.5%  11-Sep-26    -7.8%  -17.1%  N/N/N
+SMSPHARMA       +11.0%  11-Sep-26   +13.1%  +11.7%  Y/Y/Y
+RACLGEAR        +10.6%  11-Sep-26   +29.3%  +22.8%  Y/Y/Y
+MOBIKWIK         +7.7%  11-Sep-26    -0.3%   -1.1%  Y/N/N
+BLACKBUCK        +7.2%  11-Sep-26    +9.3%   +7.5%  N/Y/Y
+SIKA             +5.9%  11-Sep-26    -3.2%  +11.8%  Y/N/N
+SUNTV            +4.5%  11-Sep-26    -9.2%  -11.6%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-RAYMOND         +17.4%  06-May-26     17       -       -  Y/Y/Y
-PINELABS        +16.8%  27-May-26     13       -       -  Y/Y/Y
-QUADFUTURE       +9.8%  01-Jun-26     13       -       -  Y/Y/Y
-BBOX             +7.5%  28-Apr-26     16       -       -  N/N/N
-PWL              +7.4%  04-Jun-26     13       -       -  Y/N/Y
-AIIL             +6.3%  10-Mar-26     11       -       -  N/N/N
-SOLARA           +5.9%  20-Aug-26      2       -       -  Y/Y/Y
-RPEL             +5.8%  14-May-26     12       -       -  Y/Y/Y
-YASHO            +5.7%  20-May-26      7       -       -  N/Y/Y
-PTCIL            +5.6%  01-Jun-26      8       -       -  Y/Y/Y
-TBZ              +5.0%  29-May-26     19       -       -  Y/Y/Y
-SETL             +5.0%  05-Jun-26     22       -       -  Y/Y/Y
-HERITGFOOD       +4.9%  06-Aug-26      4       -       -  Y/Y/Y
-SMLMAH           +4.9%  29-Jul-26     10       -       -  Y/Y/Y
-VENKEYS          +4.7%  31-Aug-26      2       -       -  Y/Y/Y
-BLUESTONE        +4.1%  21-Jul-26     10       -       -  Y/Y/Y
-ITDC             +4.0%  09-Apr-26     12       -       -  N/N/Y
-PAYTM            +3.9%  10-Aug-26      4       -       -  Y/Y/Y
-FIVESTAR         +3.8%  18-Jun-26      4       -       -  Y/N/Y
-SAKAR            +3.7%  15-May-26     11       -       -  Y/Y/Y
-CONCORDBIO       +3.6%  02-Jun-26     11       -       -  N/Y/Y
-VENUSPIPES       +3.6%  19-Jun-26      8       -       -  Y/Y/Y
-AKUMS            +3.6%  10-Jun-26      6       -       -  N/Y/Y
-AEGISLOG         +3.5%  11-Jun-26     15       -       -  Y/N/Y
-INDOCO           +3.5%  10-Sep-26      1       -       -  Y/Y/Y
-ABDL             +3.4%  10-Apr-26     13       -       -  Y/N/Y
-EXICOM           +3.1%  21-May-26     18       -       -  Y/Y/Y
+RAYMOND         +17.4%  06-May-26     17  +48.4%  +45.0%  Y/Y/Y
+PINELABS        +16.8%  27-May-26     13  +25.3%  +14.5%  Y/Y/Y
+QUADFUTURE       +9.8%  01-Jun-26     13  +28.3%   +1.9%  Y/Y/Y
+BBOX             +7.5%  28-Apr-26     16   +4.2%  -26.2%  N/N/N
+PWL              +7.4%  04-Jun-26     13   +2.9%  +12.5%  Y/N/Y
+AIIL             +6.3%  10-Mar-26     11   -4.4%   -6.0%  N/N/N
+SOLARA           +5.9%  20-Aug-26      2  +40.9%  +22.3%  Y/Y/Y
+RPEL             +5.8%  14-May-26     12  +38.5%  +45.2%  Y/Y/Y
+YASHO            +5.7%  20-May-26      7  +24.9%  +43.4%  N/Y/Y
+PTCIL            +5.6%  01-Jun-26      8  +27.5%  +26.6%  Y/Y/Y
+TBZ              +5.0%  29-May-26     19  +81.0% +158.5%  Y/Y/Y
+SETL             +5.0%  05-Jun-26     22  +66.7% +157.8%  Y/Y/Y
+HERITGFOOD       +4.9%  06-Aug-26      4  +22.6%  +22.1%  Y/Y/Y
+SMLMAH           +4.9%  29-Jul-26     10  +16.3%  +58.8%  Y/Y/Y
+VENKEYS          +4.7%  31-Aug-26      2  +15.9%  +21.1%  Y/Y/Y
+BLUESTONE        +4.1%  21-Jul-26     10  +13.8%  +68.4%  Y/Y/Y
+ITDC             +4.0%  09-Apr-26     12   -2.9%   +7.5%  N/N/Y
+PAYTM            +3.9%  10-Aug-26      4  +32.2%  +55.9%  Y/Y/Y
+FIVESTAR         +3.8%  18-Jun-26      4   -2.3%  +10.0%  Y/N/Y
+SAKAR            +3.7%  15-May-26     11  +34.0%  +40.1%  Y/Y/Y
+CONCORDBIO       +3.6%  02-Jun-26     11  +10.9%   +9.1%  N/Y/Y
+VENUSPIPES       +3.6%  19-Jun-26      8  +19.1%  +36.8%  Y/Y/Y
+AKUMS            +3.6%  10-Jun-26      6  +15.2%  +27.4%  N/Y/Y
+AEGISLOG         +3.5%  11-Jun-26     15   +6.4%  +30.5%  Y/N/Y
+INDOCO           +3.5%  10-Sep-26      1  +19.1%  +10.6%  Y/Y/Y
+ABDL             +3.4%  10-Apr-26     13   -4.0%   -2.3%  Y/N/Y
+EXICOM           +3.1%  21-May-26     18  +13.9%   +7.8%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

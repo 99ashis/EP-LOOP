@@ -5,26 +5,26 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-OCCLLTD         +16.2%  08-Jun-26        -       -  Y/Y/Y
-THOMASCOOK      +11.7%  08-Jun-26        -       -  Y/N/N
-NRBBEARING      +11.1%  08-Jun-26        -       -  Y/Y/Y
-JAYBARMARU      +10.0%  08-Jun-26        -       -  Y/Y/Y
-CCL              +8.7%  08-Jun-26        -       -  N/N/Y
-GULPOLY          +5.8%  08-Jun-26        -       -  Y/Y/Y
+OCCLLTD         +16.2%  08-Jun-26   +14.2%  +41.4%  Y/Y/Y
+THOMASCOOK      +11.7%  08-Jun-26   -10.0%   +0.6%  Y/N/N
+NRBBEARING      +11.1%  08-Jun-26   +34.6%  +47.4%  Y/Y/Y
+JAYBARMARU      +10.0%  08-Jun-26   +35.5%  +33.2%  Y/Y/Y
+CCL              +8.7%  08-Jun-26    -1.5%   +5.9%  N/N/Y
+GULPOLY          +5.8%  08-Jun-26   +14.6%  +34.6%  Y/Y/Y
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-EXICOM          +12.5%  21-May-26      3       -       -  N/Y/Y
-EMSLIMITED      +10.3%  11-Mar-26      3       -       -  N/N/N
-UFBL             +7.1%  20-May-26      4       -       -  Y/Y/Y
-CARTRADE         +5.7%  06-May-26      3       -       -  Y/Y/N
-INOXINDIA        +5.5%  10-Apr-26      8       -       -  Y/Y/Y
-SFL              +4.5%  22-May-26      2       -       -  Y/Y/Y
-BAJAJCON         +4.2%  10-Apr-26     10       -       -  Y/Y/Y
-CAPLIPOINT       +3.8%  14-May-26      1       -       -  Y/Y/Y
-ZYDUSWELL        +3.8%  16-Mar-26      6       -       -  Y/Y/Y
+EXICOM          +12.5%  21-May-26      3  +13.1%  +51.5%  N/Y/Y
+EMSLIMITED      +10.3%  11-Mar-26      3  -19.8%   +6.6%  N/N/N
+UFBL             +7.1%  20-May-26      4  +60.8% +116.3%  Y/Y/Y
+CARTRADE         +5.7%  06-May-26      3  +12.0%  +11.2%  Y/Y/N
+INOXINDIA        +5.5%  10-Apr-26      8   +1.4%  +36.8%  Y/Y/Y
+SFL              +4.5%  22-May-26      2  +16.1%  +21.7%  Y/Y/Y
+BAJAJCON         +4.2%  10-Apr-26     10  +19.9%  +50.5%  Y/Y/Y
+CAPLIPOINT       +3.8%  14-May-26      1  +18.3%  +24.0%  Y/Y/Y
+ZYDUSWELL        +3.8%  16-Mar-26      6   +2.6%  +32.8%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

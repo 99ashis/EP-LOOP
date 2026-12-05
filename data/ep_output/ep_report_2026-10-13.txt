@@ -5,38 +5,38 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ADVANCE         +13.8%  13-Oct-26   +12.2%       -  Y/Y/Y
-PNCINFRA        +12.4%  13-Oct-26   -23.2%       -  N/N/N
+ADVANCE         +13.8%  13-Oct-26   +12.2%  +15.4%  Y/Y/Y
+PNCINFRA        +12.4%  13-Oct-26   -23.2%  -37.3%  N/N/N
 CMLL            +10.6%  13-Oct-26   +17.2%       -  Y/Y/-
-63MOONS          +9.8%  13-Oct-26   +17.6%       -  N/N/Y
-BANDHANBNK       +9.2%  13-Oct-26    -0.1%       -  N/N/N
-BSOFT            +8.8%  13-Oct-26    +1.8%       -  N/N/N
-HCLTECH          +8.4%  13-Oct-26    +2.5%       -  N/N/N
-FIRSTCRY         +5.2%  13-Oct-26    -3.1%       -  N/N/N
-TATAELXSI        +5.2%  13-Oct-26    -3.3%       -  Y/N/N
+63MOONS          +9.8%  13-Oct-26   +17.6%  +24.9%  N/N/Y
+BANDHANBNK       +9.2%  13-Oct-26    -0.1%  -20.5%  N/N/N
+BSOFT            +8.8%  13-Oct-26    +1.8%   +0.2%  N/N/N
+HCLTECH          +8.4%  13-Oct-26    +2.5%   +9.1%  N/N/N
+FIRSTCRY         +5.2%  13-Oct-26    -3.1%  -14.6%  N/N/N
+TATAELXSI        +5.2%  13-Oct-26    -3.3%   -1.9%  Y/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-SHRINGARMS      +17.1%  12-Oct-26      1  +28.0%       -  Y/Y/Y
-UTTAMSUGAR      +10.8%  25-Sep-26      2  +20.3%       -  Y/Y/Y
-PIXTRANS         +7.9%  25-Jun-26      4   +0.9%       -  N/N/Y
-SHAREINDIA       +6.7%  07-Jul-26      7  +15.3%       -  N/N/Y
-SMLMAH           +6.5%  29-Jul-26     14  +18.6%       -  N/N/Y
-NEWGEN           +6.1%  02-Jun-26      6   -7.6%       -  N/N/N
-CPPLUS           +5.9%  25-Mar-26     28  +21.0%       -  Y/Y/Y
-ECLERX           +5.4%  03-Jul-26     12   +3.1%       -  N/N/Y
-FSL              +5.2%  06-May-26     12  +10.4%       -  Y/Y/Y
-TEGA             +4.8%  03-Aug-26      4  +24.4%       -  N/Y/Y
-COFORGE          +4.5%  06-May-26     12   +4.2%       -  Y/Y/Y
-MEESHO           +4.2%  09-Apr-26     18  +18.3%       -  Y/Y/Y
-DHAMPURSUG       +4.1%  06-Oct-26      2  +20.9%       -  Y/Y/Y
-GAEL             +3.8%  24-Jul-26      7   +6.1%       -  Y/N/Y
-TIPSMUSIC        +3.6%  12-Oct-26      1  +10.4%       -  Y/Y/Y         Results 15-Oct-26 (in 2d)
-CYIENTDLM        +3.3%  22-Apr-26     21  +27.9%       -  Y/Y/Y
-CGCL             +3.3%  10-Mar-26     18   +5.5%       -  N/N/Y
-BAJAJCON         +3.2%  10-Apr-26     21  +16.3%       -  N/N/N
+SHRINGARMS      +17.1%  12-Oct-26      1  +28.0%  +23.5%  Y/Y/Y
+UTTAMSUGAR      +10.8%  25-Sep-26      2  +20.3%  +50.1%  Y/Y/Y
+PIXTRANS         +7.9%  25-Jun-26      4   +0.9%   +0.9%  N/N/Y
+SHAREINDIA       +6.7%  07-Jul-26      7  +15.3%  +12.9%  N/N/Y
+SMLMAH           +6.5%  29-Jul-26     14  +18.6%  +47.6%  N/N/Y
+NEWGEN           +6.1%  02-Jun-26      6   -7.6%  -11.6%  N/N/N
+CPPLUS           +5.9%  25-Mar-26     28  +21.0%  +14.9%  Y/Y/Y
+ECLERX           +5.4%  03-Jul-26     12   +3.1%  +12.0%  N/N/Y
+FSL              +5.2%  06-May-26     12  +10.4%  +10.6%  Y/Y/Y
+TEGA             +4.8%  03-Aug-26      4  +24.4%  +21.7%  N/Y/Y
+COFORGE          +4.5%  06-May-26     12   +4.2%  +26.7%  Y/Y/Y
+MEESHO           +4.2%  09-Apr-26     18  +18.3%  +30.9%  Y/Y/Y
+DHAMPURSUG       +4.1%  06-Oct-26      2  +20.9%  +41.7%  Y/Y/Y
+GAEL             +3.8%  24-Jul-26      7   +6.1%  +18.6%  Y/N/Y
+TIPSMUSIC        +3.6%  12-Oct-26      1  +10.4%   +7.3%  Y/Y/Y         Results 15-Oct-26 (in 2d)
+CYIENTDLM        +3.3%  22-Apr-26     21  +27.9%  +72.9%  Y/Y/Y
+CGCL             +3.3%  10-Mar-26     18   +5.5%   -0.8%  N/N/Y
+BAJAJCON         +3.2%  10-Apr-26     21  +16.3%   -5.0%  N/N/N
 
 SUSTAINED EP
 ------------------------------------------------------------

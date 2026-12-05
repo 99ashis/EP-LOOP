@@ -5,43 +5,43 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-ALICON          +20.0%  30-Sep-26        -       -  Y/Y/Y
-IRCON           +14.3%  30-Sep-26        -       -  N/N/N
-TVSELECT        +11.2%  30-Sep-26        -       -  N/N/N
-RITES            +8.7%  30-Sep-26        -       -  N/N/N
+ALICON          +20.0%  30-Sep-26    +6.0%  +17.4%  Y/Y/Y
+IRCON           +14.3%  30-Sep-26   -11.5%  -18.0%  N/N/N
+TVSELECT        +11.2%  30-Sep-26   -10.7%  -19.7%  N/N/N
+RITES            +8.7%  30-Sep-26    -7.0%   -5.3%  N/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-SUNTV            +9.3%  22-Sep-26      3       -       -  Y/Y/Y
-CUPID            +8.2%  09-Jul-26     12       -       -  Y/Y/Y
-AXISCADES        +7.9%  29-Sep-26      1       -       -  Y/Y/Y
-THELEELA         +7.5%  15-Jun-26      6       -       -  N/Y/Y
-DPABHUSHAN       +7.4%  08-Jul-26      5       -       -  Y/Y/Y
-EMIL             +7.1%  01-Jul-26     10       -       -  Y/Y/Y
-AEGISLOG         +6.2%  11-Jun-26     19       -       -  N/N/Y
-MUNJALAU         +6.0%  06-Jul-26      2       -       -  N/N/Y
-ICIL             +5.8%  18-Jun-26      7       -       -  N/Y/Y
-SYRMA            +5.3%  16-Apr-26     15       -       -  Y/Y/Y
-RPEL             +5.3%  14-May-26     14       -       -  Y/Y/Y
-TEXRAIL          +4.8%  23-Sep-26      1       -       -  Y/Y/Y
-ITDC             +4.6%  09-Apr-26     14       -       -  N/N/Y
-PVRINOX          +4.4%  24-Jul-26      7       -       -  N/N/Y
-CARBORUNIV       +4.3%  02-Apr-26     17       -       -  Y/Y/Y
-CYIENT           +4.3%  19-Aug-26      6       -       -  N/Y/Y
-SANSERA          +4.0%  21-May-26     15       -       -  Y/Y/Y
-ADANIPOWER       +3.9%  12-Mar-26     16       -       -  N/N/N
-POWERMECH        +3.9%  10-Apr-26      7       -       -  Y/N/N
-GPPL             +3.9%  14-Aug-26      2       -       -  N/Y/Y
-ASTEC            +3.8%  08-Sep-26      4       -       -  Y/Y/Y
-EDELWEISS        +3.6%  03-Sep-26      3       -       -  Y/Y/Y
-ASKAUTOLTD       +3.3%  03-Aug-26      7       -       -  N/Y/Y
-LUMAXTECH        +3.2%  11-Aug-26      3       -       -  Y/Y/Y
-DEEPAKFERT       +3.2%  15-Apr-26     12       -       -  N/N/N
-BOSCHLTD         +3.1%  08-Apr-26      7       -       -  N/N/Y
-VARROC           +3.0%  05-Aug-26      4       -       -  N/Y/Y
-RPTECH           +3.0%  16-Jun-26     15       -       -  Y/Y/Y
+SUNTV            +9.3%  22-Sep-26      3  +19.5%  +13.5%  Y/Y/Y
+CUPID            +8.2%  09-Jul-26     12  +13.9%  +40.8%  Y/Y/Y
+AXISCADES        +7.9%  29-Sep-26      1  +39.3%  +35.1%  Y/Y/Y
+THELEELA         +7.5%  15-Jun-26      6  +12.3%  +11.9%  N/Y/Y
+DPABHUSHAN       +7.4%  08-Jul-26      5  +24.9%  +79.4%  Y/Y/Y
+EMIL             +7.1%  01-Jul-26     10   +5.8%  +48.8%  Y/Y/Y
+AEGISLOG         +6.2%  11-Jun-26     19   +7.2%   -2.1%  N/N/Y
+MUNJALAU         +6.0%  06-Jul-26      2   -4.8%   +2.1%  N/N/Y
+ICIL             +5.8%  18-Jun-26      7  +18.1%   +6.4%  N/Y/Y
+SYRMA            +5.3%  16-Apr-26     15  +21.5%  +27.4%  Y/Y/Y
+RPEL             +5.3%  14-May-26     14  +26.4%  +38.3%  Y/Y/Y
+TEXRAIL          +4.8%  23-Sep-26      1  +23.8%   +9.5%  Y/Y/Y
+ITDC             +4.6%  09-Apr-26     14   +0.3%  +17.9%  N/N/Y
+PVRINOX          +4.4%  24-Jul-26      7   +6.0%  +23.1%  N/N/Y
+CARBORUNIV       +4.3%  02-Apr-26     17  +13.1%  +10.6%  Y/Y/Y
+CYIENT           +4.3%  19-Aug-26      6  +27.8%  +27.0%  N/Y/Y
+SANSERA          +4.0%  21-May-26     15  +15.2%  +42.4%  Y/Y/Y
+ADANIPOWER       +3.9%  12-Mar-26     16   +2.6%   -5.0%  N/N/N
+POWERMECH        +3.9%  10-Apr-26      7   +4.0%   -4.6%  Y/N/N
+GPPL             +3.9%  14-Aug-26      2   +6.8%   +8.6%  N/Y/Y
+ASTEC            +3.8%  08-Sep-26      4  +26.1%   +5.2%  Y/Y/Y
+EDELWEISS        +3.6%  03-Sep-26      3  +18.5%  +14.9%  Y/Y/Y
+ASKAUTOLTD       +3.3%  03-Aug-26      7   +1.7%  +42.4%  N/Y/Y
+LUMAXTECH        +3.2%  11-Aug-26      3   +4.4%  +38.4%  Y/Y/Y
+DEEPAKFERT       +3.2%  15-Apr-26     12   -6.7%  -12.8%  N/N/N
+BOSCHLTD         +3.1%  08-Apr-26      7   +3.5%  +14.2%  N/N/Y
+VARROC           +3.0%  05-Aug-26      4   +5.0%  +32.4%  N/Y/Y
+RPTECH           +3.0%  16-Jun-26     15  +12.3%  +27.3%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

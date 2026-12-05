@@ -5,36 +5,36 @@ NEW EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------
-KRISHANA         +8.4%  23-Jul-26        -       -  N/N/N
-SURYODAY         +7.2%  23-Jul-26        -       -  Y/Y/Y
-CHEMPLASTS       +6.8%  23-Jul-26        -       -  N/N/N
-TARC             +6.5%  23-Jul-26        -       -  N/N/N
-LXCHEM           +4.8%  23-Jul-26        -       -  Y/Y/Y
-GRAPHITE         +4.5%  23-Jul-26        -       -  Y/N/N
+KRISHANA         +8.4%  23-Jul-26   -82.3%  -80.0%  N/N/N
+SURYODAY         +7.2%  23-Jul-26    +0.1%  +22.3%  Y/Y/Y
+CHEMPLASTS       +6.8%  23-Jul-26    -3.9%  -19.3%  N/N/N
+TARC             +6.5%  23-Jul-26    -7.0%  -13.2%  N/N/N
+LXCHEM           +4.8%  23-Jul-26    +8.7%  +22.0%  Y/Y/Y
+GRAPHITE         +4.5%  23-Jul-26    -9.1%  -15.5%  Y/N/N
 
 PERSISTENT EP
 ------------------------------------------------------------
 TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
 -------------------------------------------------------------------------------
-GANDHAR         +19.4%  06-May-26      6       -       -  Y/Y/Y
-TANLA           +10.1%  27-Apr-26      3       -       -  Y/Y/Y
-PANAMAPET        +9.6%  18-Jun-26      3       -       -  Y/Y/Y
-SPECTRUM         +9.2%  06-Jul-26      2       -       -  Y/Y/Y
-TIPSMUSIC        +8.6%  23-Apr-26      4       -       -  N/N/Y
-SOTL             +8.2%  03-Jun-26      8       -       -  Y/Y/Y
-AMAGI            +7.1%  17-Jun-26      8       -       -  Y/Y/Y
-LOTUSDEV         +6.7%  21-Jul-26      2       -       -  Y/Y/Y
-THANGAMAYL       +6.1%  04-Jun-26      7       -       -  Y/Y/Y
-ROUTE            +5.9%  27-Apr-26      3       -       -  Y/Y/Y
-BAJAJCON         +5.0%  10-Apr-26     15       -       -  N/N/Y
-CPPLUS           +4.8%  25-Mar-26     18       -       -  N/Y/Y
-HEG              +4.2%  27-Mar-26      9       -       -  Y/Y/Y
-RUBICON          +4.0%  09-Apr-26     15       -       -  Y/Y/Y
-JINDRILL         +3.7%  07-Apr-26      9       -       -  Y/N/Y
-MAPMYINDIA       +3.6%  02-Jul-26      3       -       -  Y/Y/Y
-AEROFLEX         +3.2%  24-Mar-26     22       -       -  N/N/Y
-RAIN             +3.1%  11-May-26     11       -       -  Y/Y/Y
-MPSLTD           +3.0%  15-May-26      3       -       -  Y/Y/Y
+GANDHAR         +19.4%  06-May-26      6  +44.8%  +69.6%  Y/Y/Y
+TANLA           +10.1%  27-Apr-26      3   +4.9%  +13.1%  Y/Y/Y
+PANAMAPET        +9.6%  18-Jun-26      3  +26.4%  +65.9%  Y/Y/Y
+SPECTRUM         +9.2%  06-Jul-26      2  +23.3%  +85.7%  Y/Y/Y
+TIPSMUSIC        +8.6%  23-Apr-26      4  -10.9%   -8.9%  N/N/Y
+SOTL             +8.2%  03-Jun-26      8   +1.5%  +60.7%  Y/Y/Y
+AMAGI            +7.1%  17-Jun-26      8  +48.0%  +59.6%  Y/Y/Y
+LOTUSDEV         +6.7%  21-Jul-26      2  +15.2%   +9.8%  Y/Y/Y
+THANGAMAYL       +6.1%  04-Jun-26      7  +14.9%  +67.9%  Y/Y/Y
+ROUTE            +5.9%  27-Apr-26      3   +2.9%  +11.4%  Y/Y/Y
+BAJAJCON         +5.0%  10-Apr-26     15  -12.5%  +14.3%  N/N/Y
+CPPLUS           +4.8%  25-Mar-26     18   -4.5%  +49.1%  N/Y/Y
+HEG              +4.2%  27-Mar-26      9  +10.0%  -10.9%  Y/Y/Y
+RUBICON          +4.0%  09-Apr-26     15  +21.8%  +53.7%  Y/Y/Y
+JINDRILL         +3.7%  07-Apr-26      9   -7.5%   +7.2%  Y/N/Y
+MAPMYINDIA       +3.6%  02-Jul-26      3  +15.6%  +10.8%  Y/Y/Y
+AEROFLEX         +3.2%  24-Mar-26     22   -7.8%  +44.0%  N/N/Y
+RAIN             +3.1%  11-May-26     11   +2.8%  +66.4%  Y/Y/Y
+MPSLTD           +3.0%  15-May-26      3  +35.7%  +56.5%  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------

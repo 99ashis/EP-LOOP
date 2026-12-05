@@ -1,5 +1,4 @@
 SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
-KOPRAN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-25,289.52,3,297.8,4.14
-SAILIFE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-06,1785.1,13,1877.5,1.42
-ABREL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-12,1198.0,10,1307.2,1.18
-HINDOILEXP,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-12,188.79,,,
+HEGAM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-01,331.8,1,376.9,13.59
+KOPRAN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-25,289.52,5,297.8,4.14
+GREAVESCOT,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-11-17,243.5,,,
