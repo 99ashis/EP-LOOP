@@ -1,0 +1,16 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+AIAENG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-26,4143.4,1,4428.1,6.87
+FDC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-26,403.15,1,429.55,6.55
+MINDACORP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-22,574.65,3,623.85,4.86
+KIRLOSENG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,1740.2,8,1830.0,4.52
+WOCKPHARMA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,1716.9,15,1771.0,4.16
+WEWORK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,573.9,4,590.95,4.03
+DIAMONDYD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-26,1110.7,1,1144.65,3.06
+JWL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-25,296.3,2,298.5,3.02
+KTKBANK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-20,263.8,5,271.85,1.61
+MARINE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,236.47,23,247.92,1.08
+ENRIN,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-20,3459.6,,,
+MAYURUNIQ,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-20,692.25,,,
+TATACOMM,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-20,1775.6,,,
+UFBL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-20,400.8,,,
+JARO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-13,484.9,,,

@@ -1,0 +1,7 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+UNICHEMLAB,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-10,437.4,1,462.6,5.76
+INNOVACAP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-04,844.4,27,950.75,4.47
+ELECTHERM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-10,1146.8,1,1182.65,3.13
+VEDL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-04,294.65,27,304.9,1.87
+PANACEABIO,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-04,520.3,,,
+ZEEL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-04,104.42,,,

@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+RATNAVEER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-04,175.55,7,178.36,6.6
+QUICKHEAL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-08,214.51,3,215.44,3.85
+OIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-12,490.95,1,507.1,3.29
+ATHERENERG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,820.25,22,951.95,3.0
+ADANIENSOL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,1157.9,21,1318.2,2.64
+PTC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-28,205.71,10,206.46,2.24
+SCI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-16,288.93,18,331.75,1.97
+GRWRHITECH,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-06,5044.0,,,
+BBOX,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-28,639.85,,,
+INTELLECT,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-28,753.95,,,
+JAINREC,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-28,447.5,,,
+RRKABEL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-28,1609.0,,,

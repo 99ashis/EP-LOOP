@@ -1,0 +1,59 @@
+EP DAILY ALERT — 22-Jul-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+DATAPATTNS      +12.7%  22-Jul-26        -       -  N/N/Y
+WAKEFIT         +11.9%  22-Jul-26        -       -  N/N/N
+UFLEX           +11.6%  22-Jul-26        -       -  Y/Y/Y
+PNGJL            +6.0%  22-Jul-26        -       -  Y/Y/Y
+CRISIL           +4.5%  22-Jul-26        -       -  Y/Y/Y
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+MPSLTD          +20.0%  15-May-26      2       -       -  Y/Y/Y
+CYIENTDLM       +12.1%  22-Apr-26      9       -       -  Y/Y/Y
+HUHTAMAKI       +10.5%  21-Jul-26      1       -       -  Y/Y/Y
+LOTUSDEV         +9.8%  21-Jul-26      1       -       -  Y/Y/Y
+M&MFIN           +8.1%  24-Jun-26      4       -       -  Y/Y/Y
+NEPHROPLUS       +7.4%  15-May-26      2       -       -  N/N/Y
+BLUESTONE        +6.5%  21-Jul-26      1       -       -  Y/Y/Y
+COSMOFIRST       +4.4%  23-Jun-26      2       -       -  Y/Y/Y
+GANDHAR          +4.0%  06-May-26      5       -       -  Y/Y/Y
+CHENNPETRO       +4.0%  16-Mar-26     19       -       -  Y/Y/Y
+RRKABEL          +3.7%  28-Apr-26     10       -       -  Y/Y/Y
+APOLLO           +3.7%  09-Apr-26     16       -       -  N/N/Y
+SENCO            +3.7%  06-Apr-26     12       -       -  Y/Y/Y
+AMAGI            +3.5%  17-Jun-26      7       -       -  Y/Y/Y
+KALYANKJIL       +3.3%  15-Jun-26      7       -       -  Y/Y/Y
+CARTRADE         +3.1%  06-May-26     11       -       -  N/Y/Y
+NILKAMAL         +3.0%  17-Jul-26      2       -       -  Y/Y/Y
+KERNEX           +3.0%  29-May-26     11       -       -  N/Y/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+AEGISLOG         +2.9%  11-Jun-26      6     +45.9%
+NESTLEIND        +2.9%  21-Apr-26     15      +8.2%
+PREMEXPLN        +2.7%  22-Apr-26      4     +26.1%
+SHAREINDIA       +2.6%  07-Jul-26      3     +15.7%
+RAMCOSYS         +2.5%  22-May-26      5     +73.8%
+AEGISVOPAK       +2.5%  12-Jun-26      5     +35.7%
+SKYGOLD          +2.4%  29-Apr-26      7     +46.4%
+STYLAMIND        +2.2%  07-May-26      7     +36.1%
+STALLION         +2.2%  19-May-26     11     +51.2%
+POONAWALLA       +2.1%  19-Jun-26      8     +10.8%
+TBZ              +1.8%  29-May-26      4     +59.8%
+ENTERO           +1.8%  24-Jun-26      4      +6.5%
+BOSCHLTD         +1.7%  08-Apr-26     16     +15.7%
+SHAILY           +1.4%  23-Apr-26     19     +31.9%
+ANANTRAJ         +1.2%  27-Apr-26     11     +23.1%
+HONASA           +1.2%  27-May-26      4      +8.7%
+ONESOURCE        +1.2%  13-Apr-26     14      +8.2%
+ECLERX           +1.2%  03-Jul-26      4     +30.8%
+JINDALSAW        +1.1%  11-Mar-26     15     +33.9%

@@ -1,0 +1,14 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+DYCL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,366.55,5,377.4,6.76
+EBGNG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-22,548.75,3,565.75,6.34
+M&MFIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-24,310.85,1,328.55,5.69
+TALBROAUTO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-22,359.05,23,406.5,5.27
+SKMEGGPROD,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-02,232.77,17,276.01,2.99
+RPTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-16,662.6,7,780.9,2.47
+HDBFS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,695.1,8,743.55,1.88
+BORORENEW,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-03,544.6,16,615.7,1.73
+THOMASCOOK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-08,104.82,13,111.5,1.39
+GOKEX,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-18,784.1,,,
+SPAL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-18,920.95,,,
+AEGISLOG,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-11,925.9,,,
+EPACKPEB,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-11,227.27,,,

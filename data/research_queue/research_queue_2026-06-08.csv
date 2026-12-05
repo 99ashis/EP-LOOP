@@ -1,0 +1,10 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+CAPLIPOINT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-14,2023.8,16,2111.0,3.83
+BALAMINES,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-04,1455.5,24,2090.9,2.33
+ASTEC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,623.5,47,771.25,1.75
+STYLAMIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-07,2634.8,21,3101.3,1.57
+SHADOWFAX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,188.57,15,203.1,1.01
+MINDACORP,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-22,574.65,,,
+NIBE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-22,1450.5,,,
+RAMCOSYS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-22,469.9,,,
+SFL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-22,638.5,,,

@@ -1,7 +1,7 @@
-SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,ANCHOR_DATE,ANCHOR_CLOSE,SESSIONS_SINCE_ANCHOR,CLOSE,PCT_MOVE_VS_PREV,VOLUME_MULTIPLE
-QUADFUTURE,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-21,405.35,18,491.95,1.52,0.8166748934143725
-SHREEPUSHK,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-24,426.9,17,506.95,1.1,1.361994039927817
-TNPETRO,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-31,120.77,12,127.72,1.6,0.6020724386388444
-SSWL,3rd Sustained occurrence for this anchor — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-09-01,357.25,11,350.05,3.26,0.8964006104049067
-SAMHI,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-10,160.2,4,160.27,4.94,4.0858582761989
-EMUDHRA,1st Persistent pivot for this anchor — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-15,592.85,2,642.3,8.34,95.17740845192357
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+RACLGEAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-09-11,1756.7,2,1852.4,5.54
+PNB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-20,111.76,41,116.8,1.83
+ASIANENE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-17,425.25,21,494.1,1.82
+FINCABLES,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-08-11,1207.85,25,1362.6,1.69
+NOVARTIND,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-09-08,1822.0,,,
+TNPETRO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-09-01,132.35,,,

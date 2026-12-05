@@ -1,0 +1,11 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ICIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,405.85,4,433.9,10.29
+GREAVESCOT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-22,212.55,2,213.98,4.1
+POKARNA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-23,1089.8,1,1132.4,3.91
+TRENT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-17,3102.8,5,3247.0,3.31
+PACEDIGITK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-23,206.08,1,212.77,3.25
+METROPOLIS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-08,549.5,32,553.2,1.83
+MSTCLTD,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-04,531.85,14,670.55,1.82
+AURIONPRO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,852.55,7,901.15,1.64
+VIJAYA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-08,1278.9,32,1312.6,1.39
+AMAGI,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-17,498.75,,,

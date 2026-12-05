@@ -1,0 +1,19 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+SPARC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-25,131.45,7,136.16,7.74
+SHARDACROP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-07,977.65,1,1052.4,7.65
+GRSE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,2359.3,4,2477.4,7.47
+EPL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,215.23,4,227.91,6.53
+AEROFLEX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-24,252.09,8,261.61,6.48
+KAJARIACER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,991.8,4,1058.95,6.09
+SENCO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-06,323.45,2,334.0,5.71
+JINDALSAW,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-11,198.04,17,200.04,4.79
+GALLANTT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-07,642.15,1,671.05,4.5
+PCBL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-25,269.75,7,269.76,3.75
+CPPLUS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-25,1809.4,7,1899.8,3.72
+EIEL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,163.57,4,171.08,3.66
+ANTHEM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-27,681.45,6,690.7,3.52
+KSB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-18,811.3,12,852.25,2.33
+GUJALKALI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-19,486.5,11,587.6,1.39
+GMDCLTD,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-20,575.7,10,600.25,1.21
+GANECOS,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-03-30,851.85,,,
+DEEPINDS,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-03-20,409.75,,,

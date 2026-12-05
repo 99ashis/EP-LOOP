@@ -1,92 +1,119 @@
 """
-Builds the JSON data files consumed by the GitHub Pages calendar site
-(docs/index.html):
+JSON files for the GitHub Pages site (docs/index.html):
 
-  docs/data/<date>.json  — full detail for one day, all 5 sections
-  docs/data/index.json   — running summary (counts per category, per day)
-                            across every day the pipeline has processed,
-                            so the calendar can render instantly without
-                            fetching every individual day's file.
-
-Derived FROM the engineering daily_output DataFrame — same source of truth
-as text_report.py, just a different shape for the website to consume.
+  docs/data/<date>.json         Calendar tab: that day's NEW / PERSISTENT /
+                                SUSTAINED EPs with tags (FAILED/EXPIRED are
+                                never shown — requirement R3)
+  docs/data/index.json          {date: {new, persistent, sustained}} counts
+  docs/data/active/<date>.json  Active EPs tab: every live anchor that day
+  docs/data/active_index.json   {date: count}
+  docs/data/rs/<date>.json      RS Leaders tab: that day's list
+  docs/data/rs_index.json       {date: count}
 """
 from __future__ import annotations
 
 import json
+import math
 from datetime import date
 
 import pandas as pd
 
 from src import config
 
-LABEL_TO_KEY = {
-    config.STATUS_NEW: "new",
-    config.STATUS_PERSISTENT: "persistent",
-    config.STATUS_RETRO_NEW: "retro",
-    config.STATUS_SUSTAINED: "sustained",
-    config.STATUS_FIZZLE: "fizzle",
-}
+SECTION_KEYS = {config.STATUS_NEW: "new", config.STATUS_PERSISTENT: "persistent", config.STATUS_SUSTAINED: "sustained"}
+
+
+def _clean(v):
+    if v is None:
+        return None
+    if isinstance(v, pd.Timestamp):
+        return None if pd.isna(v) else v.strftime("%Y-%m-%d")
+    if isinstance(v, float):
+        return None if math.isnan(v) else round(v, 2)
+    if hasattr(v, "item"):          # numpy scalar
+        return _clean(v.item())
+    try:
+        if pd.isna(v):
+            return None
+    except (TypeError, ValueError):
+        pass
+    return v
+
+
+def _dma(row, prefix=""):
+    return {str(n): _clean(row.get(f"{prefix}ABOVE_{n}DMA")) for n in config.DMA_WINDOWS}
+
+
+def _dist(row, prefix=""):
+    return {str(n): _clean(row.get(f"{prefix}DIST_{n}DMA")) for n in config.DMA_WINDOWS}
 
 
 def _entry(row: pd.Series) -> dict:
-    pct = row.get("PCT_MOVE_VS_PREV")
-    anchor_date = row.get("ANCHOR_DATE")
-    entry = {
-        "ticker": row["SYMBOL"],
-        "pct": None if pct is None or pd.isna(pct) else round(float(pct), 2),
-        "anchor_date": None if anchor_date is None or pd.isna(anchor_date)
-        else pd.Timestamp(anchor_date).strftime("%d-%b-%y"),
-    }
     label = row["LABEL"]
-    if label == config.STATUS_PERSISTENT:
-        entry["count"] = int(row["PERSISTENT_COUNT"])
-    elif label == config.STATUS_SUSTAINED:
-        entry["count"] = int(row["SUSTAINED_COUNT"])
-
-    if label in config.RESULTS_ELIGIBLE_LABELS:
-        context = row.get("CATALYST_CONTEXT")
-        if context is not None and not (isinstance(context, float) and pd.isna(context)):
-            result_date = row.get("RESULT_DATE")
-            days = row.get("DAYS_TO_OR_SINCE_RESULTS")
-            entry["results"] = {
-                "context": context,
-                "result_date": None if result_date is None or pd.isna(result_date) else result_date,
-                "days": None if days is None or pd.isna(days) else int(days),
-            }
-    return entry
-
-
-def build_day_detail(daily_output: pd.DataFrame, as_of: date) -> dict:
-    sections = {key: [] for key in LABEL_TO_KEY.values()}
-    if not daily_output.empty:
-        for _, row in daily_output.iterrows():
-            key = LABEL_TO_KEY.get(row["LABEL"])
-            if key:
-                sections[key].append(_entry(row))
-    return {"date": as_of.isoformat(), "sections": sections}
+    e = {
+        "ticker": row["SYMBOL"], "pct": _clean(row["PCT_MOVE"]), "close": _clean(row["CLOSE"]),
+        "new_ep_date": _clean(pd.Timestamp(row["NEW_EP_DATE"])) if pd.notna(row.get("NEW_EP_DATE")) else None,
+        "tv_cr": _clean(row.get("TRADED_VALUE_CR")),
+    }
+    if label == config.STATUS_NEW:
+        e["vol_x"] = _clean(row.get("VOLUME_MULTIPLE"))
+        e["cs"] = _clean(row.get("CLOSE_STRENGTH"))
+    if label in (config.STATUS_PERSISTENT, config.STATUS_SUSTAINED):
+        e["count"] = int(row["PERSISTENT_COUNT"] if label == config.STATUS_PERSISTENT else row["SUSTAINED_COUNT"])
+        e["sessions"] = _clean(row.get("SESSIONS_SINCE_NEW_EP"))
+        e["vs_new_ep"] = _clean(row.get("PCT_VS_NEW_EP_CLOSE"))
+    if label in (config.STATUS_NEW, config.STATUS_PERSISTENT):
+        e["rs30"], e["rs60"] = _clean(row.get("RS30")), _clean(row.get("RS60"))
+        e["dma"], e["dma_dist"] = _dma(row), _dist(row)
+        if pd.notna(row.get("RESULT_DATE")):
+            e["results"] = {"date": _clean(pd.Timestamp(row["RESULT_DATE"])), "offset": _clean(row.get("RESULT_OFFSET"))}
+        if label == config.STATUS_PERSISTENT and bool(row.get("STRONG_PIVOT")):
+            e["strong"] = True
+    return e
 
 
-def build_day_summary(day_detail: dict) -> dict:
-    return {key: len(entries) for key, entries in day_detail["sections"].items()}
+def _write(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, separators=(",", ":")))
 
 
-def save_day_json(day_detail: dict, as_of: date) -> None:
-    config.SITE_DATA_DIR.mkdir(parents=True, exist_ok=True)
-    path = config.SITE_DATA_DIR / f"{as_of.isoformat()}.json"
-    path.write_text(json.dumps(day_detail, indent=2))
+def _update_index(name: str, key: str, value) -> None:
+    path = config.SITE_DATA_DIR / name
+    idx = json.loads(path.read_text()) if path.exists() else {}
+    idx[key] = value
+    path.write_text(json.dumps(dict(sorted(idx.items())), separators=(",", ":")))
 
 
-def update_index(day_summary: dict, as_of: date) -> None:
-    config.SITE_DATA_DIR.mkdir(parents=True, exist_ok=True)
-    index_path = config.SITE_DATA_DIR / "index.json"
-    index = json.loads(index_path.read_text()) if index_path.exists() else {}
-    index[as_of.isoformat()] = day_summary
-    index_path.write_text(json.dumps(index, indent=2, sort_keys=True))
+def save_day(output: pd.DataFrame, active: pd.DataFrame, leaders: pd.DataFrame, as_of: date) -> None:
+    key = as_of.isoformat()
+    sections = {k: [] for k in SECTION_KEYS.values()}
+    for _, row in output.iterrows():
+        k = SECTION_KEYS.get(row["LABEL"])
+        if k:
+            sections[k].append(_entry(row))
+    _write(config.SITE_DATA_DIR / f"{key}.json", {"date": key, "sections": sections})
+    _update_index("index.json", key, {k: len(v) for k, v in sections.items()})
 
+    act = []
+    for _, r in active.iterrows():
+        act.append({
+            "ticker": r["SYMBOL"], "new_ep_date": _clean(pd.Timestamp(r["NEW_EP_DATE"])),
+            "new_ep_close": _clean(r["NEW_EP_CLOSE"]), "close": _clean(r["CLOSE"]),
+            "vs_new_ep": _clean(r["PCT_VS_NEW_EP_CLOSE"]),
+            "p": int(r["PERSISTENT_COUNT"]), "s": int(r["SUSTAINED_COUNT"]),
+            "sessions": _clean(r["SESSIONS_SINCE_NEW_EP"]), "left": _clean(r["SESSIONS_LEFT"]),
+            "at": {"rs30": _clean(r.get("NEP_RS30")), "rs60": _clean(r.get("NEP_RS60")), "dma": _dma(r, "NEP_")},
+            "now": {"rs30": _clean(r.get("NOW_RS30")), "rs60": _clean(r.get("NOW_RS60")), "dma": _dma(r, "NOW_")},
+        })
+    _write(config.SITE_ACTIVE_DIR / f"{key}.json", {"date": key, "rows": act})
+    _update_index("active_index.json", key, len(act))
 
-def build_and_save_site_data(daily_output: pd.DataFrame, as_of: date) -> None:
-    """One call from run_daily.py does all three steps."""
-    detail = build_day_detail(daily_output, as_of)
-    save_day_json(detail, as_of)
-    update_index(build_day_summary(detail), as_of)
+    rs = []
+    for _, r in leaders.iterrows():
+        rs.append({
+            "ticker": r["SYMBOL"], "close": _clean(r["CLOSE"]), "rs30": _clean(r["RS30"]), "rs60": _clean(r["RS60"]),
+            "avg_tv_cr": _clean(r["AVG_TRADED_VALUE_CR"]), "from_high": _clean(r["PCT_FROM_52W_HIGH"]),
+            "dma": _dma(r), "active_ep": bool(r["HAS_ACTIVE_EP"]),
+        })
+    _write(config.SITE_RS_DIR / f"{key}.json", {"date": key, "rows": rs})
+    _update_index("rs_index.json", key, len(rs))

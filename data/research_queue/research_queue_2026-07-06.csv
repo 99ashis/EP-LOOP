@@ -1,0 +1,17 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+DIGITIDE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-03,102.22,1,120.55,17.93
+MPSLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,1832.8,34,2011.3,6.08
+RELTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,170.75,10,177.2,5.68
+VERANDA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-13,239.25,36,259.53,5.12
+SHAKTIPUMP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-24,591.1,7,599.55,4.43
+MOSCHIP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-03,223.55,1,231.99,3.78
+NACLIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-19,193.8,10,223.62,2.39
+THANGAMAYL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-04,5520.6,21,6283.0,2.01
+CERA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-08,5782.0,39,6571.0,1.72
+VENUSPIPES,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-19,1546.1,10,1811.5,1.59
+HONASA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-27,419.95,26,468.9,1.55
+AADHARHFC,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-19,515.1,,,
+AEROENTER,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-19,135.87,,,
+ITCHOTELS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-19,170.92,,,
+POONAWALLA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-19,426.7,,,
+RML,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-19,1121.15,,,

@@ -1,0 +1,45 @@
+EP DAILY ALERT — 01-Apr-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+GRSE            +19.6%  01-Apr-26        -       -  N/N/-
+EIEL            +16.5%  01-Apr-26        -       -  N/N/-
+ZAGGLE          +16.0%  01-Apr-26        -       -  N/N/-
+MAZDOCK         +12.2%  01-Apr-26        -       -  N/N/-
+COCHINSHIP      +12.2%  01-Apr-26        -       -  N/N/-
+GODREJIND       +11.1%  01-Apr-26        -       -  N/N/-
+KNRCON           +9.5%  01-Apr-26        -       -  N/N/-
+DMART            +7.9%  01-Apr-26        -       -  Y/Y/-
+KAJARIACER       +7.8%  01-Apr-26        -       -  N/N/-
+EPL              +4.8%  01-Apr-26        -       -  Y/Y/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+GANECOS         +20.0%  30-Mar-26      1       -       -  Y/Y/-
+RPSGVENT        +18.3%  25-Mar-26      2       -       -  Y/Y/-
+BLS              +8.4%  24-Mar-26      1       -       -  N/N/-
+NOCIL            +6.6%  23-Mar-26      1       -       -  Y/Y/-
+BLISSGVS         +6.4%  25-Mar-26      1       -       -  Y/Y/-
+ANGELONE         +5.7%  18-Mar-26      2       -       -  Y/N/-
+CGCL             +5.7%  10-Mar-26      2       -       -  Y/N/-
+NLCINDIA         +5.4%  12-Mar-26      2       -       -  Y/Y/-
+CHENNPETRO       +5.2%  16-Mar-26      3       -       -  N/Y/-
+ADANIPOWER       +4.4%  12-Mar-26      2       -       -  Y/Y/-
+GRAPHITE         +4.3%  27-Mar-26      1       -       -  N/N/-
+DEEPINDS         +4.0%  20-Mar-26      2       -       -  Y/Y/-
+GUJALKALI        +4.0%  19-Mar-26      3       -       -  Y/Y/-
+KSB              +3.9%  18-Mar-26      1       -       -  Y/Y/-
+APOLLOPIPE       +3.2%  11-Mar-26      3       -       -  Y/Y/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+GMDCLTD          +2.5%  20-Mar-26      1      +0.8%
+BAYERCROP        +2.1%  20-Mar-26      1      +0.6%
+DOMS             +2.0%  20-Mar-26      3      +2.9%

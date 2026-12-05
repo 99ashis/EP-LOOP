@@ -3,252 +3,157 @@ EP DAILY ALERT — 05-Nov-26
 
 NEW EP
 ------------------------------------------------------------
-TICKER            % CHANGE    ANCHOR DATE    RESULTS                               
------------------------------------------------------------------------------------
-AGARIND           +20.00%     05-Nov-26      Pre-results (8d) - reports 13-Nov-26  
-ASHOKLEY          +10.50%     05-Nov-26      Pre-results (9d) - reports 14-Nov-26  
-ASKAUTOLTD        +8.31%      05-Nov-26      No nearby results                     
-BLUEJET           +8.37%      05-Nov-26      No nearby results                     
-DEVYANI           +8.87%      05-Nov-26      No nearby results                     
-ENTERO            +5.35%      05-Nov-26      No nearby results                     
-FIVESTAR          +8.23%      05-Nov-26      No nearby results                     
-GHCLTEXTIL        +5.38%      05-Nov-26      No nearby results                     
-GUJALKALI         +7.34%      05-Nov-26      No nearby results                     
-HARIOMPIPE        +11.36%     05-Nov-26      No nearby results                     
-JKTYRE            +8.74%      05-Nov-26      No nearby results                     
-KSHINTL           +9.51%      05-Nov-26      No nearby results                     
-LGEINDIA          +5.11%      05-Nov-26      No nearby results                     
-MODIS             +10.39%     05-Nov-26      No nearby results                     
-ORKLAINDIA        +8.34%      05-Nov-26      No nearby results                     
-PARAGMILK         +10.88%     05-Nov-26      No nearby results                     
-PDSL              +11.85%     05-Nov-26      No nearby results                     
-POKARNA           +20.00%     05-Nov-26      No nearby results                     
-SIYSIL            +7.06%      05-Nov-26      No nearby results                     
-SOBHA             +8.75%      05-Nov-26      No nearby results                     
-TARC              +10.82%     05-Nov-26      Pre-results (7d) - reports 12-Nov-26  
-TECHNOE           +6.60%      05-Nov-26      Pre-results (7d) - reports 12-Nov-26  
-UNOMINDA          +11.54%     05-Nov-26      No nearby results                     
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+POKARNA         +20.0%  05-Nov-26    -7.5%       -  N/N/N
+GYFTR           +15.7%  05-Nov-26    +7.7%       -  Y/Y/-
+IXIGO           +13.2%  05-Nov-26    -9.8%       -  N/N/N
+MBEL            +11.8%  05-Nov-26    +2.2%       -  N/N/N
+UNOMINDA        +11.5%  05-Nov-26    -2.1%       -  Y/Y/Y
+TARC            +10.8%  05-Nov-26   -12.7%       -  N/N/N
+ASHOKLEY        +10.5%  05-Nov-26    -4.4%       -  Y/N/N
+DEVYANI          +8.9%  05-Nov-26   -16.7%       -  N/N/N
+SOBHA            +8.8%  05-Nov-26    -1.7%       -  Y/N/N
+JKTYRE           +8.7%  05-Nov-26    -3.6%       -  Y/N/N
+BLUEJET          +8.4%  05-Nov-26    -7.8%       -  Y/N/N
+PRICOLLTD        +7.6%  05-Nov-26   -10.2%       -  Y/N/N
+BALKRISIND       +7.0%  05-Nov-26    +1.6%       -  Y/Y/Y
+MRF              +6.7%  05-Nov-26    -5.1%       -  N/N/N
+MOTHERSON        +5.3%  05-Nov-26    -1.7%       -  Y/N/Y
+BUILDPRO         +4.3%  05-Nov-26   -85.4%       -  N/N/N
+BERGEPAINT       +4.1%  05-Nov-26    +8.1%       -  Y/Y/N
 
 PERSISTENT EP
 ------------------------------------------------------------
-TICKER            % CHANGE    ANCHOR DATE    PERSISTENT COUNT  RESULTS                               
------------------------------------------------------------------------------------------------------
-SANATHAN          +6.03%      04-Sep-26      3                 No nearby results                     
-AIIL              +10.40%     11-Sep-26      1                 No nearby results                     
-PATANJALI         +6.98%      16-Sep-26      3                 No nearby results                     
-PRINCEPIPE        +6.88%      12-Oct-26      2                 No nearby results                     
-IXIGO             +13.23%     19-Oct-26      1                 No nearby results                     
-GYFTR             +15.67%     02-Nov-26      1                 Pre-results (8d) - reports 13-Nov-26  
-PSPPROJECT        +5.62%      02-Nov-26      1                 No nearby results                     
-FAZE3Q            +4.07%      04-Nov-26      1                 No nearby results                     
-ROLEXRINGS        +8.92%      04-Nov-26      1                 No nearby results                     
-
-RETRO NEW EP
-------------------------------------------------------------
-TICKER            % CHANGE    ANCHOR DATE  
--------------------------------------------
-GUJTHEM                       07-Sep-26    
-HATSUN                        26-Aug-26    
-HERANBA                       25-Sep-26    
-KAMATHOTEL                    06-Oct-26    
-KRBL                          26-Aug-26    
-OPTIEMUS                      15-Sep-26    
-SHREEPUSHK                    25-Aug-26    
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+PARAGMILK       +10.9%  21-Aug-26     11   +7.6%       -  Y/Y/Y         Results 03-Nov-26 (2d ago)
+AIIL            +10.4%  10-Mar-26     14   -7.4%       -  N/N/N
+KSHINTL          +9.5%  27-May-26     11   -4.1%       -  Y/N/Y
+EIMCOELECO       +9.1%  22-Jun-26      7   +1.2%       -  Y/Y/Y
+ROLEXRINGS       +8.9%  06-Aug-26     10   +9.7%       -  Y/Y/Y
+RGL              +8.6%  14-Aug-26      7  -11.6%       -  N/N/Y
+ASKAUTOLTD       +8.3%  03-Aug-26      8  -11.1%       -  N/N/Y
+V2RETAIL         +8.2%  02-Nov-26      1  -28.9%       -  N/N/N
+MOTILALOFS       +8.1%  17-Aug-26      6   +2.2%       -  Y/Y/Y
+CYIENTDLM        +8.0%  22-Apr-26     24  -17.0%       -  N/N/Y
+LUMAXTECH        +7.4%  11-Aug-26      4   +1.9%       -  Y/Y/Y
+EMUDHRA          +7.1%  27-Oct-26      1  -45.4%       -  N/N/N
+SHRINGARMS       +7.1%  12-Oct-26      4  +40.5%       -  Y/Y/Y         Results 04-Nov-26 (1d ago)
+AGIIL            +7.0%  27-Oct-26      3   -4.1%       -  Y/N/N         Results 06-Nov-26 (in 1d)
+PATANJALI        +7.0%  16-Sep-26      4   -2.7%       -  Y/Y/Y
+PRINCEPIPE       +6.9%  04-Nov-26      1  +12.3%       -  Y/Y/Y         Results 03-Nov-26 (2d ago)
+WELENT           +6.6%  21-Aug-26      9  -13.3%       -  N/N/Y         Results 05-Nov-26 (today)
+SUDEEPPHRM       +6.6%  29-May-26     16   -2.0%       -  Y/N/Y
+ZENSARTECH       +6.1%  29-Oct-26      1  +22.5%       -  Y/Y/Y
+BBOX             +6.1%  28-Apr-26     25   -2.5%       -  N/Y/N
+NEOGEN           +5.9%  22-Apr-26     21   -3.3%       -  N/N/Y
+KALYANKJIL       +5.8%  15-Jun-26     16   -8.6%       -  N/N/N
+SPARC            +5.8%  25-Mar-26     19   -5.1%       -  Y/N/N
+ENTERO           +5.3%  24-Jun-26     13   -6.9%       -  Y/N/Y
+WOCKPHARMA       +4.8%  06-May-26     17  -12.8%       -  N/N/N
+VOLTAS           +4.8%  28-Oct-26      1   -6.4%       -  Y/N/N
+ANGELONE         +4.5%  18-Mar-26     18   +5.8%       -  Y/Y/Y
+SENORES          +4.5%  15-May-26     19  -18.1%       -  N/N/N
+TATAELXSI        +4.4%  13-Oct-26      3  +14.6%       -  Y/Y/Y
+CARTRADE         +4.4%  06-May-26     23  -14.2%       -  N/N/N
+HONASA           +4.3%  27-May-26      6   -2.1%       -  Y/N/Y
+CPPLUS           +4.3%  25-Mar-26     30  +15.3%       -  N/Y/Y
+INDIACEM         +4.3%  21-Oct-26      1   -3.2%       -  Y/Y/N
+DALBHARAT        +4.2%  02-Nov-26      1  -19.9%       -  N/N/N
+KTKBANK          +4.1%  20-May-26     11   -0.8%       -  N/N/Y
+BRIGADE          +4.1%  09-Jul-26      8  -10.7%       -  N/N/N
+FAZE3Q           +4.1%  04-Nov-26      1  +27.0%       -  Y/Y/Y
+SHADOWFAX        +4.0%  15-May-26     22   +2.9%       -  N/Y/Y
+NAUKRI           +4.0%  07-Jul-26      9   -9.3%       -  N/N/N
+MARKSANS         +4.0%  23-Apr-26     21  -10.4%       -  N/N/Y
+MEESHO           +4.0%  09-Apr-26     20   +2.9%       -  N/Y/Y
+THELEELA         +4.0%  15-Jun-26     11  +23.8%       -  Y/Y/Y
+RKFORGE          +4.0%  21-Apr-26     16   -2.3%       -  Y/Y/Y
+EMCURE           +3.9%  04-Nov-26      1   +7.9%       -  Y/Y/Y
+ASAHIINDIA       +3.8%  03-Nov-26      1   +3.9%       -  Y/Y/Y
+PWL              +3.8%  04-Jun-26     19   -5.1%       -  N/N/N
+BSOFT            +3.5%  13-Oct-26      3  +12.8%       -  Y/Y/Y
+KERNEX           +3.4%  29-May-26     26   -4.5%       -  Y/N/N
+KFINTECH         +3.3%  27-Oct-26      2   +0.4%       -  Y/Y/N
+HUDCO            +3.2%  04-Nov-26      1  -11.2%       -  N/N/N
+OPTIEMUS         +3.2%  24-Aug-26     11  +36.7%       -  Y/Y/Y         Results 05-Nov-26 (today)
+SHYAMMETL        +3.1%  27-Apr-26      9  +12.6%       -  Y/Y/Y
+INOXINDIA        +3.1%  10-Apr-26     26   -6.9%       -  N/N/N
+INDHOTEL         +3.1%  16-Oct-26      2  +14.4%       -  Y/Y/Y
+BOSCHLTD         +3.0%  08-Apr-26     10   +7.5%       -  Y/Y/Y
+MANINDS          +3.0%  08-Apr-26     30   -9.7%       -  N/N/Y
+PNB              +3.0%  20-Jul-26      3   +4.1%       -  Y/Y/Y
 
 SUSTAINED EP
 ------------------------------------------------------------
-TICKER            % CHANGE    ANCHOR DATE    SUSTAINED COUNT   RESULTS                               
------------------------------------------------------------------------------------------------------
-VSSL              +1.12%      27-Oct-26      2                 No nearby results                     
-WESTLIFE          +2.11%      23-Sep-26      5                 No nearby results                     
-PAYTM             +2.84%      25-Aug-26      2                 No nearby results                     
-SKYGOLD           +2.36%      12-Oct-26      1                 No nearby results                     
-KLBRENG-B         +1.67%      28-Aug-26      1                 No nearby results                     
-CYIENT            +1.43%      25-Aug-26      7                 No nearby results                     
-INNOVISION        +2.34%      31-Aug-26      1                 No nearby results                     
-MVGJL             +3.86%      01-Sep-26      7                 No nearby results                     
-SAKAR             +3.72%      01-Sep-26      9                 No nearby results                     
-HERITGFOOD        +1.81%      02-Sep-26      9                 No nearby results                     
-MARSONS           +2.21%      04-Sep-26      3                 Pre-results (8d) - reports 13-Nov-26  
-CHEMPLASTS        +2.11%      07-Sep-26      12                No nearby results                     
-WHEELS            +1.25%      08-Sep-26      10                No nearby results                     
-SHAREINDIA        +2.42%      09-Sep-26      5                 No nearby results                     
-KROSS             +2.58%      10-Sep-26      6                 No nearby results                     
-SAMHI             +3.76%      10-Sep-26      5                 No nearby results                     
-MOBIKWIK          +2.05%      11-Sep-26      5                 No nearby results                     
-HBLENGINE         +2.25%      17-Sep-26      9                 Pre-results (2d) - reports 07-Nov-26  
-POONAWALLA        +1.16%      18-Sep-26      2                 No nearby results                     
-SAMBHV            +1.67%      18-Sep-26      6                 No nearby results                     
-TIMEX             +3.89%      18-Sep-26      8                 No nearby results                     
-ISGEC             +3.06%      21-Sep-26      9                 No nearby results                     
-PROTEAN           +2.62%      21-Sep-26      4                 No nearby results                     
-MEESHO            +4.00%      22-Sep-26      1                 No nearby results                     
-FRONTSP           +1.14%      23-Sep-26      4                 No nearby results                     
-TEXINFRA          +2.02%      23-Sep-26      3                 No nearby results                     
-TCI               +1.09%      25-Sep-26      7                 No nearby results                     
-NUVAMA            +1.46%      05-Oct-26      4                 No nearby results                     
-SATIN             +1.69%      06-Oct-26      8                 No nearby results                     
-NELCAST           +2.09%      07-Oct-26      1                 No nearby results                     
-BSOFT             +3.46%      13-Oct-26      5                 No nearby results                     
-HCLTECH           +1.81%      13-Oct-26      5                 No nearby results                     
-SIMPLEXINF        +2.90%      14-Oct-26      1                 Pre-results (5d) - reports 10-Nov-26  
-TECHM             +2.23%      16-Oct-26      3                 No nearby results                     
-WIPRO             +1.98%      16-Oct-26      3                 No nearby results                     
-LTTS              +2.23%      21-Oct-26      5                 No nearby results                     
-IGIL              +1.23%      22-Oct-26      6                 No nearby results                     
-SUNTECK           +1.48%      22-Oct-26      5                 No nearby results                     
-INDOSTAR          +3.83%      26-Oct-26      1                 No nearby results                     
-ITCHOTELS         +1.87%      26-Oct-26      5                 No nearby results                     
-BAJEL             +1.72%      27-Oct-26      2                 No nearby results                     
-BBL               +1.46%      27-Oct-26      1                 No nearby results                     
-BHARATSE          +2.55%      27-Oct-26      2                 No nearby results                     
-ERIS              +1.23%      27-Oct-26      3                 No nearby results                     
-SONACOMS          +2.41%      27-Oct-26      4                 No nearby results                     
-PGEL              +2.30%      28-Oct-26      2                 No nearby results                     
-RAMKY             +1.98%      28-Oct-26      4                 No nearby results                     
-AURIONPRO         +2.34%      29-Oct-26      1                 No nearby results                     
-JSWENERGY         +2.42%      29-Oct-26      3                 No nearby results                     
-MANAKCOAT         +2.58%      29-Oct-26      1                 No nearby results                     
-TATACAP           +2.99%      29-Oct-26      4                 No nearby results                     
-DELHIVERY         +2.88%      02-Nov-26      2                 No nearby results                     
-EPIGRAL           +2.58%      02-Nov-26      1                 No nearby results                     
-MOLDTKPAC         +3.51%      02-Nov-26      1                 No nearby results                     
-RKFORGE           +3.95%      02-Nov-26      1                 No nearby results                     
-SKMEGGPROD        +3.48%      02-Nov-26      1                 No nearby results                     
-ASAHIINDIA        +3.80%      03-Nov-26      1                 No nearby results                     
-FUSION            +3.30%      03-Nov-26      1                 No nearby results                     
-KITEX             +3.77%      03-Nov-26      2                 No nearby results                     
-LAXMIINDIA        +1.23%      03-Nov-26      1                 Pre-results (8d) - reports 13-Nov-26  
-ARMANFIN          +1.43%      04-Nov-26      1                 No nearby results                     
-EMCURE            +3.92%      04-Nov-26      1                 No nearby results                     
-
-FIZZLE OUT EP
-------------------------------------------------------------
-TICKER            % CHANGE    ANCHOR DATE  
--------------------------------------------
-DEEPINDS          -1.86%      03-Sep-26    
-NOCIL             +0.12%      08-Sep-26    
-EPACKPEB          -1.76%      07-Oct-26    
-MANINFRA          +2.45%      28-Aug-26    
-PAUSHAKLTD        +0.53%      16-Oct-26    
-ARTEMISMED        +0.32%      04-Sep-26    
-UNIPARTS          -5.60%      28-Aug-26    
-RACLGEAR          +0.60%      11-Sep-26    
-GOCLCORP          +2.31%      17-Sep-26    
-DMCC              +1.37%      06-Oct-26    
-CHENNPETRO        -9.47%      09-Sep-26    
-GIPCL             +2.69%      25-Aug-26    
-INGERRAND         -1.30%      28-Aug-26    
-MIDHANI           -0.62%      08-Sep-26    
-SARDAEN           +1.77%      09-Sep-26    
-SOLARINDS         -4.50%      03-Sep-26    
-ELGIEQUIP         -2.66%      28-Aug-26    
-ASIANENE          -1.61%      08-Sep-26    
-DCBBANK           +4.76%      12-Oct-26    
-JINDALSAW         +2.31%      26-Aug-26    
-APOLLOPIPE        +0.50%      25-Aug-26    
-FACT              -0.58%      25-Aug-26    
-FMGOETZE          +2.75%      25-Aug-26    
-PARADEEP          +1.18%      25-Aug-26    
-QUESS             +0.55%      26-Aug-26    
-SBFC              +0.60%      26-Aug-26    
-WEL               +2.95%      26-Aug-26    
-BBTC              -0.19%      27-Aug-26    
-BOMDYEING         +2.00%      27-Aug-26    
-MASTEK            +2.02%      28-Aug-26    
-OMAXE             +0.42%      28-Aug-26    
-TEJASNET          -0.42%      28-Aug-26    
-ASHOKA            +2.45%      31-Aug-26    
-ULTRAMAR          +4.29%      31-Aug-26    
-CAPLIPOINT        +0.22%      01-Sep-26    
-DYCL              +6.58%      01-Sep-26    
-VTL               +0.96%      01-Sep-26    
-CENTENKA          +0.91%      02-Sep-26    
-INDOCO            +0.60%      02-Sep-26    
-NIACL             -1.19%      02-Sep-26    
-ALEMBICLTD        +3.28%      03-Sep-26    
-ANANTRAJ          +1.22%      03-Sep-26    
-BFUTILITIE        +1.83%      03-Sep-26    
-BRIGADE           +4.08%      03-Sep-26    
-HINDOILEXP        -0.53%      03-Sep-26    
-TNPL              -0.38%      03-Sep-26    
-IFCI              +3.25%      04-Sep-26    
-MAHSEAMLES        +3.14%      04-Sep-26    
-MAITHANALL        +1.89%      04-Sep-26    
-PURVA             +1.49%      04-Sep-26    
-SKIPPER           -2.35%      04-Sep-26    
-SPLPETRO          +0.42%      04-Sep-26    
-IONEXCHANG        -0.45%      07-Sep-26    
-PDMJEPAPER        +1.12%      07-Sep-26    
-SIGNPOST          +2.53%      07-Sep-26    
-STAR              -0.65%      07-Sep-26    
-TALBROAUTO        +5.81%      07-Sep-26    
-THEMISMED         +2.13%      07-Sep-26    
-INDOFARM          +0.88%      08-Sep-26    
-SFL               +4.32%      08-Sep-26    
-SYMPHONY          +0.74%      08-Sep-26    
-EIEL              +0.96%      09-Sep-26    
-JSL               -0.43%      09-Sep-26    
-RESPONIND         -0.24%      09-Sep-26    
-KSL               +0.15%      10-Sep-26    
-SHAKTIPUMP        -0.45%      10-Sep-26    
-SWANCORP          +1.70%      10-Sep-26    
-BLACKBUCK         +1.15%      11-Sep-26    
-KIRLOSIND         +2.95%      11-Sep-26    
-ORIENTTECH        +1.31%      11-Sep-26    
-PINELABS          +2.45%      11-Sep-26    
-SIKA              +3.31%      11-Sep-26    
-EMUDHRA           +7.13%      15-Sep-26    
-SHOPERSTOP        +0.57%      15-Sep-26    
-TATAINVEST        +1.30%      15-Sep-26    
-FOSECOIND         +1.57%      16-Sep-26    
-SAATVIKGL         -2.70%      16-Sep-26    
-AWHCL             +0.13%      17-Sep-26    
-GNFC              -2.19%      17-Sep-26    
-TATACHEM          +2.11%      17-Sep-26    
-HOMEFIRST         +1.95%      18-Sep-26    
-MASPTOP50         +3.49%      18-Sep-26    
-NRBBEARING        -8.57%      18-Sep-26    
-SJS               -5.93%      18-Sep-26    
-AGI               +1.66%      21-Sep-26    
-INDORAMA          +1.12%      21-Sep-26    
-ORCHPHARMA        +2.90%      21-Sep-26    
-REFEX             +4.01%      21-Sep-26    
-SUNDROP           -1.54%      21-Sep-26    
-BIKAJI            +4.12%      23-Sep-26    
-CLEANMAX          +2.19%      23-Sep-26    
-INNOVACAP         +0.15%      23-Sep-26    
-RAYMONDREL        +0.03%      23-Sep-26    
-RPGLIFE           -0.11%      23-Sep-26    
-SCODATUBES        +0.68%      23-Sep-26    
-SOLEX             +4.37%      23-Sep-26    
-AVANTEL           +1.16%      24-Sep-26    
-JAGSNPHARM        -0.76%      24-Sep-26    
-KSCL              +0.62%      24-Sep-26    
-REMSONSIND        -1.91%      24-Sep-26    
-AETHER            +0.75%      25-Sep-26    
-AJAXENGG          +0.66%      25-Sep-26    
-AEQUS             +1.39%      28-Sep-26    
-EMKAY             +0.97%      28-Sep-26    
-SUNFLAG           -0.52%      28-Sep-26    
-AZAD              +0.06%      29-Sep-26    
-FERMENTA          -5.32%      29-Sep-26    
-KIRLOSBROS        -2.05%      29-Sep-26    
-KIRLOSENG         -11.63%     29-Sep-26    
-UNICHEMLAB        -2.40%      29-Sep-26    
-AXISCADES         -1.18%      30-Sep-26    
-JWL               +1.35%      30-Sep-26    
-VESUVIUS          -0.61%      30-Sep-26    
-SMCGLOBAL         +0.04%      05-Oct-26    
-BALAMINES         +1.29%      06-Oct-26    
-YUKEN             -3.01%      06-Oct-26    
-GPTINFRA          +6.05%      07-Oct-26    
-OMPOWER           +1.65%      07-Oct-26    
-WALCHANNAG        +5.09%      07-Oct-26    
-FINOPB            +1.80%      08-Oct-26    
-KEC               +2.53%      09-Oct-26    
-CMLL              +0.80%      13-Oct-26    
-PNCINFRA          +0.77%      13-Oct-26    
-PONNIERODE        -1.44%      13-Oct-26    
-NIBE              -0.56%      14-Oct-26    
-SUVEN             +0.00%      15-Oct-26
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+TATACAP          +3.0%  29-Oct-26      3      +6.6%
+AVALON           +2.9%  08-May-26     22     +51.4%
+IOLCP            +2.9%  11-May-26     32     +73.8%
+ANTHEM           +2.8%  27-Mar-26     34     +34.1%
+PAYTM            +2.8%  10-Aug-26     13     +12.5%
+TI               +2.8%  29-Jul-26     14      +4.7%
+63MOONS          +2.8%  13-Oct-26      4      +5.2%
+RPTECH           +2.8%  16-Jun-26     26     +30.9%
+TMB              +2.8%  27-Apr-26     15     +18.0%
+DIXON            +2.6%  02-Nov-26      1      +2.4%
+PROTEAN          +2.6%  21-Sep-26      3     +14.7%
+KROSS            +2.6%  21-Sep-26      4     +14.6%
+BHARATSE         +2.5%  27-Oct-26      1      +1.6%
+PINELABS         +2.5%  27-May-26     20     +10.8%
+JSWENERGY        +2.4%  29-Oct-26      2      +2.6%
+SHAREINDIA       +2.4%  07-Jul-26      9     +13.6%
+SONACOMS         +2.4%  27-Oct-26      3      +7.4%
+RAIN             +2.4%  11-May-26     34     +15.0%
+SKYGOLD          +2.4%  29-Apr-26     21    +107.0%
+AURIONPRO        +2.3%  29-Oct-26      1      +1.3%
+JINDALSAW        +2.3%  11-Mar-26     33     +30.8%
+PGEL             +2.3%  28-Oct-26      2      +2.4%
+URBANCO          +2.3%  03-Aug-26     13      +8.4%
+HBLENGINE        +2.2%  17-Sep-26      7     +13.0%
+UNIONBANK        +2.2%  19-Oct-26      4      +4.0%
+TECHM            +2.2%  16-Oct-26      2      +1.8%
+MARSONS          +2.2%  30-Oct-26      1      +4.2%
+KRISHANA         +2.2%  23-Jul-26     19     +57.6%
+CHEMPLASTS       +2.1%  22-Sep-26      1      +6.7%
+WESTLIFE         +2.1%  21-Jul-26      8     +25.7%
+FLUOROCHEM       +2.1%  30-Apr-26     25     +30.8%
+ACE              +2.1%  10-Apr-26     25     +24.0%
+MOBIKWIK         +2.0%  11-Sep-26      5      +4.9%
+WIPRO            +2.0%  16-Oct-26      1      +7.6%
+UNIMECH          +2.0%  07-Aug-26     14     +24.9%
+ADANIGREEN       +1.9%  08-Apr-26     37     +37.4%
+ATGL             +1.9%  11-Mar-26     22      +2.6%
+ITCHOTELS        +1.9%  26-Oct-26      5      +7.4%
+SMLMAH           +1.8%  29-Jul-26      9      +9.9%
+HCLTECH          +1.8%  13-Oct-26      4      +7.9%
+HAPPYFORGE       +1.8%  22-Jun-26     16     +21.1%
+PCBL             +1.8%  25-Mar-26     30      +5.1%
+NILKAMAL         +1.8%  17-Jul-26      6     +37.4%
+SATIN            +1.7%  06-Oct-26      1     +14.3%
+SHANTIGOLD       +1.7%  06-May-26     14     +25.1%
+ECLERX           +1.7%  03-Jul-26     19      +6.7%
+SAMBHV           +1.7%  20-Aug-26      7     +28.2%
+ZAGGLE           +1.6%  27-Oct-26      1      +1.8%
+CGCL             +1.5%  10-Mar-26     28     +47.2%
+MSTCLTD          +1.4%  04-Jun-26     19     +11.4%
+CYIENT           +1.4%  19-Aug-26      6     +26.2%
+CUPID            +1.4%  09-Jul-26     18     +62.5%
+AEQUS            +1.4%  10-Apr-26     19     +54.6%
+RUBICON          +1.4%  09-Apr-26     24    +103.3%
+LTFOODS          +1.4%  30-Jul-26     14      +4.7%
+VARROC           +1.3%  05-Aug-26     14     +10.0%
+BALAMINES        +1.3%  04-May-26     19     +23.3%
+WHEELS           +1.2%  29-Apr-26     22     +99.3%
+IGIL             +1.2%  17-Mar-26     26     +25.5%
+POONAWALLA       +1.2%  29-Oct-26      1      +7.6%
+ADANIPOWER       +1.1%  12-Mar-26     32     +36.8%
+GRWRHITECH       +1.1%  06-May-26     27     +51.3%
+SUPRIYA          +1.1%  27-Apr-26     18     +23.4%
+SUNDRMFAST       +1.1%  06-Aug-26      9      +1.1%
+NEULANDLAB       +1.1%  04-May-26     24     +22.7%
+SHRIPISTON       +1.1%  10-Apr-26     23     +19.2%
+GABRIEL          +1.0%  15-Jun-26     17     +22.7%
+ARE&M            +1.0%  04-Nov-26      1      +1.0%

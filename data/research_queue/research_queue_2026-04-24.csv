@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+SHAILY,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,2186.2,1,2503.1,14.5
+CAMLINFINE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,120.4,1,127.4,5.81
+WALCHANNAG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-22,213.92,2,219.19,3.22
+CELLO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-08,422.5,11,427.45,1.16
+ADFFOODS,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-17,226.94,,,
+AGIIL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-09,361.7,,,
+ATHERENERG,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-09,820.25,,,
+ITDC,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-09,529.35,,,
+MEESHO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-09,165.47,,,
+RUBICON,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-09,856.2,,,
+THERMAX,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-04-09,3535.1,,,
+ZENTEC,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-09,1533.2,,,

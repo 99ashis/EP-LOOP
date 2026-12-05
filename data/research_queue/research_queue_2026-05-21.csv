@@ -1,0 +1,15 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+UFBL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-20,400.8,1,480.95,20.0
+KDDL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-20,2614.2,1,2883.7,10.31
+PRECAM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-09,142.17,28,165.18,10.15
+TATACOMM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-20,1775.6,1,1896.3,6.8
+GOODLUCK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-05,1374.5,12,1437.4,6.58
+GMRP&UI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-14,113.45,5,116.13,3.57
+ENRIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-20,3459.6,1,3574.5,3.32
+GESHIP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-18,1696.5,3,1719.6,3.25
+ANANDRATHI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,3553.7,28,3595.6,1.75
+JUBLINGREA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,735.75,19,748.3,1.75
+IOLCP,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-11,108.77,8,121.17,1.36
+SAREGAMA,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-14,384.55,,,
+ENDURANCE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-07,2536.2,,,
+STYLAMIND,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-07,2634.8,,,

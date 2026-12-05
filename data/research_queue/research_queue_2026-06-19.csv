@@ -1,0 +1,18 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+PANAMAPET,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,408.25,1,483.25,18.37
+SPAL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,920.95,1,1028.4,11.67
+THELEELA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,458.2,4,494.2,8.0
+NELCO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,871.9,1,940.35,7.85
+NITCO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,106.92,1,113.74,6.38
+REFEX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-27,328.75,16,336.9,5.73
+GABRIEL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,1146.3,4,1197.4,4.86
+GOKEX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,784.1,1,818.7,4.41
+REDINGTON,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-18,271.95,1,280.76,3.24
+HDBFS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,695.1,4,717.4,3.16
+EXICOM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,137.91,20,172.53,2.6
+PINELABS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-27,145.83,16,152.31,1.66
+KIRLOSBROS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-05,1711.1,10,1933.6,1.6
+NEPHROPLUS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,643.95,24,733.75,1.44
+JYOTICNC,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-05,634.3,,,
+SETL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-05,154.72,,,
+VIMTALABS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-05,544.35,,,

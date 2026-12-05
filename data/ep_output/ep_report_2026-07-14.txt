@@ -1,0 +1,65 @@
+EP DAILY ALERT — 14-Jul-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+LANDMARK        +17.4%  14-Jul-26        -       -  N/Y/Y
+BIOCON           +6.4%  14-Jul-26        -       -  N/N/Y
+CONCOR           +6.3%  14-Jul-26        -       -  N/N/N
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+JUSTDIAL        +16.7%  13-Jul-26      1       -       -  Y/Y/Y
+TBZ             +15.5%  29-May-26      8       -       -  Y/Y/Y
+FINOPB           +9.3%  25-Mar-26      4       -       -  Y/Y/Y
+HGS              +8.7%  10-Jun-26      1       -       -  N/Y/Y
+VADILALIND       +5.9%  01-Jun-26      2       -       -  Y/Y/Y
+DYCL             +5.7%  18-Jun-26      2       -       -  Y/Y/Y
+SGMART           +5.0%  08-May-26      4       -       -  Y/Y/Y
+GNA              +5.0%  13-Jul-26      1       -       -  Y/Y/Y
+ADANIPOWER       +5.0%  12-Mar-26     12       -       -  N/N/Y
+JNKINDIA         +4.9%  20-Apr-26     11       -       -  Y/Y/Y
+CUPID            +4.8%  09-Jul-26      1       -       -  Y/Y/Y
+SAKAR            +4.7%  15-May-26      6       -       -  Y/Y/Y
+ORCHPHARMA       +4.5%  09-Jul-26      1       -       -  Y/Y/Y
+IKIO             +4.5%  02-Jul-26      3       -       -  Y/Y/Y
+WELCORP          +3.9%  23-Apr-26      8       -       -  Y/Y/Y
+ADANIGREEN       +3.8%  08-Apr-26     12       -       -  Y/Y/Y
+KALYANKJIL       +3.7%  15-Jun-26      4       -       -  Y/Y/Y
+RUBICON          +3.7%  09-Apr-26     13       -       -  Y/Y/Y
+THANGAMAYL       +3.6%  04-Jun-26      6       -       -  Y/Y/Y
+MOSCHIP          +3.4%  03-Jul-26      3       -       -  Y/Y/Y
+CARTRADE         +3.4%  06-May-26     10       -       -  Y/Y/Y
+ECLERX           +3.3%  03-Jul-26      3       -       -  Y/Y/N
+SUPRIYA          +3.0%  27-Apr-26     12       -       -  N/N/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+INDOBORAX        +3.0%  21-May-26      3     +50.0%
+ADANIENSOL       +2.8%  10-Apr-26     17     +46.0%
+IOLCP            +2.8%  11-May-26     14     +59.8%
+SUDARSCHEM       +2.7%  16-Apr-26      9     +21.4%
+MOBIKWIK         +2.2%  10-Jul-26      2      +4.0%
+SWSOLAR          +2.2%  19-Jun-26      4      +2.8%
+BLSE             +2.1%  01-Jul-26      2      +6.2%
+DEEPAKFERT       +1.9%  15-Apr-26     18     +27.2%
+CAPLIPOINT       +1.6%  14-May-26     10     +31.4%
+AVALON           +1.6%  08-May-26      9     +26.0%
+ACMESOLAR        +1.5%  27-Mar-26     14     +42.8%
+ATHERENERG       +1.4%  09-Apr-26      8     +46.5%
+CYIENTDLM        +1.3%  22-Apr-26      9     +42.0%
+PINELABS         +1.1%  27-May-26      5      +7.6%
+SENORES          +1.1%  15-May-26      7     +38.2%
+FERMENTA         +1.1%  06-Jul-26      2     +13.9%
+LALPATHLAB       +1.1%  04-May-26     12     +10.9%
+ROSSTECH         +1.1%  10-Apr-26      7     +13.1%
+TITAGARH         +1.1%  07-Apr-26     13     +23.5%
+GLAND            +1.1%  18-May-26      7     +15.4%
+HINDOILEXP       +1.1%  07-Apr-26      9      +8.4%
+JAYBARMARU       +1.0%  08-Jun-26      3     +41.5%

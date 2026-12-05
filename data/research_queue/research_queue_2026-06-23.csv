@@ -1,0 +1,12 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+INDOBORAX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,324.35,22,383.15,6.06
+DENTA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-22,324.9,1,337.7,3.94
+THEMISMED,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-22,117.36,1,121.25,3.31
+QUESS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-05,235.71,12,251.05,2.1
+GENESYS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,241.55,22,363.0,1.38
+SHRIPISTON,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,3608.2,49,3852.7,1.37
+JYOTICNC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-05,634.3,12,739.65,1.25
+VERANDA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-13,239.25,28,241.98,1.23
+CEWATER,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-16,303.5,,,
+RPTECH,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-16,662.6,,,
+WABAG,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-16,1754.3,,,

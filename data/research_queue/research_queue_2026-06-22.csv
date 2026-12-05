@@ -1,0 +1,22 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+NACLIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,193.8,1,215.83,11.37
+GALAPREC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,1034.05,5,1173.1,10.63
+JASH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,503.25,5,549.0,9.79
+NIITLTD,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-16,105.72,4,103.58,9.13
+AMAGI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-17,498.75,3,531.55,8.71
+VENUSPIPES,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,1546.1,1,1673.5,8.24
+SANSTAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-18,109.36,24,124.27,6.72
+AEROENTER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,135.87,1,144.99,6.71
+SANGHVIMOV,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,420.85,5,436.7,5.29
+PNCINFRA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,226.01,1,236.42,4.61
+ANUP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-17,2132.4,3,2337.1,4.06
+ITCHOTELS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,170.92,1,176.58,3.31
+SWSOLAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-19,235.47,1,242.91,3.16
+PWL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-04,106.46,12,126.16,2.9
+IXIGO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-12,178.22,6,194.25,2.25
+GOCOLORS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,301.45,21,361.8,2.17
+QUADFUTURE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-01,323.1,15,416.65,1.93
+JARO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-13,484.9,27,528.15,1.57
+GABRIEL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-15,1146.3,,,
+JAYBARMARU,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-08,140.76,,,
+THOMASCOOK,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-08,104.82,,,

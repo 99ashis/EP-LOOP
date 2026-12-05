@@ -1,0 +1,14 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+RITES,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-05,210.49,17,233.19,14.02
+SIGNPOST,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-30,273.35,1,306.5,12.13
+FUSION,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-25,192.77,3,203.91,7.21
+IKS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-30,1654.7,41,1800.2,7.19
+EIMCOELECO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-22,1771.8,6,1852.5,5.66
+TIPSMUSIC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,647.7,46,657.95,4.97
+NESTLEIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-21,1379.9,48,1453.8,3.46
+GOKEX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-18,784.1,8,888.7,1.77
+IONEXCHANG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-22,390.85,6,414.95,1.65
+PIRAMALFIN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-28,2008.8,43,2197.1,1.52
+CEWATER,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-16,303.5,,,
+RPTECH,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-16,662.6,,,
+WABAG,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-16,1754.3,,,

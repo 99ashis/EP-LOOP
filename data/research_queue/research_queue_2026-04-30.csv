@@ -1,0 +1,11 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+DHAMPURSUG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-30,141.77,20,155.35,7.82
+DALMIASUG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-30,394.35,20,397.5,5.19
+INDOTECH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-23,2470.3,5,2702.3,5.0
+SUDARSCHEM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-16,878.6,10,914.35,2.96
+STYLEBAAZA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-17,338.05,9,388.65,2.2
+THERMAX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,3535.1,14,4077.6,2.2
+CAMLINFINE,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-23,120.4,,,
+ASHAPURMIN,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-16,614.7,,,
+SCI,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-16,288.93,,,
+SGFIN,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-16,516.7,,,

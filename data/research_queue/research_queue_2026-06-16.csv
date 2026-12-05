@@ -1,0 +1,10 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+AGI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-28,672.55,33,702.05,6.31
+AJMERA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-15,133.8,1,139.61,4.34
+KIRLOSBROS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-05,1711.1,7,1816.7,3.63
+GOLDIAM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-12,478.8,2,485.65,3.55
+NAZARA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,299.95,21,301.15,3.51
+BORORENEW,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-03,544.6,9,564.15,3.05
+ROUTE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-27,531.6,34,541.9,2.92
+CONCORDBIO,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-02,1166.2,,,
+JSLL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-02,590.6,,,

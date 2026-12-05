@@ -1,0 +1,48 @@
+EP DAILY ALERT — 08-Jun-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+OCCLLTD         +16.2%  08-Jun-26        -       -  Y/Y/Y
+THOMASCOOK      +11.7%  08-Jun-26        -       -  Y/N/N
+NRBBEARING      +11.1%  08-Jun-26        -       -  Y/Y/Y
+JAYBARMARU      +10.0%  08-Jun-26        -       -  Y/Y/Y
+CCL              +8.7%  08-Jun-26        -       -  N/N/Y
+GULPOLY          +5.8%  08-Jun-26        -       -  Y/Y/Y
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+EXICOM          +12.5%  21-May-26      3       -       -  N/Y/Y
+EMSLIMITED      +10.3%  11-Mar-26      3       -       -  N/N/N
+UFBL             +7.1%  20-May-26      4       -       -  Y/Y/Y
+CARTRADE         +5.7%  06-May-26      3       -       -  Y/Y/N
+INOXINDIA        +5.5%  10-Apr-26      8       -       -  Y/Y/Y
+SFL              +4.5%  22-May-26      2       -       -  Y/Y/Y
+BAJAJCON         +4.2%  10-Apr-26     10       -       -  Y/Y/Y
+CAPLIPOINT       +3.8%  14-May-26      1       -       -  Y/Y/Y
+ZYDUSWELL        +3.8%  16-Mar-26      6       -       -  Y/Y/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+KERNEX           +2.8%  29-May-26      1     +11.7%
+SBCL             +2.6%  24-Apr-26      5     +23.5%
+PANACEABIO       +2.4%  04-Jun-26      1      +6.3%
+BALAMINES        +2.3%  04-May-26      3     +43.7%
+DEEPAKFERT       +1.8%  15-Apr-26     10     +19.8%
+ASTEC            +1.8%  25-Mar-26      3     +23.7%
+STYLAMIND        +1.6%  07-May-26      3     +17.7%
+KIRLPNU          +1.5%  20-Apr-26      7     +16.9%
+QUADFUTURE       +1.5%  01-Jun-26      2      +6.0%
+ANTHEM           +1.5%  27-Mar-26      9     +13.4%
+CARBORUNIV       +1.4%  02-Apr-26     10     +23.5%
+HINDOILEXP       +1.4%  07-Apr-26      5     +22.9%
+MARKSANS         +1.2%  23-Apr-26      4     +22.1%
+MEESHO           +1.2%  09-Apr-26      4      +1.5%
+WEWORK           +1.1%  21-May-26      5     +12.9%
+SHADOWFAX        +1.0%  15-May-26      3      +7.7%

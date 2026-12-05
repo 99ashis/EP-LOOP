@@ -1,22 +1,47 @@
 """
-Dispatches EP state persistence to either the local-parquet backend or the
-Supabase backend, based on config.STATE_BACKEND. Everything else in the
-codebase (classifier.py, run_daily.py) imports from here and never needs to
-know which one is active.
+Persistence of live anchors: one parquet snapshot per trading day in
+data/ep_state/history/, plus ep_state_latest.parquet for a quick look.
 
-Default is "local" — zero setup, what's been running since Phase 1. Flip to
-Supabase by setting the environment variable EP_STATE_BACKEND=supabase (and
-SUPABASE_DB_URL) — see src/db/schema.sql for the one-time table setup.
+load_state_as_of(d) returns the anchors as they stood immediately BEFORE
+d (the latest snapshot strictly earlier than d), so a date can be re-run
+safely even after later dates have been processed.
 """
 from __future__ import annotations
 
-from src import config
+from datetime import date
 
-if config.STATE_BACKEND == "supabase":
-    from src.ep.state_store_supabase import load_state_as_of, save_state, STATE_COLUMNS  # noqa: F401
-elif config.STATE_BACKEND == "local":
-    from src.ep.state_store_local import load_state_as_of, save_state, STATE_COLUMNS  # noqa: F401
-else:
-    raise ValueError(
-        f"Unknown EP_STATE_BACKEND='{config.STATE_BACKEND}'. Expected 'local' or 'supabase'."
-    )
+import pandas as pd
+
+from src import config
+from src.ep.engine import ANCHOR_COLUMNS
+
+STATE_COLUMNS = ANCHOR_COLUMNS
+
+
+def _history_paths():
+    return sorted(config.EP_STATE_HISTORY_DIR.glob("*.parquet"))
+
+
+def last_processed_date() -> date | None:
+    paths = _history_paths()
+    return date.fromisoformat(paths[-1].stem) if paths else None
+
+
+def load_state_as_of(as_of: date) -> pd.DataFrame:
+    candidates = [p for p in _history_paths() if p.stem < as_of.isoformat()]
+    if not candidates:
+        return pd.DataFrame(columns=ANCHOR_COLUMNS)
+    df = pd.read_parquet(candidates[-1])
+    for c in ANCHOR_COLUMNS:
+        if c not in df.columns:
+            df[c] = None
+    return df[ANCHOR_COLUMNS]
+
+
+def save_state(anchors: pd.DataFrame, as_of: date) -> None:
+    anchors = anchors[ANCHOR_COLUMNS].copy() if not anchors.empty else pd.DataFrame(columns=ANCHOR_COLUMNS)
+    for c in ["NEP_RESULT_DATE"]:
+        anchors[c] = pd.to_datetime(anchors[c])
+    config.EP_STATE_HISTORY_DIR.mkdir(parents=True, exist_ok=True)
+    anchors.to_parquet(config.EP_STATE_LATEST, index=False)
+    anchors.to_parquet(config.EP_STATE_HISTORY_DIR / f"{as_of.isoformat()}.parquet", index=False)

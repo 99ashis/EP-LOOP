@@ -1,0 +1,63 @@
+EP DAILY ALERT — 08-Apr-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+CHOLAHLDNG      +17.0%  08-Apr-26        -       -  N/N/-
+MANINDS         +14.9%  08-Apr-26        -       -  Y/Y/-
+ASHOKLEY        +12.8%  08-Apr-26        -       -  N/N/-
+STOVEKRAFT      +11.4%  08-Apr-26        -       -  N/N/-
+ADANIGREEN      +11.3%  08-Apr-26        -       -  Y/Y/-
+CRAFTSMAN        +9.0%  08-Apr-26        -       -  N/N/-
+INDSWFTLAB       +8.6%  08-Apr-26        -       -  N/Y/-
+BOSCHLTD         +7.5%  08-Apr-26        -       -  Y/N/-
+JUBLFOOD         +5.5%  08-Apr-26        -       -  N/N/-
+CELLO            +4.9%  08-Apr-26        -       -  Y/N/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+BLS             +10.5%  24-Mar-26      3       -       -  Y/Y/-
+ZAGGLE           +8.9%  01-Apr-26      2       -       -  Y/N/-
+ANGELONE         +8.7%  18-Mar-26      3       -       -  Y/N/-
+LUXIND           +8.4%  06-Apr-26      2       -       -  Y/Y/-
+SPARC            +7.7%  25-Mar-26      1       -       -  Y/N/-
+SHARDACROP       +7.7%  07-Apr-26      1       -       -  Y/N/-
+GRSE             +7.5%  01-Apr-26      1       -       -  Y/N/-
+BLISSGVS         +6.5%  25-Mar-26      2       -       -  Y/Y/-
+EPL              +6.5%  01-Apr-26      1       -       -  Y/Y/-
+AEROFLEX         +6.5%  24-Mar-26      1       -       -  Y/Y/-
+KAJARIACER       +6.1%  01-Apr-26      1       -       -  Y/Y/-
+OLECTRA          +5.8%  18-Mar-26      3       -       -  Y/Y/-
+SENCO            +5.7%  06-Apr-26      1       -       -  Y/Y/-
+IGIL             +5.7%  17-Mar-26      2       -       -  N/N/-
+CGCL             +5.3%  10-Mar-26      3       -       -  Y/Y/-
+JINDALSAW        +4.8%  11-Mar-26      1       -       -  Y/Y/-
+GALLANTT         +4.5%  07-Apr-26      1       -       -  Y/Y/-
+APOLLOPIPE       +3.8%  11-Mar-26      4       -       -  Y/Y/-
+PCBL             +3.8%  25-Mar-26      1       -       -  Y/N/-
+CPPLUS           +3.7%  25-Mar-26      1       -       -  Y/Y/-
+EIEL             +3.7%  01-Apr-26      1       -       -  Y/Y/-
+ADANIPOWER       +3.6%  12-Mar-26      3       -       -  Y/Y/-
+ANTHEM           +3.5%  27-Mar-26      1       -       -  Y/Y/-
+FACT             +3.4%  10-Mar-26      2       -       -  Y/Y/-
+VIKRAMSOLR       +3.1%  10-Mar-26      2       -       -  Y/N/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+MAZDOCK          +2.9%  01-Apr-26      1      +3.3%
+CUB              +2.7%  16-Mar-26      1      +5.2%
+NOCIL            +2.4%  23-Mar-26      2      +3.0%
+COCHINSHIP       +2.4%  01-Apr-26      2      +3.1%
+KSB              +2.3%  18-Mar-26      3      +5.0%
+CHENNPETRO       +2.2%  16-Mar-26      2      +0.1%
+TRENT            +2.1%  06-Apr-26      1      +1.9%
+GRAPHITE         +2.1%  27-Mar-26      1      +0.5%
+TITAGARH         +1.9%  07-Apr-26      1      +1.9%
+GUJALKALI        +1.4%  19-Mar-26      3     +20.8%
+GMDCLTD          +1.2%  20-Mar-26      3      +4.3%

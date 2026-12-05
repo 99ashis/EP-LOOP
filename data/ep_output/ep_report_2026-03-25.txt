@@ -1,0 +1,42 @@
+EP DAILY ALERT — 25-Mar-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+RPSGVENT        +20.0%  25-Mar-26        -       -  N/N/-
+ASTEC           +19.0%  25-Mar-26        -       -  N/N/-
+SPARC           +17.5%  25-Mar-26        -       -  N/N/-
+PCBL            +15.7%  25-Mar-26        -       -  N/N/-
+TRIVENI         +10.0%  25-Mar-26        -       -  Y/Y/-
+FINOPB          +10.0%  25-Mar-26        -       -  N/N/-
+BIRLACORPN       +9.2%  25-Mar-26        -       -  N/N/-
+BLISSGVS         +8.5%  25-Mar-26        -       -  N/Y/-
+DEEPAKFERT       +8.5%  25-Mar-26        -       -  N/N/-
+CPPLUS           +8.1%  25-Mar-26        -       -  Y/Y/-
+BALRAMCHIN       +6.6%  25-Mar-26        -       -  N/Y/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+CUB              +7.4%  16-Mar-26      2       -       -  N/N/-
+GOCLCORP         +6.9%  24-Mar-26      1       -       -  Y/Y/-
+AIIL             +6.8%  10-Mar-26      2       -       -  Y/N/-
+DEEPINDS         +5.7%  20-Mar-26      1       -       -  Y/Y/-
+ANGELONE         +4.9%  18-Mar-26      1       -       -  N/N/-
+ZYDUSWELL        +4.0%  16-Mar-26      2       -       -  Y/Y/-
+ACUTAAS          +3.8%  24-Mar-26      1       -       -  Y/Y/-
+NLCINDIA         +3.1%  12-Mar-26      1       -       -  Y/Y/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+ADANIPOWER       +2.4%  12-Mar-26      2      +3.0%
+BLS              +1.9%  24-Mar-26      1      +1.9%
+IGIL             +1.9%  17-Mar-26      2      +2.6%
+DOMS             +1.8%  20-Mar-26      1      +2.6%
+KSB              +1.6%  18-Mar-26      1      +0.1%
+VIKRAMSOLR       +1.4%  10-Mar-26      3      +3.5%

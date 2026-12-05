@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+SPECTRUM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-06,2058.6,11,2132.5,10.38
+EPIGRAL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-13,1068.5,6,1164.2,7.48
+NILKAMAL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-17,1473.5,2,1557.0,5.46
+ACI,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-09,544.3,29,588.45,3.8
+STYRENIX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-20,2365.1,1,2452.9,3.71
+FINOPB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,123.7,77,172.8,2.56
+ECLERX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-03,1488.8,12,1924.0,2.48
+CUPID,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-09,210.01,8,211.25,1.92
+TBZ,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,165.49,36,259.73,1.61
+PANAMAPET,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-18,408.25,22,459.35,1.33
+LANDMARK,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-14,496.4,,,
+SHAREINDIA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-07,164.91,,,

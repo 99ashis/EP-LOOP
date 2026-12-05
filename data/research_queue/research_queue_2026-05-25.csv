@@ -1,0 +1,23 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+RAIN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-11,163.81,10,178.98,14.5
+GOCOLORS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-21,301.45,2,329.1,8.47
+ARE&M,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-22,898.7,22,883.4,7.65
+RISHABH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-19,529.2,4,549.9,6.28
+STALLION,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-19,165.75,4,175.87,5.44
+ADANIENT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-14,2712.9,7,2849.7,4.87
+IXIGO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-22,171.17,1,177.14,3.49
+CARYSIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-20,1022.3,3,1116.55,3.48
+ZYDUSLIFE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-14,991.7,7,1072.95,3.27
+RAMCOSYS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-22,469.9,1,484.25,3.05
+SBCL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-24,592.3,20,697.75,2.92
+ELECON,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-21,471.55,23,547.4,2.65
+RRKABEL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-28,1609.0,18,1989.1,2.13
+CARRARO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,586.0,27,606.75,1.98
+CHAMBLFERT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,449.9,6,463.45,1.92
+CAMLINFINE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,120.4,21,122.73,1.72
+DIACABS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-14,191.99,7,196.59,1.6
+AEQUS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,143.97,29,215.64,1.49
+EMCURE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-29,1729.9,17,1738.3,1.44
+GLAND,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-18,2156.6,,,
+IOLCP,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-11,108.77,,,
+SASKEN,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-05-11,1634.6,,,

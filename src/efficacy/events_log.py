@@ -1,8 +1,8 @@
 """
-Permanent, append-only log of every labeled EP day — (symbol, date, label,
-close), for every row the classifier has ever produced. This is what the
-efficacy classifier queries to answer "what happened to this symbol in the
-N days after its New_EP" without re-reading old CSV/JSON report files.
+Permanent log of every labelled day (NEW_EP, PERSISTENT_EP, SUSTAINED_EP,
+FAILED, EXPIRED), keyed by (SYMBOL, DATE, LABEL) so re-running a date never
+duplicates rows. Each row carries its parent NEW_EP_DATE, which is how the
+Track Record links Persistents and failures back to their NEW_EP.
 """
 from __future__ import annotations
 
@@ -12,7 +12,8 @@ import pandas as pd
 
 from src import config
 
-EVENTS_LOG_COLUMNS = ["SYMBOL", "DATE", "LABEL", "CLOSE"]
+EVENTS_LOG_COLUMNS = ["SYMBOL", "DATE", "LABEL", "CLOSE", "NEW_EP_DATE", "NEW_EP_CLOSE",
+                      "PERSISTENT_COUNT", "SUSTAINED_COUNT"]
 
 
 def load_events_log() -> pd.DataFrame:
@@ -21,29 +22,34 @@ def load_events_log() -> pd.DataFrame:
     return pd.read_parquet(config.EFFICACY_EVENTS_LOG_PATH)
 
 
-def append_daily_events(daily_output: pd.DataFrame, as_of: date) -> None:
-    if daily_output.empty:
+def _normalise(df: pd.DataFrame) -> pd.DataFrame:
+    df = df[EVENTS_LOG_COLUMNS].copy()
+    df["DATE"] = pd.to_datetime(df["DATE"])
+    df["NEW_EP_DATE"] = pd.to_datetime(df["NEW_EP_DATE"])
+    for c in ["CLOSE", "NEW_EP_CLOSE"]:
+        df[c] = pd.to_numeric(df[c], errors="coerce")
+    for c in ["PERSISTENT_COUNT", "SUSTAINED_COUNT"]:
+        df[c] = pd.to_numeric(df[c], errors="coerce").astype("Int64")
+    return df
+
+
+def append_events(frames: list[pd.DataFrame]) -> None:
+    frames = [f for f in frames if f is not None and not f.empty]
+    if not frames:
         return
-    new_rows = pd.DataFrame({
-        "SYMBOL": daily_output["SYMBOL"],
-        "DATE": pd.Timestamp(as_of),
-        "LABEL": daily_output["LABEL"],
-        "CLOSE": daily_output["CLOSE"],
-    })
+    new = _normalise(pd.concat(frames, ignore_index=True))
     existing = load_events_log()
-    combined = pd.concat([existing, new_rows], ignore_index=True)
+    combined = pd.concat([_normalise(existing), new], ignore_index=True) if not existing.empty else new
     combined = combined.drop_duplicates(subset=["SYMBOL", "DATE", "LABEL"], keep="last")
+    combined = combined.sort_values(["DATE", "SYMBOL", "LABEL"]).reset_index(drop=True)
+    config.EFFICACY_DIR.mkdir(parents=True, exist_ok=True)
     combined.to_parquet(config.EFFICACY_EVENTS_LOG_PATH, index=False)
 
 
-def events_for_symbol_between(symbol: str, start_date, end_date) -> pd.DataFrame:
-    """Inclusive on both ends, sorted by DATE ascending."""
+def drop_from(start: date) -> None:
+    """Remove events on/after `start` (used before re-processing those dates)."""
     log = load_events_log()
     if log.empty:
-        return log
-    mask = (
-        (log["SYMBOL"] == symbol)
-        & (log["DATE"] >= pd.Timestamp(start_date))
-        & (log["DATE"] <= pd.Timestamp(end_date))
-    )
-    return log[mask].sort_values("DATE").reset_index(drop=True)
+        return
+    log = log[pd.to_datetime(log["DATE"]) < pd.Timestamp(start)]
+    log.to_parquet(config.EFFICACY_EVENTS_LOG_PATH, index=False)

@@ -1,0 +1,16 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+GANDHAR,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-06,156.66,30,174.11,11.5
+BLUSPRING,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-17,109.35,1,114.29,4.52
+SETL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-05,154.72,9,180.17,3.87
+RATNAVEER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-17,181.17,1,187.13,3.29
+WABAG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-16,1754.3,2,1821.8,3.13
+TATACOMM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-20,1775.6,20,1942.0,2.22
+AKUMS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-10,592.1,6,601.7,1.72
+ZEEL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-04,104.42,10,111.78,1.65
+ENDURANCE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-07,2536.2,29,2623.3,1.5
+ADFFOODS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-17,226.94,42,305.6,1.43
+BLUEJET,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-25,481.4,17,510.9,1.1
+EPACKPEB,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-11,227.27,,,
+MSTCLTD,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-04,531.85,,,
+PANACEABIO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-04,520.3,,,
+RICOAUTO,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-04,131.37,,,

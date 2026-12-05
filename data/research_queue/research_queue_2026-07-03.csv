@@ -1,0 +1,22 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+IKIO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-02,170.24,1,202.82,19.14
+ZENSARTECH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-02,467.35,1,516.1,10.43
+PATELRMART,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-09,210.11,17,236.32,9.95
+BUTTERFLY,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-12,708.6,36,712.7,9.11
+COMSYN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-02,186.76,1,200.31,7.26
+COSMOFIRST,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-23,816.65,7,853.1,6.07
+BLSE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-01,255.42,2,265.11,4.93
+DIVGIITTS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-30,987.55,3,1021.5,4.15
+PICCADIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-02,624.2,1,647.35,3.71
+WELSPUNLIV,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,141.02,33,170.93,2.46
+MUTHOOTMF,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-21,193.79,50,221.47,2.39
+SANGHVIMOV,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,420.85,13,463.25,1.98
+SAKAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,696.7,33,848.8,1.75
+ENTERO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-24,1163.3,6,1212.4,1.52
+FUSION,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-25,192.77,,,
+SAKSOFT,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-25,160.45,,,
+GOKEX,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-18,784.1,,,
+ICIL,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-18,405.85,,,
+NELCO,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-18,871.9,,,
+NITCO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-18,106.92,,,
+SPAL,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-18,920.95,,,

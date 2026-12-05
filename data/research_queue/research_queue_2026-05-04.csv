@@ -1,0 +1,30 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+CEMPRO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-30,815.25,1,956.45,17.32
+RRKABEL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-28,1609.0,3,1775.2,13.0
+HFCL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-30,116.03,1,126.04,8.63
+VINDHYATEL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-15,1380.65,12,1470.0,7.38
+EMCURE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-29,1729.9,2,1793.2,6.73
+SYRMA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-16,968.75,11,1018.55,6.22
+MUTHOOTMF,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-21,193.79,8,203.52,5.79
+RPGLIFE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-30,2295.0,1,2417.0,5.32
+ANANTRAJ,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-27,500.9,4,510.35,4.82
+CONCORDBIO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-29,1134.5,2,1195.2,4.66
+PTC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-28,205.71,3,217.09,4.52
+FLUOROCHEM,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-30,3602.0,1,3750.8,4.13
+COLPAL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-17,2106.0,10,2172.9,3.66
+SHYAMMETL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-27,886.15,4,905.4,3.62
+BANDHANBNK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-29,198.3,2,206.76,3.52
+BBOX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-28,639.85,3,661.3,3.39
+CARBORUNIV,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-02,854.0,19,980.0,2.97
+GROWW,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,208.44,12,220.05,2.35
+ZAGGLE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-01,217.49,20,245.76,2.08
+HINDOILEXP,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-07,143.98,17,161.83,2.04
+SHAILY,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-23,2186.2,6,2579.0,1.83
+TRIVENI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-25,407.4,23,419.45,1.75
+GALLANTT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-07,642.15,17,872.5,1.24
+ABDL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-10,509.4,14,537.15,1.01
+SBCL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-24,592.3,,,
+ADFFOODS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-17,226.94,,,
+BHARATWIRE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-17,221.96,,,
+ENGINERSIN,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-17,241.8,,,
+STYLEBAAZA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-17,338.05,,,

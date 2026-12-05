@@ -1,0 +1,8 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+JBMA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-18,584.75,13,604.95,4.26
+STOVEKRAFT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-08,541.8,1,563.7,4.04
+WAAREEENER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-03-18,3184.8,13,3232.3,3.43
+COCHINSHIP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-01,1338.6,5,1423.9,3.2
+ZYDUSWELL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-03-16,425.7,15,489.5,1.58
+KAJARIACER,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-01,991.8,,,
+ZAGGLE,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-04-01,217.49,,,

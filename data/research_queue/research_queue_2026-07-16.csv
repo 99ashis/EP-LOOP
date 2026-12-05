@@ -1,0 +1,18 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+MRPL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-10,162.49,4,173.33,10.07
+SONATSOFTW,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-16,279.27,62,308.25,2.49
+TRIVENI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-01,451.75,11,471.4,2.19
+FIVESTAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-18,518.85,19,552.45,2.0
+RAMCOSYS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-22,469.9,37,830.5,1.85
+NAUKRI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-07,1159.45,7,1207.0,1.77
+UNICHEMLAB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-10,437.4,25,604.85,1.64
+CREDITACC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-24,1460.3,15,1495.1,1.19
+SSWL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-07-01,246.98,11,265.44,1.1
+SAKSOFT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-25,160.45,14,181.88,1.07
+BUILDPRO,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-09,1200.3,,,
+ORCHPHARMA,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-09,1050.95,,,
+HAPPSTMNDS,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-07-02,351.95,,,
+IKIO,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-07-02,170.24,,,
+MAPMYINDIA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-02,914.35,,,
+PICCADIL,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-07-02,624.2,,,
+ZENSARTECH,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-07-02,467.35,,,

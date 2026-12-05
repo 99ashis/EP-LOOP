@@ -1,0 +1,47 @@
+EP DAILY ALERT — 24-Apr-26
+============================================================
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+SBCL            +13.0%  24-Apr-26        -       -  Y/Y/-
+GUJTHEM         +10.9%  24-Apr-26        -       -  Y/Y/-
+ATLANTAELE      +10.0%  24-Apr-26        -       -  Y/Y/-
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+SHAILY          +14.5%  23-Apr-26      1       -       -  Y/Y/-
+GUJALKALI        +6.7%  19-Mar-26      8       -       -  Y/Y/-
+CAMLINFINE       +5.8%  23-Apr-26      1       -       -  Y/N/-
+UTLSOLAR         +5.8%  15-Apr-26      3       -       -  Y/Y/-
+COCHINSHIP       +4.5%  01-Apr-26      4       -       -  Y/Y/-
+ADFFOODS         +4.4%  17-Apr-26      2       -       -  Y/Y/-
+ADANIENSOL       +3.7%  10-Apr-26      4       -       -  Y/Y/-
+WALCHANNAG       +3.2%  22-Apr-26      1       -       -  Y/Y/-
+ONESOURCE        +3.1%  13-Apr-26      3       -       -  Y/Y/-
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+TIPSMUSIC        +2.7%  23-Apr-26      1      +2.7%
+MANINFRA         +2.7%  23-Apr-26      1      +2.7%
+DOLLAR           +2.6%  23-Apr-26      1      +2.6%
+BBL              +2.4%  23-Apr-26      1      +2.4%
+TITAGARH         +2.0%  07-Apr-26      4      +8.8%
+STYLEBAAZA       +1.9%  17-Apr-26      2     +14.7%
+OFSS             +1.8%  23-Apr-26      1      +1.8%
+ADANIGREEN       +1.8%  08-Apr-26      5     +20.0%
+MEESHO           +1.7%  09-Apr-26      1      +9.2%
+KAJARIACER       +1.6%  01-Apr-26      2     +22.1%
+DEEPINDS         +1.6%  20-Mar-26      5     +20.9%
+NOCIL            +1.5%  23-Mar-26      7     +15.6%
+MANINDS          +1.5%  08-Apr-26      2     +25.8%
+DYNAMATECH       +1.3%  22-Apr-26      2      +2.5%
+RUBICON          +1.2%  09-Apr-26      2      +9.6%
+EPL              +1.2%  01-Apr-26      6      +4.9%
+CELLO            +1.2%  08-Apr-26      3      +1.2%
+TRENT            +1.1%  06-Apr-26      6     +12.1%

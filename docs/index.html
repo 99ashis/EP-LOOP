@@ -16,7 +16,7 @@
   body{
     background:var(--bg); color:var(--ink);
     font-family:'Manrope',sans-serif;
-    padding:48px 24px 100px; max-width:760px; margin:0 auto;
+    padding:48px 24px 100px; max-width:1040px; margin:0 auto;
   }
   .eyebrow{
     font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.14em;
@@ -239,6 +239,50 @@
   }
   .cohort-month{font-family:'Space Mono',monospace; color:var(--ink-muted);}
   .cohort-empty{color:var(--ink-muted); font-size:12px; padding:8px 0 8px 16px;}
+
+  /* ---- v2 additions ---- */
+  .tabbar{flex-wrap:wrap;}
+  .cal-wrap{max-width:760px;}
+  .day .count-num{font-family:'Space Mono',monospace; font-size:15px; font-weight:700; color:var(--gold); margin-bottom:6px;}
+  .day .count-num.zero{color:var(--ink-muted); font-weight:400; font-size:12px;}
+  .row{grid-template-columns:1fr 90px 110px;}
+  .row-tags{grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:6px; margin-top:-2px; padding-bottom:8px;}
+  .tag{font-family:'Space Mono',monospace; font-size:10.5px; padding:2px 8px; border-radius:100px;
+       background:var(--surface-3); color:var(--ink-muted);}
+  .tag.up{color:var(--emerald);} .tag.down{color:var(--coral);}
+  .tag.gold{color:var(--bg); background:var(--gold);}
+  .tag.results{color:var(--gold); border:1px solid var(--gold); background:transparent;}
+  .dma{letter-spacing:0.02em;}
+  .dma .y{color:var(--emerald);} .dma .n{color:var(--coral);} .dma .u{color:var(--ink-muted);}
+
+  .table-card{margin-top:24px; background:var(--surface); border:1px solid var(--hairline);
+              border-radius:20px; overflow:hidden; display:none;}
+  .table-card.open{display:block;}
+  .table-head{padding:18px 24px; border-bottom:1px dashed var(--hairline); display:flex;
+              justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;}
+  .table-title{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:20px;}
+  .table-sub{color:var(--ink-muted); font-size:12px; font-family:'Space Mono',monospace;}
+  .table-filter{background:var(--surface-2); border:1px solid var(--hairline); color:var(--ink);
+                font-family:'Space Mono',monospace; font-size:12px; padding:7px 10px; border-radius:10px;
+                text-transform:uppercase; width:150px;}
+  .table-scroll{overflow-x:auto;}
+  table.data{width:100%; border-collapse:collapse; font-family:'Space Mono',monospace; font-size:12px;}
+  table.data th{position:sticky; top:0; background:var(--surface); text-align:right; font-weight:400;
+                color:var(--ink-muted); font-size:10px; letter-spacing:0.06em; text-transform:uppercase;
+                padding:10px 10px; border-bottom:1px solid var(--hairline); cursor:pointer; white-space:nowrap;}
+  table.data th:first-child, table.data td:first-child{text-align:left; padding-left:24px;}
+  table.data th.sorted{color:var(--gold);}
+  table.data td{text-align:right; padding:9px 10px; border-bottom:1px solid var(--hairline); white-space:nowrap;}
+  table.data tr:hover td{background:var(--surface-2);}
+  table.data td .tk{font-family:'Manrope',sans-serif; font-weight:700; color:var(--ink);}
+  table.data .up{color:var(--emerald);} table.data .down{color:var(--coral);} table.data .muted{color:var(--ink-muted);}
+  table.data .arrow{color:var(--ink-muted); padding:0 3px;}
+  .ep-dot{display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--gold); margin-left:6px; vertical-align:middle;}
+  .audit-episode{background:var(--surface-2); border:1px solid var(--hairline); border-radius:14px; padding:16px; margin-bottom:14px;}
+  .status-pill{font-family:'Space Mono',monospace; font-size:10px; padding:3px 9px; border-radius:100px; margin-left:8px;}
+  .status-pill.ACTIVE{background:var(--emerald); color:var(--bg);}
+  .status-pill.FAILED{background:var(--coral); color:var(--bg);}
+  .status-pill.EXPIRED{background:var(--surface-3); color:var(--ink-muted);}
 </style>
 </head>
 <body>
@@ -249,596 +293,315 @@
 
   <div class="eyebrow">NSE · Daily episodic pivot tracker</div>
   <h1>Every <span>EPISODIC PIVOT.</span><br>&amp; Subsequent Episodes.</h1>
-  <p class="tagline">Big price moves, tracked daily and never lost. Persistent and Sustained EPs are often a beginning of Large Moves. Tap any day to see exactly what fired.</p>
+  <p class="tagline">Big price moves on heavy volume, tracked daily. Persistent and Sustained EPs are often the beginning of large moves. Tap any day to see exactly what fired.</p>
 
   <div class="tabbar">
-    <button class="tab-btn active" id="tabBtnCalendar">CALENDAR</button>
-    <button class="tab-btn" id="tabBtnTrackRecord">TRACK RECORD</button>
-    <button class="tab-btn" id="tabBtnAudit">AUDIT</button>
+    <button class="tab-btn active" data-tab="calendar">CALENDAR</button>
+    <button class="tab-btn" data-tab="active">ACTIVE EPs</button>
+    <button class="tab-btn" data-tab="rs">RS LEADERS</button>
+    <button class="tab-btn" data-tab="trackrecord">TRACK RECORD</button>
+    <button class="tab-btn" data-tab="audit">AUDIT</button>
   </div>
 
-  <div class="tab-panel active" id="tabCalendar">
-    <div class="cal-card">
+  <!-- CALENDAR -->
+  <div class="tab-panel active" id="tab-calendar">
+    <div class="cal-card cal-wrap">
       <div class="cal-head">
-        <div class="cal-title" id="calTitle">Loading…</div>
-        <div class="cal-nav">
-          <button class="nav-btn" id="prevBtn">‹</button>
-          <button class="nav-btn" id="nextBtn">›</button>
-        </div>
+        <div class="cal-title" id="cal-calendar-title">Loading…</div>
+        <div class="cal-nav"><button class="nav-btn" id="cal-calendar-prev">‹</button><button class="nav-btn" id="cal-calendar-next">›</button></div>
       </div>
-      <div class="weekdays">
-        <div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div>
-      </div>
-      <div class="grid" id="calGrid"></div>
+      <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
+      <div class="grid" id="cal-calendar-grid"></div>
       <div class="legend">
         <div class="legend-item"><div class="legend-swatch" style="background:var(--gold)"></div>New EP</div>
-        <div class="legend-item"><div class="legend-swatch" style="background:var(--emerald)"></div>Persistent / Sustained</div>
-        <div class="legend-item"><div class="legend-swatch" style="background:var(--surface-3); border:1px solid var(--gold)"></div>Retro New EP</div>
-        <div class="legend-item"><div class="legend-swatch" style="background:var(--coral)"></div>Fizzle Out</div>
+        <div class="legend-item"><div class="legend-swatch" style="background:var(--emerald)"></div>Persistent EP</div>
+        <div class="legend-item"><div class="legend-swatch" style="background:#5FA88A"></div>Sustained EP</div>
         <div class="legend-item"><div class="legend-swatch" style="background:var(--hairline)"></div>No activity</div>
       </div>
     </div>
-
-    <div class="receipt" id="receipt"></div>
+    <div class="receipt cal-wrap" id="receipt"></div>
   </div>
 
-  <div class="tab-panel" id="tabTrackRecord">
+  <!-- ACTIVE EPs -->
+  <div class="tab-panel" id="tab-active">
+    <div class="cal-card cal-wrap">
+      <div class="cal-head">
+        <div class="cal-title" id="cal-active-title">Loading…</div>
+        <div class="cal-nav"><button class="nav-btn" id="cal-active-prev">‹</button><button class="nav-btn" id="cal-active-next">›</button></div>
+      </div>
+      <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
+      <div class="grid" id="cal-active-grid"></div>
+      <div class="tr-note" style="margin:16px 0 0">Number = NEW_EP anchors alive at that day's close. An anchor ends when the stock closes below its pre-EP close (failed) or after 50 sessions without a Persistent EP (expired).</div>
+    </div>
+    <div class="table-card" id="active-table"></div>
+  </div>
+
+  <!-- RS LEADERS -->
+  <div class="tab-panel" id="tab-rs">
+    <div class="cal-card cal-wrap">
+      <div class="cal-head">
+        <div class="cal-title" id="cal-rs-title">Loading…</div>
+        <div class="cal-nav"><button class="nav-btn" id="cal-rs-prev">‹</button><button class="nav-btn" id="cal-rs-next">›</button></div>
+      </div>
+      <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
+      <div class="grid" id="cal-rs-grid"></div>
+      <div class="tr-note" style="margin:16px 0 0">Close &gt; ₹100, RS30 or RS60 vs Nifty 500 above +20% (stock return minus index return, % points), and 50-day average traded value above ₹30 cr. <span class="ep-dot"></span> = stock has an active EP.</div>
+    </div>
+    <div class="table-card" id="rs-table"></div>
+  </div>
+
+  <!-- TRACK RECORD -->
+  <div class="tab-panel" id="tab-trackrecord">
     <div class="tr-card">
       <div class="tr-head">
         <div class="tr-title">Track Record</div>
         <div class="horizon-tabs" id="horizonTabs"></div>
       </div>
-      <div class="tr-note">Forward-tested, not backtested — tracking starts the day this went live. A thin sample early on is expected, not a bug. Tap a row for the month-by-month breakdown. Excess return is measured against each benchmark over the same window.</div>
-      <div class="window-tabs" id="windowTabs" style="display:flex; gap:6px; margin-bottom:14px;"></div>
-      <div class="tr-head-row">
-        <div>Bucket</div><div>N</div><div id="benchHead1">Nifty 500</div><div id="benchHead2">Midsmall 400</div>
-      </div>
+      <div class="tr-note">Each NEW_EP is grouped by how many Persistent EPs fired inside the window (5, 10, 15 or 20 sessions after it), or "Failed in window" if it closed below its pre-EP close first. Returns are measured <b>from the end of the window</b> — the first day the group is known — so there's no look-ahead. Excess = stock return − benchmark return over the same sessions. Tap a row for the month-by-month breakdown (by NEW_EP month). Index closes start on 20 Aug 2026, so earlier EPs join these stats once the index history is backfilled.</div>
+      <div id="windowTabs" style="display:flex; gap:6px; margin-bottom:14px;"></div>
+      <div class="tr-head-row"><div>Group</div><div>N</div><div id="benchHead1">Nifty 500</div><div id="benchHead2">Midsmall 400</div></div>
       <div id="trBody"><div class="loading-note">Loading…</div></div>
     </div>
   </div>
 
-  <div class="tab-panel" id="tabAudit">
+  <!-- AUDIT -->
+  <div class="tab-panel" id="tab-audit">
     <div class="tr-card">
       <div class="tr-title" style="margin-bottom:14px;">Audit</div>
       <input type="text" class="audit-search" id="auditSearch" placeholder="Type a stock symbol, e.g. RELIANCE" autocomplete="off">
-      <div id="auditResult"><div class="audit-empty">Search for a symbol to see exactly why it landed in the bucket it did — every classification window, and every Persistent/Sustained/Fizzle event, with a marker showing which window(s) each one actually falls inside.</div></div>
+      <div id="auditResult"><div class="audit-empty">Search for a symbol to see every NEW_EP episode it has had: its status, the group each window landed in, its own returns from each window's end, and every Persistent / Sustained / Failed / Expired event.</div></div>
     </div>
   </div>
 
   <div class="footer-note">Data updates automatically after each trading day. Source: NSE bhavcopy. · <a href="METHODOLOGY.html" style="color:var(--gold); text-decoration:none; border-bottom:1px dashed var(--gold);">Read the methodology →</a></div>
 
 <script>
-const TYPE_ORDER = ['new','persistent','retro','sustained','fizzle'];
-const COLORS = {new:'var(--gold)', persistent:'var(--emerald)', sustained:'var(--emerald)',
-                 retro:'var(--surface-3)', fizzle:'var(--coral)'};
-const LABELS = {new:'New EP', persistent:'Persistent EP', retro:'Retro New EP',
-                 sustained:'Sustained EP', fizzle:'Fizzle Out EP'};
-
-let INDEX = {};          // { "2026-08-14": {new:1, persistent:2, ...}, ... }
-let viewYear, viewMonth; // 0-indexed month, drives which calendar page is shown
-
+// ---------------- helpers ----------------
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const SHORT_MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function pad(n){ return String(n).padStart(2,'0'); }
 function dateKey(y,m,d){ return `${y}-${pad(m+1)}-${pad(d)}`; }
+function fmtDate(s){ if(!s) return '—'; const [y,m,d]=s.split('-').map(Number); return `${pad(d)}-${SHORT_MONTHS[m-1]}-${String(y).slice(2)}`; }
+async function getJSON(url){ try{ const r = await fetch(url, {cache:'no-store'}); if(!r.ok) throw 0; return await r.json(); }catch(e){ return null; } }
+function num(v, d=2){ return (v===null||v===undefined) ? null : Number(v).toFixed(d); }
+function pctSpan(v, cls=''){ if(v===null||v===undefined) return `<span class="pct na muted">—</span>`; const s=v>=0?'+':''; return `<span class="pct ${v>=0?'up':'down'} ${cls}">${s}${v.toFixed(2)}%</span>`; }
+function pctCell(v){ if(v===null||v===undefined) return '<span class="muted">—</span>'; return `<span class="${v>=0?'up':'down'}">${v>=0?'+':''}${v.toFixed(1)}%</span>`; }
+function dmaHtml(d){ if(!d) return '<span class="dma"><span class="u">—</span></span>';
+  return '<span class="dma">' + ['20','50','100'].map(k => { const v=d[k]; const c = v===true?'y':(v===false?'n':'u'); const t = v===true?'▲':(v===false?'▼':'·'); return `<span class="${c}" title="${k} DMA">${t}</span>`; }).join(' ') + '</span>'; }
+function resultsText(r){ if(!r || r.offset===null || r.offset===undefined) return null;
+  const o=r.offset; const when = o===0 ? 'same session' : (o<0 ? `in ${-o} session${o===-1?'':'s'}` : `${o} session${o===1?'':'s'} ago`);
+  return `Results ${fmtDate(r.date)} · ${when}`; }
 
-async function loadIndex(){
-  try{
-    const res = await fetch('data/index.json', {cache:'no-store'});
-    if(!res.ok) throw new Error('index.json not found');
-    INDEX = await res.json();
-  }catch(e){
-    INDEX = {};
-    console.warn('Could not load data/index.json — the site will still render, just empty.', e);
-  }
-}
-
-function initialMonthFromData(){
-  const keys = Object.keys(INDEX).sort();
-  if(keys.length === 0){
-    const now = new Date();
-    return {y: now.getFullYear(), m: now.getMonth()};
-  }
-  const latest = keys[keys.length - 1];
-  const [y, m] = latest.split('-').map(Number);
-  return {y, m: m - 1};
-}
-
-function renderCalTitle(){
-  const monthNames = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-  document.getElementById('calTitle').textContent = `${monthNames[viewMonth]} ${viewYear}`;
-}
-
-function typeCountsFromSummary(summary){
-  const counts = {};
-  TYPE_ORDER.forEach(t => counts[t] = (summary && summary[t]) || 0);
-  return counts;
-}
-
-function renderCandle(cell, summary){
-  const total = TYPE_ORDER.reduce((sum,t) => sum + ((summary && summary[t]) || 0), 0);
-  if(!summary || total === 0){
-    const wick = document.createElement('div');
-    wick.className = 'candle-wick';
-    wick.style.height = '10px';
-    wick.style.background = 'var(--hairline)';
-    cell.appendChild(wick);
-    return;
-  }
-  const counts = typeCountsFromSummary(summary);
-  const unit = 6, maxSegmentPx = 40;
-  const stack = document.createElement('div');
-  stack.className = 'candle-stack';
-  TYPE_ORDER.forEach(type => {
-    const n = counts[type];
-    if(n === 0) return;
-    const seg = document.createElement('div');
-    seg.className = 'candle-segment';
-    seg.style.height = Math.min(n * unit, maxSegmentPx) + 'px';
-    seg.style.background = type === 'retro' ? 'var(--surface-3)' : COLORS[type];
-    if(type === 'retro'){ seg.style.borderTop = '1.5px solid var(--gold)'; seg.style.borderBottom = '1.5px solid var(--gold)'; }
-    stack.appendChild(seg);
-  });
-  cell.appendChild(stack);
-
-  if(total >= 4){
-    const badge = document.createElement('div');
-    badge.className = 'count-total';
-    badge.textContent = total;
-    cell.appendChild(badge);
-  }
-  cell.title = TYPE_ORDER.filter(t => counts[t] > 0).map(t => `${LABELS[t]}: ${counts[t]}`).join('\n');
-}
-
-function buildCalendar(){
-  renderCalTitle();
-  const gridEl = document.getElementById('calGrid');
-  gridEl.innerHTML = '';
-
-  const firstDow = new Date(viewYear, viewMonth, 1).getDay(); // 0=Sun
-  const leadingEmpty = (firstDow + 6) % 7; // convert to Mon-start offset
-  const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
-
-  for(let i=0; i<leadingEmpty; i++){
-    const empty = document.createElement('div');
-    empty.className = 'day empty';
-    gridEl.appendChild(empty);
-  }
-
-  for(let d=1; d<=daysInMonth; d++){
-    const key = dateKey(viewYear, viewMonth, d);
-    const summary = INDEX[key];
-    const cell = document.createElement('div');
-    cell.className = 'day' + (summary ? '' : ' no-data');
-    cell.dataset.date = key;
-    const num = document.createElement('div');
-    num.className = 'daynum';
-    num.textContent = d;
-    cell.appendChild(num);
-    renderCandle(cell, summary);
-    cell.addEventListener('click', () => openReceipt(key));
-    gridEl.appendChild(cell);
-  }
-
-  const keys = Object.keys(INDEX).sort();
-  updateNavButtons(keys);
-}
-
-function updateNavButtons(keys){
-  const prevBtn = document.getElementById('prevBtn');
-  const nextBtn = document.getElementById('nextBtn');
-  if(keys.length === 0){
-    prevBtn.disabled = false;
-    nextBtn.disabled = false;
-    return;
-  }
-  const monthIndex = (y,m) => y*12 + m; // m is 1-indexed here, matches the YYYY-MM key format
-  const [ey, em] = keys[0].split('-').map(Number);
-  const [ly, lm] = keys[keys.length-1].split('-').map(Number);
-  const cur = viewYear*12 + viewMonth; // viewMonth is 0-indexed
-  prevBtn.disabled = cur <= monthIndex(ey, em-1);
-  nextBtn.disabled = cur >= monthIndex(ly, lm-1);
-}
-
-function changeMonth(delta){
-  viewMonth += delta;
-  if(viewMonth < 0){ viewMonth = 11; viewYear -= 1; }
-  if(viewMonth > 11){ viewMonth = 0; viewYear += 1; }
-  buildCalendar();
-}
-
-function pctSpan(pct){
-  if(pct === null || pct === undefined) return `<span class="pct na">—</span>`;
-  const sign = pct >= 0 ? '+' : '';
-  const cls = pct >= 0 ? 'up' : 'down';
-  return `<span class="pct ${cls}">${sign}${pct.toFixed(2)}%</span>`;
-}
-
-// Same 3 labels as config.RESULTS_ELIGIBLE_LABELS on the Python side —
-// results context is only ever present for these, but this function is
-// safe to call for any row (returns '' if there's nothing to show).
-const RESULTS_ELIGIBLE_TYPES = new Set(['new', 'persistent', 'sustained']);
-
-function fmtResultsLine(r){
-  if(!r.results || !r.results.context) return null;
-  const ctx = r.results.context;
-  if(ctx === 'PRE_RESULTS'){
-    const days = Math.abs(r.results.days);
-    return {text: `Pre-results (${days}d) — reports ${r.results.result_date}`, na: false};
-  }
-  if(ctx === 'POST_RESULTS'){
-    return {text: `Post-results (${r.results.days}d) — reported ${r.results.result_date}`, na: false};
-  }
-  return {text: 'No nearby results', na: true};
-}
-
-async function openReceipt(dateStr){
-  document.querySelectorAll('.day').forEach(el => el.classList.remove('selected'));
-  const cell = document.querySelector(`.day[data-date="${dateStr}"]`);
-  if(cell) cell.classList.add('selected');
-
-  const receiptEl = document.getElementById('receipt');
-  receiptEl.innerHTML = `<div class="receipt-head">
-      <div class="receipt-date">${dateStr}</div>
-      <button class="receipt-close" onclick="closeReceipt()">Close</button>
-    </div>
-    <div class="section"><div class="loading-note">Loading…</div></div>`;
-  receiptEl.classList.add('open');
-  receiptEl.scrollIntoView({behavior:'smooth', block:'nearest'});
-
-  let detail;
-  try{
-    const res = await fetch(`data/${dateStr}.json`, {cache:'no-store'});
-    if(!res.ok) throw new Error('not found');
-    detail = await res.json();
-  }catch(e){
-    receiptEl.innerHTML = `<div class="receipt-head">
-        <div class="receipt-date">${dateStr}</div>
-        <button class="receipt-close" onclick="closeReceipt()">Close</button>
-      </div>
-      <div class="section"><div class="empty-note">No data available for this date.</div></div>`;
-    return;
-  }
-
-  let html = `<div class="receipt-head">
-      <div class="receipt-date">${dateStr}</div>
-      <button class="receipt-close" onclick="closeReceipt()">Close</button>
-    </div>`;
-
-  TYPE_ORDER.forEach(type => {
-    const rows = detail.sections[type] || [];
-    html += `<div class="section">
-      <div class="section-head">
-        <div class="section-dot" style="background:${type==='retro' ? 'var(--surface-3)' : COLORS[type]}; ${type==='retro' ? 'border:1.5px solid var(--gold);' : ''}"></div>
-        <div class="section-name">${LABELS[type]}</div>
-      </div>`;
-    if(rows.length === 0){
-      html += `<div class="empty-note">None today</div>`;
-    } else {
-      rows.forEach(r => {
-        const countBadge = r.count !== undefined ? `<span class="count-badge">×${r.count}</span>` : '';
-        html += `<div class="row">
-          <div><span class="ticker">${r.ticker}</span>${countBadge}</div>
-          ${pctSpan(r.pct)}
-          <div class="anchor">${r.anchor_date || '—'}</div>
-        </div>`;
-        if(RESULTS_ELIGIBLE_TYPES.has(type)){
-          const resultLine = fmtResultsLine(r);
-          if(resultLine){
-            html += `<div class="row-results${resultLine.na ? ' na' : ''}">${resultLine.text}</div>`;
-          }
-        }
-      });
+// ---------------- generic month calendar ----------------
+function makeCalendar(id, index, renderCell, onPick){
+  const st = {index, y:null, m:null};
+  const keys = () => Object.keys(st.index).sort();
+  function init(){ const k = keys(); if(k.length){ const [y,m]=k[k.length-1].split('-').map(Number); st.y=y; st.m=m-1; } else { const n=new Date(); st.y=n.getFullYear(); st.m=n.getMonth(); } build(); }
+  function build(){
+    document.getElementById(`cal-${id}-title`).textContent = `${MONTHS[st.m]} ${st.y}`;
+    const grid = document.getElementById(`cal-${id}-grid`); grid.innerHTML='';
+    const lead = (new Date(st.y, st.m, 1).getDay() + 6) % 7, dim = new Date(st.y, st.m+1, 0).getDate();
+    for(let i=0;i<lead;i++){ const e=document.createElement('div'); e.className='day empty'; grid.appendChild(e); }
+    for(let d=1; d<=dim; d++){
+      const key = dateKey(st.y, st.m, d), val = st.index[key];
+      const cell = document.createElement('div'); cell.className = 'day' + (val===undefined ? ' no-data' : ''); cell.dataset.date = key;
+      cell.innerHTML = `<div class="daynum">${d}</div>`;
+      renderCell(cell, val);
+      if(val!==undefined) cell.addEventListener('click', () => { grid.querySelectorAll('.day').forEach(x=>x.classList.remove('selected')); cell.classList.add('selected'); onPick(key); });
+      grid.appendChild(cell);
     }
+    const k = keys(), prev = document.getElementById(`cal-${id}-prev`), next = document.getElementById(`cal-${id}-next`);
+    if(k.length){ const [ey,em]=k[0].split('-').map(Number), [ly,lm]=k[k.length-1].split('-').map(Number), cur=st.y*12+st.m;
+      prev.disabled = cur <= ey*12+em-1; next.disabled = cur >= ly*12+lm-1; }
+  }
+  function move(delta){ st.m+=delta; if(st.m<0){st.m=11; st.y--;} if(st.m>11){st.m=0; st.y++;} build(); }
+  document.getElementById(`cal-${id}-prev`).addEventListener('click', ()=>move(-1));
+  document.getElementById(`cal-${id}-next`).addEventListener('click', ()=>move(1));
+  init();
+  return {latest: () => { const k=keys(); return k.length ? k[k.length-1] : null; }, select: (key) => { const c=document.querySelector(`#cal-${id}-grid .day[data-date="${key}"]`); if(c) c.classList.add('selected'); }};
+}
+function countCell(cell, val){
+  if(val===undefined){ const w=document.createElement('div'); w.className='candle-wick'; w.style.height='10px'; cell.appendChild(w); return; }
+  const n=document.createElement('div'); n.className='count-num' + (val===0?' zero':''); n.textContent=val; cell.appendChild(n);
+}
+
+// ---------------- sortable table ----------------
+function renderTable(el, title, sub, cols, rows, defaultSort){
+  let sortKey = defaultSort.key, sortDir = defaultSort.dir, filter = '';
+  function draw(){
+    let data = rows.filter(r => !filter || r.ticker.includes(filter));
+    const col = cols.find(c=>c.key===sortKey);
+    data.sort((a,b)=>{ const va=col.sort(a), vb=col.sort(b); if(va===vb) return 0; if(va===null||va===undefined) return 1; if(vb===null||vb===undefined) return -1; return (va<vb?-1:1)*sortDir; });
+    el.innerHTML = `<div class="table-head"><div><div class="table-title">${title}</div><div class="table-sub">${sub} · ${data.length} stock${data.length===1?'':'s'}</div></div>
+        <input class="table-filter" placeholder="Filter symbol" value="${filter}"></div>
+      <div class="table-scroll"><table class="data"><thead><tr>${cols.map(c=>`<th data-k="${c.key}" class="${c.key===sortKey?'sorted':''}" title="${c.tip||''}">${c.label}${c.key===sortKey?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead>
+      <tbody>${data.map(r=>`<tr>${cols.map(c=>`<td>${c.html(r)}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" class="muted">No stocks.</td></tr>`}</tbody></table></div>`;
+    el.querySelectorAll('th').forEach(th => th.addEventListener('click', () => { const k=th.dataset.k; if(k===sortKey) sortDir=-sortDir; else { sortKey=k; sortDir=-1; } draw(); }));
+    const inp = el.querySelector('.table-filter'); inp.addEventListener('input', e => { filter = e.target.value.trim().toUpperCase(); const pos=e.target.selectionStart; draw(); const n=el.querySelector('.table-filter'); n.focus(); n.setSelectionRange(pos,pos); });
+  }
+  el.classList.add('open'); draw();
+}
+
+// ---------------- CALENDAR tab ----------------
+const TYPE_ORDER = ['new','persistent','sustained'];
+const COLORS = {new:'var(--gold)', persistent:'var(--emerald)', sustained:'#5FA88A'};
+const LABELS = {new:'New EP', persistent:'Persistent EP', sustained:'Sustained EP'};
+
+function candleCell(cell, summary){
+  const total = summary ? TYPE_ORDER.reduce((s,t)=>s+(summary[t]||0),0) : 0;
+  if(!summary || total===0){ const w=document.createElement('div'); w.className='candle-wick'; w.style.height='10px'; cell.appendChild(w); return; }
+  const stack=document.createElement('div'); stack.className='candle-stack';
+  TYPE_ORDER.forEach(t=>{ const n=summary[t]||0; if(!n) return; const seg=document.createElement('div'); seg.className='candle-segment'; seg.style.height=Math.min(n*4,40)+'px'; seg.style.background=COLORS[t]; stack.appendChild(seg); });
+  cell.appendChild(stack);
+  if(total>=4){ const b=document.createElement('div'); b.className='count-total'; b.textContent=total; cell.appendChild(b); }
+  cell.title = TYPE_ORDER.filter(t=>summary[t]).map(t=>`${LABELS[t]}: ${summary[t]}`).join('\n');
+}
+
+function entryTags(type, r){
+  const tags = [];
+  if(type==='new'){ if(r.vol_x) tags.push(`<span class="tag">Vol ${num(r.vol_x,1)}×</span>`); if(r.tv_cr) tags.push(`<span class="tag">₹${num(r.tv_cr,0)} cr</span>`); }
+  if(type==='new' || type==='persistent'){
+    tags.push(`<span class="tag ${r.rs30>=0?'up':(r.rs30<0?'down':'')}">RS30 ${r.rs30===null||r.rs30===undefined?'—':(r.rs30>=0?'+':'')+num(r.rs30,1)+'%'}</span>`);
+    tags.push(`<span class="tag ${r.rs60>=0?'up':(r.rs60<0?'down':'')}">RS60 ${r.rs60===null||r.rs60===undefined?'—':(r.rs60>=0?'+':'')+num(r.rs60,1)+'%'}</span>`);
+    tags.push(`<span class="tag">DMA 20/50/100 ${dmaHtml(r.dma)}</span>`);
+    const rt = resultsText(r.results); if(rt) tags.push(`<span class="tag results">${rt}</span>`);
+    if(r.strong) tags.push(`<span class="tag gold">NEW-EP strength</span>`);
+  }
+  if(type==='sustained' || type==='persistent'){ if(r.vs_new_ep!==null && r.vs_new_ep!==undefined) tags.push(`<span class="tag ${r.vs_new_ep>=0?'up':'down'}">${r.vs_new_ep>=0?'+':''}${num(r.vs_new_ep,1)}% vs NEW EP</span>`); if(r.sessions!==undefined) tags.push(`<span class="tag">${r.sessions} sessions in</span>`); }
+  return tags.length ? `<div class="row-tags">${tags.join('')}</div>` : '';
+}
+
+async function openReceipt(key){
+  const el = document.getElementById('receipt');
+  const head = `<div class="receipt-head"><div class="receipt-date">${fmtDate(key)}</div><button class="receipt-close" onclick="document.getElementById('receipt').classList.remove('open')">Close</button></div>`;
+  el.innerHTML = head + `<div class="section"><div class="loading-note">Loading…</div></div>`; el.classList.add('open');
+  const detail = await getJSON(`data/${key}.json`);
+  if(!detail){ el.innerHTML = head + `<div class="section"><div class="empty-note">No data available for this date.</div></div>`; return; }
+  let html = head;
+  TYPE_ORDER.forEach(type=>{
+    const rows = detail.sections[type] || [];
+    html += `<div class="section"><div class="section-head"><div class="section-dot" style="background:${COLORS[type]}"></div><div class="section-name">${LABELS[type]} · ${rows.length}</div></div>`;
+    if(!rows.length) html += `<div class="empty-note">None today</div>`;
+    rows.forEach(r=>{
+      const badge = r.count!==undefined ? `<span class="count-badge">×${r.count}</span>` : '';
+      const anchor = type==='new' ? '' : `NEW EP ${fmtDate(r.new_ep_date)}`;
+      html += `<div class="row"><div><span class="ticker">${r.ticker}</span>${badge}</div>${pctSpan(r.pct)}<div class="anchor">${anchor}</div>${entryTags(type, r)}</div>`;
+    });
     html += `</div>`;
   });
-
-  receiptEl.innerHTML = html;
+  el.innerHTML = html; el.scrollIntoView({behavior:'smooth', block:'nearest'});
 }
 
-function closeReceipt(){
-  document.getElementById('receipt').classList.remove('open');
-  document.querySelectorAll('.day').forEach(el => el.classList.remove('selected'));
+// ---------------- ACTIVE EPs tab ----------------
+function rsPair(a, b){ const f=v=>v===null||v===undefined?'<span class="muted">—</span>':`<span class="${v>=0?'up':'down'}">${v>=0?'+':''}${v.toFixed(1)}</span>`; return `${f(a)}<span class="arrow">→</span>${f(b)}`; }
+async function openActive(key){
+  const el = document.getElementById('active-table');
+  const data = await getJSON(`data/active/${key}.json`);
+  if(!data){ el.classList.add('open'); el.innerHTML = `<div class="table-head"><div class="table-title">No data for ${fmtDate(key)}</div></div>`; return; }
+  const cols = [
+    {key:'ticker', label:'Ticker', html:r=>`<span class="tk">${r.ticker}</span>`, sort:r=>r.ticker},
+    {key:'new_ep_date', label:'NEW EP', html:r=>fmtDate(r.new_ep_date), sort:r=>r.new_ep_date},
+    {key:'p', label:'Persist.', tip:'Persistent EPs since the NEW EP', html:r=>r.p, sort:r=>r.p},
+    {key:'s', label:'Sust.', tip:'Sustained EPs since the NEW EP', html:r=>r.s, sort:r=>r.s},
+    {key:'vs', label:'vs NEW EP', tip:'Close vs NEW EP close', html:r=>pctCell(r.vs_new_ep), sort:r=>r.vs_new_ep},
+    {key:'sessions', label:'Sessions', tip:'Sessions since the NEW EP', html:r=>r.sessions, sort:r=>r.sessions},
+    {key:'left', label:'Left', tip:'Sessions left before EXPIRED (resets at each Persistent)', html:r=>r.left, sort:r=>r.left},
+    {key:'rs30', label:'RS30 at→now', tip:'RS30 vs Nifty 500: at NEW EP (day before) → on this date', html:r=>rsPair(r.at.rs30, r.now.rs30), sort:r=>r.now.rs30},
+    {key:'rs60', label:'RS60 at→now', tip:'RS60 vs Nifty 500: at NEW EP (day before) → on this date', html:r=>rsPair(r.at.rs60, r.now.rs60), sort:r=>r.now.rs60},
+    {key:'dma_at', label:'DMA at NEW EP', tip:'Above (▲) / below (▼) 20/50/100 DMA, day before the NEW EP', html:r=>dmaHtml(r.at.dma), sort:r=>['20','50','100'].filter(k=>r.at.dma[k]).length},
+    {key:'dma_now', label:'DMA now', tip:'Above (▲) / below (▼) 20/50/100 DMA on this date', html:r=>dmaHtml(r.now.dma), sort:r=>['20','50','100'].filter(k=>r.now.dma[k]).length},
+  ];
+  renderTable(el, `Active EPs · ${fmtDate(key)}`, 'NEW EP anchors alive at the close', cols, data.rows, {key:'p', dir:-1});
 }
 
-document.getElementById('prevBtn').addEventListener('click', () => changeMonth(-1));
-document.getElementById('nextBtn').addEventListener('click', () => changeMonth(1));
-
-// ---------------- Track Record tab ----------------
-const BUCKET_LABELS = {
-  1: 'Pure New', 2: 'Persistent ×1', 3: 'Persistent ×2', 4: 'Persistent ×3+',
-  5: 'Sustained ×1', 6: 'Sustained ×2', 7: 'Sustained ×3+', 8: 'Fizzle', 9: 'Mixed',
-};
-const BUCKET_ORDER = [1,2,3,4,5,6,7,8,9];
-const BENCH_LABELS = {NIFTY500: 'Nifty 500', MIDSMALL400: 'Midsmall 400'};
-
-let TRACK_RECORD = null;
-let currentHorizon = null;
-let currentWindow = null;
-
-async function loadTrackRecord(){
-  try{
-    const res = await fetch('data/track_record.json', {cache:'no-store'});
-    if(!res.ok) throw new Error('not found');
-    TRACK_RECORD = await res.json();
-  }catch(e){
-    TRACK_RECORD = null;
-    console.warn('Could not load data/track_record.json — Track Record tab will show empty.', e);
-  }
-  renderTrackRecordShell();
+// ---------------- RS LEADERS tab ----------------
+async function openRS(key){
+  const el = document.getElementById('rs-table');
+  const data = await getJSON(`data/rs/${key}.json`);
+  if(!data){ el.classList.add('open'); el.innerHTML = `<div class="table-head"><div class="table-title">No data for ${fmtDate(key)}</div></div>`; return; }
+  const cols = [
+    {key:'ticker', label:'Ticker', html:r=>`<span class="tk">${r.ticker}</span>${r.active_ep?'<span class="ep-dot" title="Active EP"></span>':''}`, sort:r=>r.ticker},
+    {key:'close', label:'Close', html:r=>num(r.close), sort:r=>r.close},
+    {key:'rs30', label:'RS30', tip:'30-session return minus Nifty 500, % points', html:r=>pctCell(r.rs30), sort:r=>r.rs30},
+    {key:'rs60', label:'RS60', tip:'60-session return minus Nifty 500, % points', html:r=>pctCell(r.rs60), sort:r=>r.rs60},
+    {key:'avg', label:'Avg value', tip:'50-day average traded value, ₹ crore', html:r=>`₹${num(r.avg_tv_cr,0)} cr`, sort:r=>r.avg_tv_cr},
+    {key:'high', label:'vs 52w high', tip:'Blank until 252 sessions of history are available', html:r=>pctCell(r.from_high), sort:r=>r.from_high},
+    {key:'dma', label:'DMA 20/50/100', html:r=>dmaHtml(r.dma), sort:r=>['20','50','100'].filter(k=>r.dma[k]).length},
+    {key:'ep', label:'Active EP', html:r=>r.active_ep?'<span class="up">Yes</span>':'<span class="muted">—</span>', sort:r=>r.active_ep?1:0},
+  ];
+  renderTable(el, `RS Leaders · ${fmtDate(key)}`, 'RS30 or RS60 > +20% vs Nifty 500 · close > ₹100 · avg value > ₹30 cr', cols, data.rows, {key:'rs60', dir:-1});
 }
 
-function renderTrackRecordShell(){
-  const horizonTabsEl = document.getElementById('horizonTabs');
-  const windowTabsEl = document.getElementById('windowTabs');
-  horizonTabsEl.innerHTML = '';
-  windowTabsEl.innerHTML = '';
-
-  if(!TRACK_RECORD || !TRACK_RECORD.horizons || TRACK_RECORD.horizons.length === 0
-     || !TRACK_RECORD.windows || TRACK_RECORD.windows.length === 0){
-    document.getElementById('trBody').innerHTML =
-      '<div class="empty-note">No matured events yet — check back once the pipeline has been running a while (roughly 3–4 weeks minimum for the first numbers).</div>';
-    return;
-  }
-
-  const [b1, b2] = TRACK_RECORD.benchmarks;
-  document.getElementById('benchHead1').textContent = BENCH_LABELS[b1] || b1;
-  document.getElementById('benchHead2').textContent = BENCH_LABELS[b2] || b2;
-
-  TRACK_RECORD.windows.forEach((w, i) => {
-    const btn = document.createElement('button');
-    btn.className = 'window-btn' + (i === 0 ? ' active' : '');
-    btn.textContent = w + ' window';
-    btn.addEventListener('click', () => {
-      currentWindow = w;
-      document.querySelectorAll('.window-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderTrackRecordTable();
-    });
-    windowTabsEl.appendChild(btn);
-  });
-
-  TRACK_RECORD.horizons.forEach((h, i) => {
-    const btn = document.createElement('button');
-    btn.className = 'horizon-btn' + (i === 0 ? ' active' : '');
-    btn.textContent = h + 'd';
-    btn.addEventListener('click', () => {
-      currentHorizon = h;
-      document.querySelectorAll('.horizon-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderTrackRecordTable();
-    });
-    horizonTabsEl.appendChild(btn);
-  });
-
-  currentWindow = TRACK_RECORD.windows[0];
-  currentHorizon = TRACK_RECORD.horizons[0];
-  renderTrackRecordTable();
-}
-
-function fmtStatCell(stat){
-  if(!stat || stat.n === 0){
-    return `<div class="tr-stat"><span class="none">No data</span></div>`;
-  }
-  const cls = stat.mean_excess >= 0 ? 'up' : 'down';
-  const sign = stat.mean_excess >= 0 ? '+' : '';
-  return `<div class="tr-stat">
-      <span class="excess ${cls}">${sign}${stat.mean_excess.toFixed(2)}%</span>
-      <span class="hit"> · ${stat.hit_rate}% hit</span>
-    </div>`;
-}
-
-function renderTrackRecordTable(){
-  const body = document.getElementById('trBody');
-  body.innerHTML = '';
-  const [b1, b2] = TRACK_RECORD.benchmarks;
-  const allTime = (TRACK_RECORD.all_time[currentWindow] && TRACK_RECORD.all_time[currentWindow][String(currentHorizon)]) || {};
-  const cohorts = (TRACK_RECORD.cohorts[currentWindow] && TRACK_RECORD.cohorts[currentWindow][String(currentHorizon)]) || {};
-
-  BUCKET_ORDER.forEach(bucket => {
-    const stats = allTime[String(bucket)] || {};
-    const s1 = stats[b1], s2 = stats[b2];
-    const n = (s1 && s1.n) || 0;
-
-    const row = document.createElement('div');
-    row.className = 'tr-row';
-    row.innerHTML = `
-      <div class="tr-bucket">${bucket} — ${BUCKET_LABELS[bucket]}</div>
-      <div class="tr-n">${n}</div>
-      ${fmtStatCell(s1)}
-      ${fmtStatCell(s2)}
-    `;
-
-    const cohortPanel = document.createElement('div');
-    cohortPanel.className = 'cohort-panel';
-    const bucketCohorts = cohorts[String(bucket)];
-    if(!bucketCohorts || Object.keys(bucketCohorts).length === 0){
-      cohortPanel.innerHTML = `<div class="cohort-empty">No matured events yet.</div>`;
-    } else {
-      const months = Object.keys(bucketCohorts).sort();
-      cohortPanel.innerHTML = months.map(m => {
-        const ms1 = bucketCohorts[m][b1], ms2 = bucketCohorts[m][b2];
-        return `<div class="cohort-row">
-            <div class="cohort-month">${m}</div>
-            <div class="tr-n">${(ms1 && ms1.n) || 0}</div>
-            ${fmtStatCell(ms1)}
-            ${fmtStatCell(ms2)}
-          </div>`;
-      }).join('');
-    }
-
-    row.addEventListener('click', () => {
-      const isOpen = cohortPanel.classList.contains('open');
-      document.querySelectorAll('.cohort-panel.open').forEach(p => p.classList.remove('open'));
-      document.querySelectorAll('.tr-row.expanded').forEach(r => r.classList.remove('expanded'));
-      if(!isOpen){
-        cohortPanel.classList.add('open');
-        row.classList.add('expanded');
-      }
-    });
-
-    body.appendChild(row);
-    body.appendChild(cohortPanel);
+// ---------------- TRACK RECORD tab ----------------
+const BENCH_LABELS = {NIFTY500:'Nifty 500', MIDSMALL400:'Midsmall 400'};
+let TR=null, curH=null, curW=null;
+function statCell(s){ if(!s || !s.n) return `<div class="tr-stat"><span class="none">No data</span></div>`;
+  return `<div class="tr-stat"><span class="excess ${s.mean_excess>=0?'up':'down'}">${s.mean_excess>=0?'+':''}${s.mean_excess.toFixed(2)}%</span><span class="hit"> · med ${s.median_excess>=0?'+':''}${s.median_excess.toFixed(1)}% · ${s.hit_rate}% hit</span></div>`; }
+function renderTR(){
+  const body=document.getElementById('trBody'); body.innerHTML='';
+  const [b1,b2]=TR.benchmarks, all=(TR.all_time[curW]||{})[String(curH)]||{}, coh=(TR.cohorts[curW]||{})[String(curH)]||{};
+  TR.groups.forEach(g=>{
+    const st=all[g]||{}, row=document.createElement('div'); row.className='tr-row';
+    row.innerHTML=`<div class="tr-bucket">${TR.group_labels[g]||g}</div><div class="tr-n">${(st[b1]&&st[b1].n)||0}</div>${statCell(st[b1])}${statCell(st[b2])}`;
+    const panel=document.createElement('div'); panel.className='cohort-panel'; const months=coh[g];
+    panel.innerHTML = !months ? `<div class="cohort-empty">No matured events yet.</div>` : Object.keys(months).sort().map(m=>`<div class="cohort-row"><div class="cohort-month">${m}</div><div class="tr-n">${(months[m][b1]&&months[m][b1].n)||0}</div>${statCell(months[m][b1])}${statCell(months[m][b2])}</div>`).join('');
+    row.addEventListener('click',()=>{ const open=panel.classList.contains('open'); body.querySelectorAll('.cohort-panel.open').forEach(p=>p.classList.remove('open')); body.querySelectorAll('.tr-row.expanded').forEach(r=>r.classList.remove('expanded')); if(!open){ panel.classList.add('open'); row.classList.add('expanded'); } });
+    body.appendChild(row); body.appendChild(panel);
   });
 }
-
-function switchTab(tab){
-  document.getElementById('tabBtnCalendar').classList.toggle('active', tab === 'calendar');
-  document.getElementById('tabBtnTrackRecord').classList.toggle('active', tab === 'trackrecord');
-  document.getElementById('tabBtnAudit').classList.toggle('active', tab === 'audit');
-  document.getElementById('tabCalendar').classList.toggle('active', tab === 'calendar');
-  document.getElementById('tabTrackRecord').classList.toggle('active', tab === 'trackrecord');
-  document.getElementById('tabAudit').classList.toggle('active', tab === 'audit');
+async function loadTR(){
+  TR = await getJSON('data/track_record.json');
+  if(!TR || !TR.windows){ document.getElementById('trBody').innerHTML='<div class="empty-note">No matured events yet.</div>'; return; }
+  document.getElementById('benchHead1').textContent=BENCH_LABELS[TR.benchmarks[0]]||TR.benchmarks[0];
+  document.getElementById('benchHead2').textContent=BENCH_LABELS[TR.benchmarks[1]]||TR.benchmarks[1];
+  const wt=document.getElementById('windowTabs'), ht=document.getElementById('horizonTabs');
+  TR.windows.forEach((w,i)=>{ const b=document.createElement('button'); b.className='window-btn'+(i===0?' active':''); b.textContent=w+' window'; b.onclick=()=>{curW=w; wt.querySelectorAll('button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); renderTR();}; wt.appendChild(b); });
+  TR.horizons.forEach((h,i)=>{ const b=document.createElement('button'); b.className='horizon-btn'+(i===0?' active':''); b.textContent='+'+h+'d'; b.onclick=()=>{curH=h; ht.querySelectorAll('button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); renderTR();}; ht.appendChild(b); });
+  curW=TR.windows[0]; curH=TR.horizons[0]; renderTR();
 }
 
-document.getElementById('tabBtnCalendar').addEventListener('click', () => switchTab('calendar'));
-document.getElementById('tabBtnTrackRecord').addEventListener('click', () => switchTab('trackrecord'));
-document.getElementById('tabBtnAudit').addEventListener('click', () => switchTab('audit'));
-
-// ---------------- Audit tab ----------------
-let AUDIT_DATA = null;
-
-async function loadAudit(){
-  try{
-    const res = await fetch('data/efficacy_audit.json', {cache:'no-store'});
-    if(!res.ok) throw new Error('not found');
-    AUDIT_DATA = await res.json();
-  }catch(e){
-    AUDIT_DATA = null;
-    console.warn('Could not load data/efficacy_audit.json — Audit tab will show empty.', e);
-  }
+// ---------------- AUDIT tab ----------------
+let AUDIT=null;
+function auditReturns(wd){
+  return Object.keys(wd.returns).sort((a,b)=>a-b).map(h=>{ const r=wd.returns[h];
+    if(!r.matured) return `<div class="audit-return-row"><div class="audit-return-head"><span class="horizon-label">+${h} sessions</span><span class="audit-return-pending">Pending</span></div></div>`;
+    const lines=Object.values(r.benchmarks).map(b=> b.excess_return===null?`<div class="audit-bench-line"><span>vs ${b.label}</span><span>index data not available yet</span></div>`:`<div class="audit-bench-line"><span>vs ${b.label} (${b.benchmark_return>=0?'+':''}${b.benchmark_return.toFixed(2)}%)</span><span class="excess ${b.excess_return>=0?'up':'down'}">${b.excess_return>=0?'+':''}${b.excess_return.toFixed(2)}% excess</span></div>`).join('');
+    return `<div class="audit-return-row"><div class="audit-return-head"><span class="horizon-label">+${h} sessions</span><span class="stock-return ${r.stock_return>=0?'up':'down'}">${r.stock_return>=0?'+':''}${r.stock_return.toFixed(2)}%</span></div>${lines}</div>`; }).join('');
 }
-
-// A stock's own matured return/excess-return numbers, read straight off its
-// tracker row (see src/efficacy/audit.py). Nothing here is blended across
-// stocks — this is what makes a specific number like "RAYMOND's 10D/10-session
-// excess return" checkable instead of inferred from a Track Record cohort.
-function renderAuditReturns(wd){
-  if(!wd.returns) return '';
-  const horizons = Object.keys(wd.returns).sort((a,b) => Number(a) - Number(b));
-  if(horizons.length === 0) return '';
-
-  const rows = horizons.map(h => {
-    const r = wd.returns[h];
-    if(r.excluded){
-      return `<div class="audit-return-row">
-          <div class="audit-return-head">
-            <span class="horizon-label">${h}-session</span>
-            <span class="audit-return-pending">${r.reason || 'Not tracked'}</span>
-          </div>
-        </div>`;
-    }
-    if(!r.matured){
-      const expected = r.expected_maturity_date
-        ? ` — matures ~${r.expected_maturity_date}`
-        : '';
-      return `<div class="audit-return-row">
-          <div class="audit-return-head">
-            <span class="horizon-label">${h}-session</span>
-            <span class="audit-return-pending">Pending${expected}</span>
-          </div>
-        </div>`;
-    }
-    const stockCls = r.stock_return >= 0 ? 'up' : 'down';
-    const stockSign = r.stock_return >= 0 ? '+' : '';
-    const benchLines = Object.entries(r.benchmarks).map(([key, b]) => {
-      if(b.benchmark_return === null || b.excess_return === null){
-        return `<div class="audit-bench-line"><span>${b.label}</span><span>—</span></div>`;
-      }
-      const bSign = b.benchmark_return >= 0 ? '+' : '';
-      const eSign = b.excess_return >= 0 ? '+' : '';
-      const eCls = b.excess_return >= 0 ? 'up' : 'down';
-      return `<div class="audit-bench-line">
-          <span>vs ${b.label} (${bSign}${b.benchmark_return.toFixed(2)}%)</span>
-          <span class="excess ${eCls}">${eSign}${b.excess_return.toFixed(2)}% excess</span>
-        </div>`;
-    }).join('');
-
-    return `<div class="audit-return-row">
-        <div class="audit-return-head">
-          <span class="horizon-label">${h}-session</span>
-          <span class="stock-return ${stockCls}">${stockSign}${r.stock_return.toFixed(2)}%</span>
-        </div>
-        ${benchLines}
-      </div>`;
-  }).join('');
-
-  return `<div class="audit-returns">${rows}</div>`;
+function renderAudit(q){
+  const el=document.getElementById('auditResult');
+  if(!q){ el.innerHTML='<div class="audit-empty">Search for a symbol to see every NEW_EP episode it has had.</div>'; return; }
+  if(!AUDIT){ el.innerHTML='<div class="audit-empty">Audit data not available yet.</div>'; return; }
+  const sym=q.trim().toUpperCase(), eps=AUDIT.stocks[sym];
+  if(!eps){ el.innerHTML=`<div class="audit-empty">No NEW_EP found for "${sym}".</div>`; return; }
+  el.innerHTML = `<div class="audit-header"><div class="audit-symbol">${sym}</div><div class="audit-meta">${eps.length} NEW_EP episode${eps.length===1?'':'s'}</div></div>` + eps.map(ep=>{
+    const end = ep.end_date ? ` on ${fmtDate(ep.end_date)}` : '';
+    let h = `<div class="audit-episode"><div class="audit-meta" style="color:var(--ink)">NEW EP ${fmtDate(ep.new_ep_date)} @ ${ep.new_ep_close}<span class="status-pill ${ep.status}">${ep.status}${end}</span></div>
+      <div class="audit-meta">${ep.persistent_total} Persistent · ${ep.sustained_total} Sustained</div><div class="audit-windows">`;
+    AUDIT.windows.forEach(w=>{ const wd=ep.windows[w];
+      h += wd ? `<div class="audit-window-card"><div class="wname">${w} window</div><div class="wbucket">${wd.group_label}</div><div class="wanchor">Returns from ${fmtDate(wd.base_date)} @ ${wd.base_close}</div><div class="audit-returns">${auditReturns(wd)}</div></div>`
+              : `<div class="audit-window-card"><div class="wname">${w} window</div><div class="wbucket pending">Window not complete yet</div></div>`; });
+    h += `</div><div class="audit-timeline-title">Events after the NEW EP</div>`;
+    h += ep.events.length ? ep.events.map(e=>`<div class="audit-event"><div class="audit-event-left"><div class="audit-event-label">${e.label.replace('_EP','').replace(/_/g,' ')}</div><div class="audit-event-date">${fmtDate(e.date)} · close ${e.close}</div></div></div>`).join('') : '<div class="audit-empty">No events yet.</div>';
+    return h + `</div>`; }).join('');
 }
+document.getElementById('auditSearch').addEventListener('input', e=>renderAudit(e.target.value));
 
-function renderAuditResult(query){
-  const resultEl = document.getElementById('auditResult');
-  if(!query){
-    resultEl.innerHTML = '<div class="audit-empty">Search for a symbol to see exactly why it landed in the bucket it did — every classification window, and every Persistent/Sustained/Fizzle event, with a marker showing which window(s) each one actually falls inside.</div>';
-    return;
-  }
-  if(!AUDIT_DATA || !AUDIT_DATA.stocks){
-    resultEl.innerHTML = '<div class="audit-empty">Audit data not available yet.</div>';
-    return;
-  }
-  const symbol = query.trim().toUpperCase();
-  const stock = AUDIT_DATA.stocks[symbol];
-  if(!stock){
-    resultEl.innerHTML = `<div class="audit-empty">No tracked NEW_EP found for "${symbol}".</div>`;
-    return;
-  }
-
-  let html = `<div class="audit-header">
-      <div class="audit-symbol">${symbol}</div>
-      <div class="audit-meta">NEW_EP on ${stock.new_ep_date} at close ${stock.new_ep_close}</div>
-    </div>`;
-
-  html += `<div class="audit-windows">`;
-  AUDIT_DATA.windows.forEach(w => {
-    const wd = stock.windows[w];
-    if(wd && wd.bucket !== null && wd.bucket !== undefined){
-      html += `<div class="audit-window-card">
-          <div class="wname">${w} window</div>
-          <div class="wbucket">${wd.bucket} — ${wd.bucket_label}</div>
-          <div class="wanchor">Anchor: ${wd.anchor_date} @ ${wd.anchor_close}</div>
-          ${renderAuditReturns(wd)}
-        </div>`;
-    } else {
-      html += `<div class="audit-window-card">
-          <div class="wname">${w} window</div>
-          <div class="wbucket pending">Not yet classified</div>
-        </div>`;
-    }
-  });
-  html += `</div>`;
-
-  html += `<div class="audit-timeline-title">Trigger events since NEW_EP</div>`;
-  if(!stock.events || stock.events.length === 0){
-    html += `<div class="audit-empty">No Persistent, Sustained, or Fizzle events yet.</div>`;
-  } else {
-    stock.events.forEach(e => {
-      const badges = AUDIT_DATA.windows.map(w => {
-        const cls = e.inside_windows.includes(w) ? 'in' : '';
-        return `<span class="audit-badge ${cls}">${w}</span>`;
-      }).join('');
-      const cleanLabel = e.label.replace('_EP', '').replace(/_/g, ' ');
-      html += `<div class="audit-event">
-          <div class="audit-event-left">
-            <div class="audit-event-label">${cleanLabel}</div>
-            <div class="audit-event-date">${e.date} · close ${e.close}</div>
-          </div>
-          <div class="audit-event-badges">${badges}</div>
-        </div>`;
-    });
-  }
-
-  resultEl.innerHTML = html;
-}
-
-document.getElementById('auditSearch').addEventListener('input', (e) => {
-  renderAuditResult(e.target.value);
-});
+// ---------------- tabs + init ----------------
+document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tab-btn').forEach(x=>x.classList.toggle('active', x===b));
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.toggle('active', p.id===`tab-${b.dataset.tab}`));
+}));
 
 (async function init(){
-  await loadIndex();
-  const initial = initialMonthFromData();
-  viewYear = initial.y; viewMonth = initial.m;
-  buildCalendar();
-  await loadTrackRecord();
-  await loadAudit();
+  const [idx, act, rs] = await Promise.all([getJSON('data/index.json'), getJSON('data/active_index.json'), getJSON('data/rs_index.json')]);
+  makeCalendar('calendar', idx||{}, candleCell, openReceipt);
+  const ac = makeCalendar('active', act||{}, countCell, openActive);
+  const rc = makeCalendar('rs', rs||{}, countCell, openRS);
+  if(ac.latest()){ ac.select(ac.latest()); openActive(ac.latest()); }
+  if(rc.latest()){ rc.select(rc.latest()); openRS(rc.latest()); }
+  loadTR();
+  AUDIT = await getJSON('data/efficacy_audit.json');
 })();
 </script>
 </body>

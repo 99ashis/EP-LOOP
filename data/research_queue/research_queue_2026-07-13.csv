@@ -1,0 +1,17 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+PPAP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-10,323.37,1,372.14,15.08
+BFINVEST,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-10,487.25,1,535.25,9.85
+BSOFT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-10,290.15,1,299.3,3.15
+IFBIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-07-10,1380.5,1,1423.4,3.11
+PGIL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,1671.6,39,2049.4,2.57
+LUXIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-06,1081.8,66,1309.0,2.55
+WOCKPHARMA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-06,1716.9,46,1854.5,2.42
+JASH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,503.25,19,544.4,2.19
+BELRISE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-09,234.73,23,236.56,2.16
+ARE&M,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-22,898.7,55,909.05,2.13
+PNCINFRA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-19,226.01,15,247.46,1.89
+SKIPPER,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,549.35,30,556.0,1.74
+RAMCOIND,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-25,342.75,11,372.0,1.16
+GABRIEL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-06-15,1146.3,19,1265.0,1.14
+FERMENTA,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-07-06,395.05,,,
+GOODLUCK,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-29,1474.6,,,

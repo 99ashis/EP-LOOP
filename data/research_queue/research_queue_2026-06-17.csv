@@ -1,0 +1,14 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+TARSONS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-16,238.73,1,278.11,16.5
+KIRLOSIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-19,3440.8,20,3628.7,11.84
+CEWATER,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-16,303.5,1,325.85,7.36
+PWL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,106.46,9,113.38,3.64
+IXIGO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-12,178.22,3,194.71,3.6
+RPTECH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-16,662.6,1,685.8,3.5
+THANGAMAYL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-04,5520.6,9,5632.7,3.45
+TMB,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-27,697.3,35,781.85,2.58
+SIEMENS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-15,3576.1,43,3725.4,2.43
+ITI,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,297.39,46,306.2,1.01
+BORORENEW,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-03,544.6,,,
+SOTL,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-03,514.6,,,
+TEJASNET,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-06-03,569.25,,,

@@ -14,3 +14,6 @@ venv/
 # Comment these out if you want price history / state committed to the repo (recommended for Phase 1).
 # data/prices/*.parquet
 # data/raw_bhavcopy/*.csv
+
+# v2: local price cache, rebuilt from data/raw_bhavcopy
+data/prices/

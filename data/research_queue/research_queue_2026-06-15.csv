@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+ALLTIME,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-04-21,234.71,37,254.09,8.48
+AEGISVOPAK,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-12,217.85,1,231.69,6.35
+BELRISE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-09,234.73,4,238.26,4.39
+AEGISLOG,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-11,925.9,2,984.3,4.22
+PGIL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-05-15,1671.6,20,1694.9,3.92
+WENDT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-12,7681.5,1,7959.0,3.61
+KIRLOSENG,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,1740.2,20,1933.8,2.29
+KERNEX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-29,1689.9,11,2037.2,2.2
+SAREGAMA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-14,384.55,21,462.6,1.48
+DREDGECORP,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-19,1004.7,18,1099.7,1.45
+JAYBARMARU,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-08,140.76,,,
+QUADFUTURE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-01,323.1,,,

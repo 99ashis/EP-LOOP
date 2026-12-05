@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+CCL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-06-08,1173.0,2,1193.4,3.86
+JNKINDIA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-20,336.69,35,498.0,2.88
+CEMPRO,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-30,815.25,27,1237.1,2.77
+CAPLIPOINT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-14,2023.8,18,2309.4,2.4
+UFBL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-20,400.8,14,560.4,1.9
+SENORES,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-15,1050.35,17,1112.6,1.65
+SUVEN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-18,252.57,16,268.8,1.64
+SANDHAR,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-05-21,586.2,13,718.45,1.35
+ITDC,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-04-09,529.35,41,600.75,1.15
+SOTL,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-06-03,514.6,,,
+AFCONS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-26,322.5,,,
+DIAMONDYD,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-05-26,1110.7,,,
