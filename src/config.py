@@ -169,6 +169,15 @@ BENCHMARK_HISTORY_PATH = BENCHMARK_DIR / "benchmark_history.parquet"
 BENCHMARK_DIR.mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------------------
+# Market regime badge (src/ep/regime.py)
+# ---------------------------------------------------------------------------
+REGIME_MA_SESSIONS = 50
+REGIME_CHANGE_SESSIONS = 10            # breadth change and 50-DMA slope look-back
+REGIME_MAIN_INDEX = "MIDSMALL400"      # headline phase uses this index
+REGIME_BREADTH_MIN_STOCKS = 300        # need this many stocks with a 50-DMA to report breadth
+SITE_REGIME_PATH = SITE_DATA_DIR / "regime.json"
+
+# ---------------------------------------------------------------------------
 # Efficacy study (Track Record)
 # ---------------------------------------------------------------------------
 EFFICACY_DIR = DATA_DIR / "efficacy"

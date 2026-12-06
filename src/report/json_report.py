@@ -9,6 +9,7 @@ JSON files for the GitHub Pages site (docs/index.html):
   docs/data/active_index.json   {date: count}
   docs/data/rs/<date>.json      RS Leaders tab: that day's list
   docs/data/rs_index.json       {date: count}
+  docs/data/regime.json         {date: market phase + indicators} (badge)
 """
 from __future__ import annotations
 
@@ -117,3 +118,46 @@ def save_day(output: pd.DataFrame, active: pd.DataFrame, leaders: pd.DataFrame, 
         })
     _write(config.SITE_RS_DIR / f"{key}.json", {"date": key, "rows": rs})
     _update_index("rs_index.json", key, len(rs))
+
+
+PHASE_TEXT = {
+    "RISING": "Rising market",
+    "FALLING_IMPROVING": "Falling market · breadth improving",
+    "FALLING_DETERIORATING": "Falling market · breadth deteriorating",
+    "FALLING": "Falling market",
+}
+
+
+def regime_entry(row: pd.Series) -> dict:
+    def idx(key):
+        return {"close": _clean(row.get(f"{key}_CLOSE")), "ma50": _clean(row.get(f"{key}_MA50")),
+                "above": _clean(row.get(f"{key}_ABOVE_MA50")), "ma_rising": _clean(row.get(f"{key}_MA50_RISING"))}
+    above = row.get("BREADTH_ABOVE_50")
+    return {
+        "phase": _clean(row.get("PHASE")),
+        "n500": idx("NIFTY500"),
+        "ms400": idx("MIDSMALL400"),
+        "breadth": {"pct": _clean(row.get("BREADTH_PCT")), "chg10": _clean(row.get("BREADTH_CHANGE_10")),
+                    "above50": None if above is None or pd.isna(above) else bool(above)},
+    }
+
+
+def regime_line(row: pd.Series | None) -> str:
+    if row is None or pd.isna(row.get("PHASE")):
+        return "Market: not enough history yet"
+    b, c = row.get("BREADTH_PCT"), row.get("BREADTH_CHANGE_10")
+    ms = "above" if bool(row.get("MIDSMALL400_ABOVE_MA50")) else "below"
+    n5 = row.get("NIFTY500_ABOVE_MA50")
+    n5s = "" if pd.isna(n5) else f", Nifty 500 {'above' if bool(n5) else 'below'} 50-DMA"
+    br = "" if pd.isna(b) else f", breadth {b:.0f}% ({'+' if c >= 0 else ''}{c:.1f} pts in 10 sessions)" if not pd.isna(c) else f", breadth {b:.0f}%"
+    return f"Market: {PHASE_TEXT.get(row['PHASE'], row['PHASE'])} (MIDSML 400 {ms} 50-DMA{n5s}{br})"
+
+
+def save_regime(regime: pd.DataFrame, dates: list[date]) -> None:
+    path = config.SITE_REGIME_PATH
+    data = json.loads(path.read_text()) if path.exists() else {}
+    for d in dates:
+        ts = pd.Timestamp(d)
+        if ts in regime.index:
+            data[d.isoformat()] = regime_entry(regime.loc[ts])
+    path.write_text(json.dumps(dict(sorted(data.items())), separators=(",", ":")))
