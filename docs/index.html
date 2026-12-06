@@ -283,6 +283,21 @@
   .status-pill.ACTIVE{background:var(--emerald); color:var(--bg);}
   .status-pill.FAILED{background:var(--coral); color:var(--bg);}
   .status-pill.EXPIRED{background:var(--surface-3); color:var(--ink-muted);}
+
+  /* ---- market regime badge ---- */
+  .market-strip{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 32px;
+                padding:14px 18px; background:var(--surface); border:1px solid var(--hairline); border-radius:16px;}
+  .market-strip .ms-label{font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.1em; color:var(--ink-muted); text-transform:uppercase; margin-right:4px;}
+  .phase-pill{font-family:'Space Mono',monospace; font-size:11px; font-weight:700; padding:5px 12px; border-radius:100px; color:var(--bg);}
+  .phase-pill.RISING{background:var(--emerald);} .phase-pill.FALLING_IMPROVING{background:var(--gold);}
+  .phase-pill.FALLING_DETERIORATING{background:var(--coral);} .phase-pill.FALLING{background:var(--coral);} .phase-pill.NA{background:var(--surface-3); color:var(--ink-muted);}
+  .ind{font-family:'Space Mono',monospace; font-size:10.5px; padding:4px 10px; border-radius:100px; background:var(--surface-3); color:var(--ink-muted);}
+  .ind b{font-weight:700;} .ind .y{color:var(--emerald);} .ind .n{color:var(--coral);}
+  .ms-date{margin-left:auto; font-family:'Space Mono',monospace; font-size:10px; color:var(--ink-muted);}
+  .phase-bar{position:absolute; left:8px; right:8px; bottom:4px; height:3px; border-radius:2px;}
+  .phase-bar.RISING{background:var(--emerald);} .phase-bar.FALLING_IMPROVING{background:var(--gold);} .phase-bar.FALLING_DETERIORATING{background:var(--coral);} .phase-bar.FALLING{background:var(--coral); opacity:0.5;}
+  .day{position:relative;}
+  .phase-note{font-family:'Space Mono',monospace; font-size:11px; color:var(--ink-muted); padding:10px 28px 0;}
 </style>
 </head>
 <body>
@@ -294,6 +309,8 @@
   <div class="eyebrow">NSE · Daily episodic pivot tracker</div>
   <h1>Every <span>EPISODIC PIVOT.</span><br>&amp; Subsequent Episodes.</h1>
   <p class="tagline">Big price moves on heavy volume, tracked daily. Persistent and Sustained EPs are often the beginning of large moves. Tap any day to see exactly what fired.</p>
+
+  <div class="market-strip" id="marketStrip"><span class="ms-label">Market</span><span class="ind">Loading…</span></div>
 
   <div class="tabbar">
     <button class="tab-btn active" data-tab="calendar">CALENDAR</button>
@@ -312,6 +329,7 @@
       </div>
       <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
       <div class="grid" id="cal-calendar-grid"></div>
+      <div class="legend" style="margin-top:10px"><div class="legend-item"><div class="legend-swatch" style="background:var(--emerald);height:3px"></div>Rising market</div><div class="legend-item"><div class="legend-swatch" style="background:var(--gold);height:3px"></div>Falling · breadth improving</div><div class="legend-item"><div class="legend-swatch" style="background:var(--coral);height:3px"></div>Falling · breadth deteriorating</div></div>
       <div class="legend">
         <div class="legend-item"><div class="legend-swatch" style="background:var(--gold)"></div>New EP</div>
         <div class="legend-item"><div class="legend-swatch" style="background:var(--emerald)"></div>Persistent EP</div>
@@ -331,6 +349,7 @@
       </div>
       <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
       <div class="grid" id="cal-active-grid"></div>
+      <div class="legend" style="margin-top:10px"><div class="legend-item"><div class="legend-swatch" style="background:var(--emerald);height:3px"></div>Rising market</div><div class="legend-item"><div class="legend-swatch" style="background:var(--gold);height:3px"></div>Falling · breadth improving</div><div class="legend-item"><div class="legend-swatch" style="background:var(--coral);height:3px"></div>Falling · breadth deteriorating</div></div>
       <div class="tr-note" style="margin:16px 0 0">Number = NEW_EP anchors alive at that day's close. An anchor ends when the stock closes below its pre-EP close (failed) or after 50 sessions without a Persistent EP (expired).</div>
     </div>
     <div class="table-card" id="active-table"></div>
@@ -345,6 +364,7 @@
       </div>
       <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
       <div class="grid" id="cal-rs-grid"></div>
+      <div class="legend" style="margin-top:10px"><div class="legend-item"><div class="legend-swatch" style="background:var(--emerald);height:3px"></div>Rising market</div><div class="legend-item"><div class="legend-swatch" style="background:var(--gold);height:3px"></div>Falling · breadth improving</div><div class="legend-item"><div class="legend-swatch" style="background:var(--coral);height:3px"></div>Falling · breadth deteriorating</div></div>
       <div class="tr-note" style="margin:16px 0 0">Close &gt; ₹100, RS30 or RS60 vs Nifty 500 above +20% (stock return minus index return, % points), and 50-day average traded value above ₹30 cr. <span class="ep-dot"></span> = stock has an active EP.</div>
     </div>
     <div class="table-card" id="rs-table"></div>
@@ -392,6 +412,27 @@ function resultsText(r){ if(!r || r.offset===null || r.offset===undefined) retur
   const o=r.offset; const when = o===0 ? 'same session' : (o<0 ? `in ${-o} session${o===-1?'':'s'}` : `${o} session${o===1?'':'s'} ago`);
   return `Results ${fmtDate(r.date)} · ${when}`; }
 
+
+// ---------------- market regime ----------------
+let REGIME = {};
+const PHASE_TEXT = {RISING:'Rising market', FALLING_IMPROVING:'Falling · breadth improving', FALLING_DETERIORATING:'Falling · breadth deteriorating', FALLING:'Falling market'};
+function yn(v, yes='▲', no='▼'){ return v===true?`<span class="y">${yes}</span>`:(v===false?`<span class="n">${no}</span>`:'<span>·</span>'); }
+function phaseNote(key){ const r=REGIME[key]; if(!r||!r.phase) return ''; const b=r.breadth||{};
+  return `<div class="phase-note">Market that day: <b>${PHASE_TEXT[r.phase]}</b> · MIDSML 400 ${r.ms400.above?'above':'below'} 50-DMA · breadth ${b.pct!==null&&b.pct!==undefined?b.pct.toFixed(0)+'%':'—'}${b.chg10!==null&&b.chg10!==undefined?` (${b.chg10>=0?'+':''}${b.chg10.toFixed(1)} pts / 10 sessions)`:''}</div>`; }
+function renderMarketStrip(){
+  const el=document.getElementById('marketStrip'); const keys=Object.keys(REGIME).sort();
+  const key=keys.reverse().find(k=>REGIME[k] && REGIME[k].phase);
+  if(!key){ el.innerHTML='<span class="ms-label">Market</span><span class="phase-pill NA">Not enough history</span>'; return; }
+  const r=REGIME[key], b=r.breadth||{};
+  const chg = b.chg10===null||b.chg10===undefined ? '' : ` <span class="${b.chg10>=0?'y':'n'}">${b.chg10>=0?'↑':'↓'} ${b.chg10>=0?'+':''}${b.chg10.toFixed(1)}</span>`;
+  el.innerHTML = `<span class="ms-label">Market</span><span class="phase-pill ${r.phase}">${PHASE_TEXT[r.phase]}</span>
+    <span class="ind" title="NIFTY MIDSML 400 vs its 50-day average (headline definition)">MIDSML 400 ${yn(r.ms400.above)} 50-DMA</span>
+    <span class="ind" title="Nifty 500 vs its 50-day average">Nifty 500 ${yn(r.n500.above)} 50-DMA</span>
+    <span class="ind" title="Share of NSE stocks above their own 50-day average; arrow = change over 10 sessions">Breadth <b>${b.pct!==null&&b.pct!==undefined?b.pct.toFixed(0)+'%':'—'}</b>${chg}</span>
+    <span class="ind" title="Is each index's 50-day average higher than 10 sessions ago?">50-DMA slope MIDSML ${yn(r.ms400.ma_rising)} · N500 ${yn(r.n500.ma_rising)}</span>
+    <span class="ms-date">at close ${fmtDate(key)}</span>`;
+}
+
 // ---------------- generic month calendar ----------------
 function makeCalendar(id, index, renderCell, onPick){
   const st = {index, y:null, m:null};
@@ -407,6 +448,7 @@ function makeCalendar(id, index, renderCell, onPick){
       const cell = document.createElement('div'); cell.className = 'day' + (val===undefined ? ' no-data' : ''); cell.dataset.date = key;
       cell.innerHTML = `<div class="daynum">${d}</div>`;
       renderCell(cell, val);
+      const rg=REGIME[key]; if(rg && rg.phase){ const bar=document.createElement('div'); bar.className='phase-bar '+rg.phase; bar.title=PHASE_TEXT[rg.phase]; cell.appendChild(bar); }
       if(val!==undefined) cell.addEventListener('click', () => { grid.querySelectorAll('.day').forEach(x=>x.classList.remove('selected')); cell.classList.add('selected'); onPick(key); });
       grid.appendChild(cell);
     }
@@ -426,13 +468,13 @@ function countCell(cell, val){
 }
 
 // ---------------- sortable table ----------------
-function renderTable(el, title, sub, cols, rows, defaultSort){
+function renderTable(el, title, sub, cols, rows, defaultSort, opts={}){
   let sortKey = defaultSort.key, sortDir = defaultSort.dir, filter = '';
   function draw(){
     let data = rows.filter(r => !filter || r.ticker.includes(filter));
     const col = cols.find(c=>c.key===sortKey);
     data.sort((a,b)=>{ const va=col.sort(a), vb=col.sort(b); if(va===vb) return 0; if(va===null||va===undefined) return 1; if(vb===null||vb===undefined) return -1; return (va<vb?-1:1)*sortDir; });
-    el.innerHTML = `<div class="table-head"><div><div class="table-title">${title}</div><div class="table-sub">${sub} · ${data.length} stock${data.length===1?'':'s'}</div></div>
+    el.innerHTML = `<div class="table-head"><div><div class="table-title">${title}</div><div class="table-sub">${sub} · ${data.length} stock${data.length===1?'':'s'}</div>${opts.note||''}</div>
         <input class="table-filter" placeholder="Filter symbol" value="${filter}"></div>
       <div class="table-scroll"><table class="data"><thead><tr>${cols.map(c=>`<th data-k="${c.key}" class="${c.key===sortKey?'sorted':''}" title="${c.tip||''}">${c.label}${c.key===sortKey?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead>
       <tbody>${data.map(r=>`<tr>${cols.map(c=>`<td>${c.html(r)}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" class="muted">No stocks.</td></tr>`}</tbody></table></div>`;
@@ -477,7 +519,7 @@ async function openReceipt(key){
   el.innerHTML = head + `<div class="section"><div class="loading-note">Loading…</div></div>`; el.classList.add('open');
   const detail = await getJSON(`data/${key}.json`);
   if(!detail){ el.innerHTML = head + `<div class="section"><div class="empty-note">No data available for this date.</div></div>`; return; }
-  let html = head;
+  let html = head + phaseNote(key);
   TYPE_ORDER.forEach(type=>{
     const rows = detail.sections[type] || [];
     html += `<div class="section"><div class="section-head"><div class="section-dot" style="background:${COLORS[type]}"></div><div class="section-name">${LABELS[type]} · ${rows.length}</div></div>`;
@@ -511,7 +553,7 @@ async function openActive(key){
     {key:'dma_at', label:'DMA at NEW EP', tip:'Above (▲) / below (▼) 20/50/100 DMA, day before the NEW EP', html:r=>dmaHtml(r.at.dma), sort:r=>['20','50','100'].filter(k=>r.at.dma[k]).length},
     {key:'dma_now', label:'DMA now', tip:'Above (▲) / below (▼) 20/50/100 DMA on this date', html:r=>dmaHtml(r.now.dma), sort:r=>['20','50','100'].filter(k=>r.now.dma[k]).length},
   ];
-  renderTable(el, `Active EPs · ${fmtDate(key)}`, 'NEW EP anchors alive at the close', cols, data.rows, {key:'p', dir:-1});
+  renderTable(el, `Active EPs · ${fmtDate(key)}`, 'NEW EP anchors alive at the close', cols, data.rows, {key:'p', dir:-1}, {note: phaseNote(key).replace('phase-note','table-sub').replace('padding','x')});
 }
 
 // ---------------- RS LEADERS tab ----------------
@@ -529,7 +571,7 @@ async function openRS(key){
     {key:'dma', label:'DMA 20/50/100', html:r=>dmaHtml(r.dma), sort:r=>['20','50','100'].filter(k=>r.dma[k]).length},
     {key:'ep', label:'Active EP', html:r=>r.active_ep?'<span class="up">Yes</span>':'<span class="muted">—</span>', sort:r=>r.active_ep?1:0},
   ];
-  renderTable(el, `RS Leaders · ${fmtDate(key)}`, 'RS30 or RS60 > +20% vs Nifty 500 · close > ₹100 · avg value > ₹30 cr', cols, data.rows, {key:'rs60', dir:-1});
+  renderTable(el, `RS Leaders · ${fmtDate(key)}`, 'RS30 or RS60 > +20% vs Nifty 500 · close > ₹100 · avg value > ₹30 cr', cols, data.rows, {key:'rs60', dir:-1}, {note: phaseNote(key).replace('phase-note','table-sub').replace('padding','x')});
 }
 
 // ---------------- TRACK RECORD tab ----------------
@@ -594,7 +636,8 @@ document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>
 }));
 
 (async function init(){
-  const [idx, act, rs] = await Promise.all([getJSON('data/index.json'), getJSON('data/active_index.json'), getJSON('data/rs_index.json')]);
+  const [idx, act, rs, rg] = await Promise.all([getJSON('data/index.json'), getJSON('data/active_index.json'), getJSON('data/rs_index.json'), getJSON('data/regime.json')]);
+  REGIME = rg || {}; renderMarketStrip();
   makeCalendar('calendar', idx||{}, candleCell, openReceipt);
   const ac = makeCalendar('active', act||{}, countCell, openActive);
   const rc = makeCalendar('rs', rs||{}, countCell, openRS);

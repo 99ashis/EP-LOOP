@@ -60,9 +60,9 @@ def _table(rows: pd.DataFrame, kind: str) -> list[str]:
     return lines
 
 
-def build_daily_text_report(output: pd.DataFrame, as_of: date) -> str:
+def build_daily_text_report(output: pd.DataFrame, as_of: date, market_line: str | None = None) -> str:
     header = f"EP DAILY ALERT — {as_of.strftime(DATE_FMT)}"
-    parts = [header, "=" * 60, ""]
+    parts = [header, "=" * 60] + ([market_line] if market_line else []) + [""]
     for label, title, kind in [
         (config.STATUS_NEW, "NEW EP", "new"),
         (config.STATUS_PERSISTENT, "PERSISTENT EP", "persistent"),

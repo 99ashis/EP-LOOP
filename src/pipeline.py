@@ -23,6 +23,7 @@ from src.enrichment.results_calendar import ResultsLookup
 from src.ep import state_store
 from src.ep.engine import SessionIndex, run_day
 from src.ep.features import compute_features
+from src.ep.regime import compute_regime
 from src.report import json_report, text_report
 from src.research.trigger import build_research_queue, save_research_queue
 
@@ -39,6 +40,7 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
         panel = build_panel(end_date=dates[-1])
     bench = load_benchmarks(panel.sessions)
     feats = compute_features(panel, bench)
+    regime = compute_regime(panel, bench)
     lookup = ResultsLookup()
     sidx = SessionIndex(calendar.archived_sessions())
 
@@ -55,12 +57,15 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
         anchors = res.anchors
         state_store.save_state(anchors, d)
         res.output.to_csv(config.EP_OUTPUT_DIR / f"ep_snapshot_{d.isoformat()}.csv", index=False)
-        text_report.save_text_report(text_report.build_daily_text_report(res.output, d), d)
+        regime_row = regime.loc[ts] if ts in regime.index else None
+        text_report.save_text_report(
+            text_report.build_daily_text_report(res.output, d, json_report.regime_line(regime_row)), d)
         json_report.save_day(res.output, res.active, res.rs_leaders, d)
         outputs[d] = res.output
         counts = res.output["LABEL"].value_counts().to_dict() if not res.output.empty else {}
         logger.info("%s: %d live anchors, labels %s, %d RS leaders.", d, len(anchors), counts, len(res.rs_leaders))
 
+    json_report.save_regime(regime, list(outputs.keys()))
     events_log.append_events(list(outputs.values()))
     tracker = tracker_mod.build_tracker(events_log.load_events_log(), panel, bench)
     tracker_mod.save_tracker(tracker)

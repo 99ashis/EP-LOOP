@@ -217,7 +217,7 @@ def run_day(
 
     # ---------------- NEW_EP scan ----------------
     anchored = {a["SYMBOL"] for a in live}
-    for sym in traded_today - anchored:
+    for sym in sorted(traded_today - anchored):
         if not _meets_new_ep(feats, panel, i, sym):
             continue
         close = float(_num(panel.close, i, sym))
@@ -237,6 +237,7 @@ def run_day(
         live.append(anchor)
 
     anchors = pd.DataFrame(live, columns=ANCHOR_COLUMNS)
+    anchors = anchors.sort_values("SYMBOL").reset_index(drop=True)
     output = pd.DataFrame(out_rows, columns=OUTPUT_COLUMNS)
     order = {config.STATUS_NEW: 0, config.STATUS_PERSISTENT: 1, config.STATUS_SUSTAINED: 2,
              config.STATUS_FAILED: 3, config.STATUS_EXPIRED: 4}
