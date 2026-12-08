@@ -1,0 +1,11 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+CARRARO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-04,572.9,1,647.2,12.97
+ZAGGLE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-26,162.51,7,173.74,9.67
+SAKSOFT,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-04,141.27,1,154.32,9.24
+APEX,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-01,311.1,4,323.85,8.0
+SWANCORP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-04,239.71,1,256.11,6.84
+PDSL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-30,478.0,5,489.05,5.09
+DRREDDY,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-10-26,1310.9,28,1437.0,3.86
+TECHNOCRAF,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-03,506.85,22,567.8,2.06
+AMBER,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-13,6772.0,15,6834.0,1.24
+KITEX,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-30,153.58,,,
