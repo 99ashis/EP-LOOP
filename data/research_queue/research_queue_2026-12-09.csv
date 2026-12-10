@@ -1,0 +1,9 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+INFOBEAN,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-02,154.58,25,164.06,8.2
+CORONA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-07,2575.4,2,2615.4,5.81
+KPITTECH,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-07,547.9,2,588.0,5.8
+AEROPLANE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-04,258.05,3,272.25,3.49
+IDEAFORGE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-27,789.2,8,902.05,2.83
+GREAVESCOT,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-17,243.5,15,351.6,1.84
+CHALET,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-23,869.25,11,885.25,1.76
+KOPRAN,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-25,289.52,,,
