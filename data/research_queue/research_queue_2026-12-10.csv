@@ -1,0 +1,5 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+FIEMIND,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-13,2133.3,18,2135.1,4.06
+EIHOTEL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-20,334.15,13,356.35,1.97
+ENRIN,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-30,3332.1,8,3414.0,1.16
+DHAMPURSUG,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-26,180.01,,,
