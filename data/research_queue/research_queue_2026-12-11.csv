@@ -1,0 +1,12 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+HPL,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-10,288.4,1,329.17,14.14
+SWIGGY,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-10,192.8,1,217.23,12.67
+JUBLPHARMA,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-10,1069.95,1,1113.15,4.04
+BANKBARODA,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-11,275.0,21,300.75,2.02
+MARSONS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-30,148.62,28,175.04,1.0
+CARRARO,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,572.9,,,
+QUICKHEAL,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-12-04,169.31,,,
+SAKSOFT,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,141.27,,,
+SWANCORP,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,239.71,,,
+GOKEX,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-11-27,793.65,,,
+IDEAFORGE,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-11-27,789.2,,,
