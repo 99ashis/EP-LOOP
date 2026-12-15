@@ -1,0 +1,12 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+BAJAJHCARE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-14,382.45,1,414.05,8.26
+ADFFOODS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-14,250.2,1,266.02,6.32
+AVANTIFEED,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-14,798.7,1,843.25,5.58
+AEROPLANE,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-12-04,258.05,7,273.86,2.4
+THOMASCOOK,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-23,129.39,15,137.2,2.17
+CENTUM,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-09-07,4376.9,66,4561.3,2.02
+FRACTAL,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-10-21,785.9,37,835.95,1.07
+GOKEX,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-11-27,793.65,12,927.9,1.04
+APEX,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-12-01,311.1,,,
+HEGAM,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-01,331.8,,,
+TEMPSENS,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-01,532.55,,,
