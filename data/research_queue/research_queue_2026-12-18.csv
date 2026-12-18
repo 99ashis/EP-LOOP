@@ -1,0 +1,13 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+JARO,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-12,402.2,25,420.9,10.0
+MINDACORP,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-14,780.6,4,829.4,3.51
+BLS,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-17,280.5,1,290.2,3.46
+UNICHEMLAB,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-17,558.15,1,576.3,3.25
+KPITTECH,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-12-07,547.9,9,567.6,2.45
+FORTIS,3rd Sustained day for this NEW_EP — check if fundamentals confirm the move is holding,SUSTAINED_EP,2026-12-03,872.75,11,909.55,1.66
+AEROPLANE,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,258.05,,,
+CARRARO,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,572.9,,,
+QUICKHEAL,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-12-04,169.31,,,
+SAKSOFT,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,141.27,,,
+SWANCORP,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,239.71,,,
+VIKRAMSOLR,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-04,147.08,,,
