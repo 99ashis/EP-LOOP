@@ -1,0 +1,8 @@
+SYMBOL,TRIGGER_REASON_FOR_RESEARCH,LABEL,NEW_EP_DATE,NEW_EP_CLOSE,SESSIONS_SINCE_NEW_EP,CLOSE,PCT_MOVE
+BELRISE,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-11-16,235.09,24,279.67,15.46
+GALAPREC,1st Persistent pivot for this NEW_EP — check if fundamentals support continued conviction,PERSISTENT_EP,2026-12-15,1389.8,4,1400.0,3.35
+AVANTIFEED,5D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-14,798.7,,,
+BAJAJHCARE,5D window resolved to Persistent ×3+,PERSISTENT_EP,2026-12-14,382.45,,,
+CORONA,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-07,2575.4,,,
+KPITTECH,10D window resolved to Persistent ×2,PERSISTENT_EP,2026-12-07,547.9,,,
+MANAKCOAT,10D window resolved to Persistent ×3+,PERSISTENT_EP,2026-12-07,171.45,,,

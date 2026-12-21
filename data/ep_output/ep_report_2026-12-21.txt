@@ -1,0 +1,88 @@
+EP DAILY ALERT — 21-Dec-26
+============================================================
+Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 39% (-6.7 pts in 10 sessions))
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+JSWHL           +19.6%  21-Dec-26    -9.5%  -11.4%  N/N/N
+TANAA            +8.9%  21-Dec-26   -24.3%  -26.2%  N/N/-
+TEJASNET         +5.7%  21-Dec-26   -14.9%  -30.5%  N/N/N
+METROPOLIS       +5.0%  21-Dec-26    +2.7%   +0.9%  Y/Y/Y
+PRIVISCL         +5.0%  21-Dec-26   +15.7%   +7.5%  Y/Y/Y
+ONIXSOLAR        +4.9%  21-Dec-26   -10.4%  -17.1%  Y/N/-
+CROMPTON         +4.2%  21-Dec-26    +0.7%   -9.0%  Y/Y/N
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+BELRISE         +15.5%  16-Nov-26      1   +4.3%   -5.4%  Y/Y/Y
+AFFLE            +9.4%  02-Nov-26      2  -17.0%  -15.2%  N/N/N
+IVALUE           +8.7%  06-Nov-26      6  +47.5%  +25.8%  Y/Y/Y
+PARAS            +8.5%  15-Apr-26     29  +11.6%   +0.2%  Y/Y/Y
+ENGINERSIN       +7.3%  02-Nov-26      5   -5.1%   +0.8%  Y/Y/Y
+ROSSTECH         +6.5%  10-Apr-26     24   +6.6%  +15.1%  Y/Y/Y
+BOROLTD          +6.4%  30-Oct-26      4   -3.8%  +16.0%  N/Y/Y
+NAZARA           +6.3%  15-May-26      9  -18.1%   -4.8%  N/N/N
+KSHINTL          +6.0%  27-May-26     15   +0.9%   -3.5%  Y/Y/Y
+AZAD             +5.3%  09-Jul-26      9   -0.6%   -7.2%  Y/Y/Y
+APLLTD           +5.2%  04-Nov-26      4  +17.7%  +26.6%  Y/Y/Y
+EMUDHRA          +5.0%  27-Oct-26      9  +56.3%  -17.6%  Y/Y/Y
+CHENNPETRO       +4.3%  16-Mar-26     29  -32.2%  -21.5%  N/N/N
+VENUSPIPES       +4.2%  19-Jun-26     16  -11.4%  -27.5%  Y/N/N
+NITINSPIN        +4.1%  18-Aug-26      4   +4.6%  +16.8%  Y/Y/Y
+TITAGARH         +3.7%  07-Apr-26     14   -4.2%  -21.9%  N/N/N
+AVANTIFEED       +3.4%  14-Dec-26      2   +6.5%   -2.0%  Y/Y/Y
+GALAPREC         +3.4%  15-Dec-26      1  +14.3%  +24.4%  Y/Y/Y
+AEQUS            +3.2%  10-Apr-26     36   -1.0%   -6.0%  Y/N/N
+SMSPHARMA        +3.1%  18-Sep-26      7  -12.3%   -0.0%  Y/Y/Y
+ZENTEC           +3.0%  09-Apr-26     23   +1.6%   +4.7%  N/Y/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+ARIS             +3.0%  25-Nov-26      2     +14.9%
+INOXGREEN        +3.0%  02-Nov-26      1      +2.5%
+KDDL             +2.9%  20-May-26     12     +74.4%
+POLYMED          +2.8%  18-Dec-26      1      +2.8%
+CHEMPLASTS       +2.8%  22-Sep-26      6     +70.3%
+QUADFUTURE       +2.7%  01-Jun-26     18     +40.0%
+FORCEMOT         +2.6%  08-Dec-26      2      +7.4%
+TATVA            +2.5%  20-Jul-26      6      +2.8%
+NELCAST          +2.5%  09-Dec-26      2      +9.5%
+ACUTAAS          +2.4%  27-Oct-26      9     +14.8%
+SAMBHV           +2.3%  20-Aug-26     17     +43.2%
+AVALON           +2.2%  08-May-26     24     +64.3%
+HPL              +2.2%  10-Dec-26      1      +8.0%
+INDGN            +2.0%  03-Aug-26     16     +31.2%
+SPORTKING        +2.0%  23-Nov-26      2      +3.8%
+BBOX             +1.9%  28-Apr-26     31     +75.5%
+SAKSOFT          +1.9%  04-Dec-26      1      +6.1%
+DATAPATTNS       +1.9%  09-Nov-26      5     +29.0%
+LUMAXTECH        +1.9%  11-Aug-26     11     +19.8%
+SAILIFE          +1.9%  06-Nov-26      9     +20.5%
+GOKEX            +1.8%  27-Nov-26      5     +19.8%
+IDEAFORGE        +1.8%  27-Nov-26      6     +11.2%
+ASTRAMICRO       +1.8%  25-May-26     35     +47.9%
+SKYGOLD          +1.8%  29-Apr-26     24     +97.2%
+GOODLUCK         +1.7%  08-Sep-26      7      +0.1%
+CYIENTDLM        +1.6%  22-Apr-26     32    +131.8%
+ABREL            +1.6%  12-Nov-26      8      +7.2%
+MARINE           +1.6%  23-Apr-26     30     +82.0%
+WIPRO            +1.5%  16-Oct-26      5      +2.8%
+BLSE             +1.5%  18-Dec-26      1      +1.5%
+BLS              +1.5%  17-Dec-26      1      +5.0%
+ASAHIINDIA       +1.4%  03-Nov-26     10     +19.4%
+SHAILY           +1.4%  23-Apr-26     37     +76.2%
+GLENMARK         +1.3%  06-Nov-26      8     +27.0%
+BECTORFOOD       +1.3%  16-Jul-26     12     +17.6%
+WELCORP          +1.2%  23-Apr-26     35     +96.2%
+TRENT            +1.2%  06-Oct-26      9     +11.3%
+ALIVUS           +1.2%  04-Aug-26     16      +9.8%
+AGIIL            +1.1%  27-Oct-26      8     +64.4%
+TATAELXSI        +1.1%  13-Oct-26      8     +10.9%
+FSL              +1.0%  06-May-26     28     +22.8%
+UNIMECH          +1.0%  07-Aug-26     21     +40.1%
