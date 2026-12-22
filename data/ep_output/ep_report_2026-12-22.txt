@@ -1,0 +1,81 @@
+EP DAILY ALERT — 22-Dec-26
+============================================================
+Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 36% (-11.3 pts in 10 sessions))
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------
+SCI             +12.9%  22-Dec-26   -24.7%  -31.5%  N/N/N
+HARSHA           +9.5%  22-Dec-26    -7.2%   -8.4%  Y/Y/Y
+TRUALT           +8.1%  22-Dec-26   -40.7%  -50.3%  N/N/N
+AMAGI            +5.7%  22-Dec-26    -6.8%  -10.8%  N/N/N
+GODREJAGRO       +5.2%  22-Dec-26    -7.1%  -17.7%  N/N/N
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+JSWHL           +16.8%  21-Dec-26      1  +11.3%   +7.6%  Y/Y/Y
+TALBROAUTO      +15.3%  22-May-26      6   -3.5%  -23.1%  N/N/N
+KROSS            +9.0%  21-Sep-26      9  -21.0%  -10.7%  N/N/N
+SUVEN            +6.3%  18-May-26     23   +0.7%  -19.6%  Y/Y/N
+KRISHNADEF       +5.3%  05-Oct-26      6  +16.6%  +41.6%  Y/Y/Y
+EMUDHRA          +5.0%  27-Oct-26     10  +56.0%  -10.8%  Y/Y/Y
+REDINGTON        +4.7%  18-Jun-26     18  -16.9%  -30.2%  N/N/N
+BAJAJHCARE       +4.1%  14-Dec-26      4  +40.2%  +31.4%  Y/Y/Y
+COHANCE          +3.6%  10-Apr-26     19  +20.7%  +17.8%  Y/Y/Y
+PTCIL            +3.5%  01-Jun-26     16   +5.2%  +14.0%  Y/Y/Y
+CENTUM           +3.3%  07-Sep-26      9  +24.2%   +2.5%  Y/Y/Y
+IOLCP            +3.1%  11-May-26     27  -23.4%  -29.8%  N/N/N
+IGIL             +3.0%  17-Mar-26     16  +10.3%  +36.0%  N/Y/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+AVALON           +3.0%  08-May-26     25     +69.2%
+SUDARSCHEM       +2.9%  16-Apr-26     26     +30.9%
+BALAMINES        +2.8%  04-May-26     27     +16.4%
+SETL             +2.8%  05-Jun-26     20    +264.8%
+ABDL             +2.8%  10-Apr-26     39     +58.2%
+IDEAFORGE        +2.8%  27-Nov-26      7     +14.2%
+WABAG            +2.7%  16-Jun-26     17      +7.8%
+GREAVESCOT       +2.6%  17-Nov-26      5     +49.2%
+AEQUS            +2.5%  10-Apr-26     24     +69.4%
+KALYANKJIL       +2.4%  15-Jun-26     22     +83.0%
+BHARTIHEXA       +2.2%  07-Oct-26     13      +2.1%
+POLYMED          +2.2%  18-Dec-26      2      +5.1%
+AKUMS            +2.1%  10-Jun-26     30     +61.5%
+MARINE           +2.1%  23-Apr-26     31     +85.9%
+KMEW             +2.1%  12-Nov-26      4      +2.2%
+BEML             +2.1%  10-Aug-26     18     +29.6%
+CYIENT           +2.0%  19-Aug-26     15     +67.1%
+SMSPHARMA        +2.0%  18-Sep-26     10     +16.9%
+ACUTAAS          +2.0%  27-Oct-26     10     +17.1%
+ECLERX           +2.0%  03-Jul-26     26      +7.8%
+FSL              +2.0%  06-May-26     29     +25.3%
+PARAS            +1.8%  15-Apr-26     33    +117.5%
+IVALUE           +1.8%  06-Nov-26      3     +45.4%
+TEMPSENS         +1.8%  01-Dec-26      2     +12.2%
+HONASA           +1.7%  27-May-26     30     +35.6%
+ACI              +1.7%  08-Dec-26      2      +5.4%
+QUADFUTURE       +1.7%  01-Jun-26     19     +42.3%
+SYRMA            +1.6%  16-Apr-26     44     +74.5%
+ZENTEC           +1.6%  09-Apr-26     30     +27.1%
+ALIVUS           +1.6%  04-Aug-26     17     +11.6%
+VIJAYA           +1.6%  08-May-26     22     +22.5%
+ANTHEM           +1.6%  27-Mar-26     45     +52.8%
+SAKSOFT          +1.6%  04-Dec-26      2      +7.7%
+DATAPATTNS       +1.5%  09-Nov-26      6     +30.9%
+VOLTAS           +1.5%  28-Oct-26      9     +18.0%
+PROTEAN          +1.5%  21-Sep-26      7     +22.6%
+PPLPHARMA        +1.4%  23-Apr-26     44     +66.9%
+FORCEMOT         +1.4%  08-Dec-26      3      +8.8%
+UNIMECH          +1.3%  07-Aug-26     22     +42.0%
+MOBIKWIK         +1.3%  11-Sep-26     12      +4.1%
+GLENMARK         +1.2%  06-Nov-26      9     +28.6%
+AARTIDRUGS       +1.2%  28-Oct-26      4     +19.3%
+GLAND            +1.2%  18-May-26     28     +54.3%
+SENORES          +1.1%  15-May-26     27     +11.2%
+CRAFTSMAN        +1.1%  08-Apr-26     42     +79.2%
