@@ -14,7 +14,15 @@ the first list use the first list). The Coverage tab
 currently reads the JEFFERIES files; other houses can be added later with
 their own files (e.g. OTHERHOUSE_Coverage_List_2027-01-03.csv).
 
-Columns (header row required; extra columns are ignored):
+Columns (header row required; extra columns are ignored). Common names are
+recognised: Company / company_name, Symbol / nse_symbol, Rating,
+Price Target / target_price ("INR1,340" is fine). Dates are optional.
+
+Symbols may be NSE symbols or other tickers (e.g. Bloomberg codes like HDFCB);
+other tickers are translated with symbol_map.csv (alias,nse_symbol,company_name).
+Symbols that still don't match NSE are listed as "not matched" at the top of the
+tab: add a line to symbol_map.csv for them. Ratings: BUY/OUTPERFORM are treated
+as Buy, SELL/UNDERPERFORM as Sell; RESTRICTED stocks are shown without flags.
 
 | column           | example     | notes                                   |
 |------------------|-------------|-----------------------------------------|

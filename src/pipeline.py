@@ -43,7 +43,7 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
     bench = load_benchmarks(panel.sessions)
     feats = compute_features(panel, bench)
     regime = compute_regime(panel, bench)
-    cov_lists = coverage.load_lists()
+    cov_lists = coverage.load_lists(known=set(panel.close.columns))
     bands = coverage.load_bands()
     industries = index_members.industries()
     since = json_report.load_coverage_since(dates[0])
@@ -77,7 +77,8 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
                                      res.anchors, lookup, sidx)
         pot = coverage.potential(panel.pos[ts], ts, panel, feats, res.anchors, ep_events,
                                  coverage.excluded_symbols(cov_lists, d), industries, since, sidx)
-        since = json_report.save_coverage(d, list_date, 0 if cov_df is None else len(cov_df), review, pot)
+        unmatched = [] if cov_df is None else sorted(cov_df.loc[~cov_df["MATCHED"], "SOURCE_SYMBOL"])
+        since = json_report.save_coverage(d, list_date, 0 if cov_df is None else len(cov_df), review, pot, unmatched)
         outputs[d] = res.output
         counts = res.output["LABEL"].value_counts().to_dict() if not res.output.empty else {}
         logger.info("%s: %d live anchors, labels %s, %d RS leaders.", d, len(anchors), counts, len(res.rs_leaders))

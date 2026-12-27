@@ -56,7 +56,9 @@ POTENTIAL_COLUMNS = ["RANK", "SYMBOL", "CLOSE", "WHY", "RS30", "RS60", "AVG_TRAD
 # --------------------------------------------------------------------------
 def _date(v):
     try:
-        return pd.Timestamp(v).date() if pd.notna(v) and str(v).strip() else None
+        if v is None or (not isinstance(v, str) and pd.isna(v)) or not str(v).strip():
+            return None
+        return pd.Timestamp(v).date()
     except (ValueError, TypeError):
         return None
 
@@ -81,7 +83,46 @@ def list_files(house: str | None = None) -> list[tuple[date, "Path"]]:
     return sorted(out)
 
 
-def load_lists(house: str | None = None) -> list[tuple[date, pd.DataFrame]]:
+SELL_RATINGS = {"SELL", "UNDERPERFORM", "REDUCE", "UNDERWEIGHT"}
+BUY_RATINGS = {"BUY", "OUTPERFORM", "ADD", "OVERWEIGHT", "ACCUMULATE"}
+RESTRICTED = "RESTRICTED"
+
+_ALIASES = {
+    "SYMBOL": ["nse_symbol", "symbol", "ticker", "nse symbol"],
+    "COMPANY": ["company_name", "company", "company name", "name"],
+    "RATING": ["rating", "recommendation", "reco"],
+    "TARGET": ["target_price", "price target", "target", "tp", "target price"],
+    "RATING_DATE": ["rating_date", "rating date"],
+    "TARGET_DATE": ["target_date", "target date"],
+    "LAST_REPORT_DATE": ["last_report_date", "last report date", "last update"],
+}
+
+
+def _price(v):
+    """'INR1,340' / '₹ 1,340' / 1340 -> 1340.0"""
+    if v is None or (isinstance(v, float) and np.isnan(v)):
+        return np.nan
+    t = re.sub(r"[^0-9.]", "", str(v))
+    try:
+        return float(t) if t else np.nan
+    except ValueError:
+        return np.nan
+
+
+def load_symbol_map() -> dict[str, str]:
+    """Other tickers (e.g. Bloomberg codes like HDFCB) -> NSE symbol, from data/coverage/symbol_map.csv."""
+    p = config.COVERAGE_DIR / "symbol_map.csv"
+    if not p.exists():
+        return {}
+    m = pd.read_csv(p)
+    return {str(a).strip().upper(): str(n).strip().upper() for a, n in zip(m["alias"], m["nse_symbol"])
+            if pd.notna(a) and pd.notna(n)}
+
+
+def load_lists(house: str | None = None, known: set | None = None) -> list[tuple[date, pd.DataFrame]]:
+    """Each list as (as_of, frame). Frame has SYMBOL (NSE) and SOURCE_SYMBOL (as uploaded);
+    rows whose symbol is not an NSE symbol (after mapping) keep MATCHED=False."""
+    smap = load_symbol_map()
     out = []
     for d, p in list_files(house):
         try:
@@ -90,25 +131,31 @@ def load_lists(house: str | None = None) -> list[tuple[date, pd.DataFrame]]:
             logger.warning("Skipping coverage file %s: %s", p.name, exc)
             continue
         cols = {c.lower().strip(): c for c in raw.columns}
-        sym_col = cols.get("nse_symbol") or cols.get("symbol")
-        if not sym_col:
-            logger.warning("Coverage file %s has no nse_symbol column — skipped.", p.name)
+        pick = {k: next((cols[a] for a in names if a in cols), None) for k, names in _ALIASES.items()}
+        if not pick["SYMBOL"]:
+            logger.warning("Coverage file %s has no symbol column — skipped.", p.name)
             continue
 
-        def col(name):
-            c = cols.get(name)
-            return raw[c] if c else pd.Series([None] * len(raw))
+        def col(k):
+            return raw[pick[k]] if pick[k] else pd.Series([None] * len(raw), index=raw.index)
+        src = raw[pick["SYMBOL"]].astype(str).str.strip().str.upper()
+        sym = src.map(lambda x: x if (known is not None and x in known) else smap.get(x, x))
+        rating = col("RATING").map(lambda v: str(v).strip().upper() if pd.notna(v) and str(v).strip() else None)
         df = pd.DataFrame({
-            "SYMBOL": raw[sym_col].astype(str).str.strip().str.upper(),
-            "COMPANY": col("company_name"),
-            "RATING": col("rating").astype(str).str.strip().str.upper().replace({"NAN": None, "NONE": None}),
-            "TARGET": pd.to_numeric(col("target_price"), errors="coerce"),
-            "RATING_DATE": col("rating_date").map(_date),
-            "TARGET_DATE": col("target_date").map(_date),
-            "LAST_REPORT_DATE": col("last_report_date").map(_date),
+            "SYMBOL": sym, "SOURCE_SYMBOL": src,
+            "COMPANY": col("COMPANY").map(lambda v: str(v).strip() if pd.notna(v) else None),
+            "RATING": rating,
+            "TARGET": col("TARGET").map(_price).astype(float),
+            "RATING_DATE": col("RATING_DATE").map(_date),
+            "TARGET_DATE": col("TARGET_DATE").map(_date),
+            "LAST_REPORT_DATE": col("LAST_REPORT_DATE").map(_date),
         })
-        df = df[df["SYMBOL"].str.len() > 0].drop_duplicates("SYMBOL", keep="last")
-        out.append((d, df.reset_index(drop=True)))
+        df = df[df["SYMBOL"].str.len() > 0].drop_duplicates("SYMBOL", keep="last").reset_index(drop=True)
+        df["MATCHED"] = df["SYMBOL"].isin(known) if known is not None else True
+        if known is not None and (~df["MATCHED"]).any():
+            logger.warning("%s: %d symbol(s) not matched to NSE: %s", p.name, (~df["MATCHED"]).sum(),
+                           ", ".join(df.loc[~df["MATCHED"], "SOURCE_SYMBOL"]))
+        out.append((d, df))
     return out
 
 
@@ -200,13 +247,16 @@ def review(i: int, as_of: pd.Timestamp, cov: pd.DataFrame, bands: dict, panel: P
             labels.setdefault(sym, set()).add(lab)
     ep = {r["SYMBOL"]: r for _, r in anchors.iterrows()} if anchors is not None and not anchors.empty else {}
     rows = []
-    for _, c in cov.iterrows():
+    for _, c in cov[cov["MATCHED"]].iterrows():
         sym = c["SYMBOL"]
         close = _v(panel.close, i, sym)
         if np.isnan(close):  # not traded today: use last close
             col = panel.close[sym].iloc[: i + 1].dropna() if sym in panel.close.columns else pd.Series(dtype=float)
             close = col.iloc[-1] if not col.empty else np.nan
         rating, target = c["RATING"], c["TARGET"]
+        restricted = rating == RESTRICTED
+        if restricted:
+            target = np.nan
         flags = []  # (priority, text)
 
         upside = (target / close - 1) * 100 if pd.notna(target) and pd.notna(close) and close > 0 else np.nan
@@ -215,9 +265,9 @@ def review(i: int, as_of: pd.Timestamp, cov: pd.DataFrame, bands: dict, panel: P
             lo, hi = band
             if (lo is not None and upside < lo) or (hi is not None and upside > hi):
                 flags.append((1, f"Upside {upside:+.1f}% outside {rating.title()} band"))
-        if rating == "BUY" and not np.isnan(upside) and upside <= 0:
+        if rating in BUY_RATINGS and not np.isnan(upside) and upside <= 0:
             flags.append((1, "Price at or above target"))
-        if rating == "SELL" and not np.isnan(upside) and upside >= 0:
+        if rating in SELL_RATINGS and not np.isnan(upside) and upside >= 0:
             flags.append((1, "Price at or below target"))
 
         today = labels.get(sym, set())
@@ -230,13 +280,14 @@ def review(i: int, as_of: pd.Timestamp, cov: pd.DataFrame, bands: dict, panel: P
             flags.append((1, f"Move {move:+.1f}% today"))
 
         rs30, rs60 = _v(feats.rs[30], i, sym), _v(feats.rs[60], i, sym)
-        if rating == "SELL":
+        rname = rating.title() if rating else ""
+        if rating in SELL_RATINGS:
             if sym in rs_leaders:
-                flags.append((2, "Sell-rated, RS Leader"))
+                flags.append((2, f"{rname}-rated, RS Leader"))
             if config.STATUS_PERSISTENT in today:
-                flags.append((2, "Sell-rated, Persistent EP today"))
-        if rating == "BUY" and not np.isnan(rs60) and rs60 < config.REVIEW_RS_WEAK_PCT:
-            flags.append((2, f"Buy-rated, RS60 {rs60:+.1f}%"))
+                flags.append((2, f"{rname}-rated, Persistent EP today"))
+        if rating in BUY_RATINGS and not np.isnan(rs60) and rs60 < config.REVIEW_RS_WEAK_PCT:
+            flags.append((2, f"{rname}-rated, RS60 {rs60:+.1f}%"))
 
         rd, off = lookup.next_within(sym, as_of.date(), config.REVIEW_RESULTS_AHEAD_SESSIONS)
         if rd is not None:
@@ -244,7 +295,7 @@ def review(i: int, as_of: pd.Timestamp, cov: pd.DataFrame, bands: dict, panel: P
 
         days_since = None
         lr = c["LAST_REPORT_DATE"]
-        if lr is not None:
+        if isinstance(lr, date):
             days_since = (as_of.date() - lr).days
             if days_since >= config.REVIEW_STALE_DAYS and sym in panel.close.columns:
                 hist = panel.close[sym].loc[: pd.Timestamp(lr)].dropna()
@@ -253,6 +304,8 @@ def review(i: int, as_of: pd.Timestamp, cov: pd.DataFrame, bands: dict, panel: P
                     if abs(since_move) >= config.REVIEW_STALE_MOVE_PCT:
                         flags.append((3, f"No update for {days_since} days, price {since_move:+.0f}% since"))
 
+        if restricted:
+            flags = []  # no commentary on restricted stocks
         a = ep.get(sym)
         rows.append({
             "SYMBOL": sym, "COMPANY": c["COMPANY"] if pd.notna(c["COMPANY"]) else None, "RATING": rating,

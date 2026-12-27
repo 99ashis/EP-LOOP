@@ -1,0 +1,158 @@
+alias,nse_symbol,company_name
+ABCAP,ABCAPITAL,Aditya Birla Capital Limited
+ACEM,AMBUJACEM,Ambuja Cements Ltd
+ADANI,ADANIPOWER,Adani Power Limited
+ADANIENS,ADANIENSOL,Adani Energy Solutions Ltd
+ADANIGR,ADANIGREEN,Adani Green Energy Ltd
+ADE,ADANIENT,Adani Enterprises Ltd.
+ADSEZ,ADANIPORTS,Adani Ports and Special Economic Zone
+AEGISVOP,AEGISVOPAK,Aegis Vopak Terminals Ltd
+AGARWALE,AGARWALEYE,Dr Agarwal's Health Care Ltd
+AGLL,ALLCARGO,Allcargo Logistics
+AJP,AJANTPHARM,Ajanta Pharma Ltd
+AL,ASHOKLEY,Ashok Leyland
+APHS,APOLLOHOSP,Apollo Hospitals Enterprise Limited
+APNT,ASIANPAINT,Asian Paints
+ASTM,ASTRAMICRO,Astra Microwave Products Ltd
+ASTRA,ASTRAL,Astral Limited
+AXSB,AXISBANK,Axis Bank
+BAF,BAJFINANCE,Bajaj Finance Limited
+BAJAHFL,BAJAJHFL,Bajaj Housing Finance Limited
+BANDHAN,BANDHANBNK,Bandhan Bank Ltd
+BCORP,BIRLACORPN,Birla Corporation Ltd
+BHARTI,BHARTIARTL,Bharti Airtel
+BHARTIHE,BHARTIHEXA,Bharti Hexacom
+BHE,BEL,Bharat Electronics
+BHFC,BHARATFORG,Bharat Forge Ltd
+BIOS,BIOCON,Biocon Ltd
+BJAUT,BAJAJ-AUTO,Bajaj Auto Limited
+BJFIN,BAJAJFINSV,Bajaj Finserv Limited
+BLSTR,BLUESTARCO,Blue Star Limited
+BOB,BANKBARODA,Bank of Baroda
+BRIT,BRITANNIA,Britannia Industries Limited
+CANF,CANFINHOME,Can Fin Homes Limited
+CCRI,CONCOR,Container Corporation of India Ltd.
+CIFC,CHOLAFIN,Cholamandalam Investment and Finance Company
+CLGT,COLPAL,Colgate-Palmolive India
+COAL,COALINDIA,Coal India Limited
+CONCORDB,CONCORDBIO,Concord Biotech Ltd
+DALBHARA,DALBHARAT,Dalmia Bharat Ltd.
+DATAPATT,DATAPATTNS,Data Patterns (India) Ltd
+DELHIVER,DELHIVERY,Delhivery Ltd
+DIVI,DIVISLAB,Divi's Laboratories Ltd
+DLFU,DLF,DLF Limited
+DRRD,DRREDDY,Dr. Reddy's Laboratories
+EIM,EICHERMOT,Eicher Motors Limited
+FNXC,FINCABLES,Finolex Cables Limited
+FNXP,FINPIPE,Finolex Industries Limited
+FORH,FORTIS,Fortis Healthcare Ltd.
+GCPL,GODREJCP,Godrej Consumer Products Ltd.
+GMRAIRPO,GMRAIRPORT,GMR Airports Ltd
+GPL,GODREJPROP,Godrej Properties Ltd
+GPPV,GPPL,Gujarat Pipavav Port Limited
+GRFL,GATEWAY,Gateway Distriparks Ltd
+GRIL,GRAPHITE,Graphite India Limited
+GUJENERG,GUJENERGY,Gujarat Energy Ltd
+GVTD,GVT&D,GE Vernova T&D India Ltd
+HAVL,HAVELLS,Havells India Limited
+HCLT,HCLTECH,HCL Technologies
+HDFCB,HDFCBANK,HDFC Bank
+HEGRAPHI,HEGRAPHITE,HEG Limited
+HEIM,HEIDELBERG,HeidelbergCement India Limited
+HMCL,HEROMOTOCO,Hero MotoCorp
+HMN,EMAMILTD,Emami Ltd.
+HNAL,HAL,Hindustan Aeronautics Ltd
+HNDL,HINDALCO,Hindalco Industries Limited
+HOMEFIRS,HOMEFIRST,Home First Finance Company India Limited
+HPCL,HINDPETRO,Hindustan Petroleum Corporation Limited
+HUVR,HINDUNILVR,Hindustan Unilever
+HZ,HINDZINC,Hindustan Zinc Ltd
+ICICIBC,ICICIBANK,ICICI Bank
+IDFCFB,IDFCFIRSTB,IDFC First Bank Limited
+IH,INDHOTEL,Indian Hotels Co Ltd
+IIB,INDUSINDBK,IndusInd Bank Limited
+INDUSTOW,INDUSTOWER,Indus Towers Limited
+INFO,INFY,Infosys
+INMART,INDIAMART,IndiaMART InterMESH Limited
+IOCL,IOC,Indian Oil Corporation Limited
+IPRU,ICICILIFE,ICICI Life Insurance Company
+ITCHOTEL,ITCHOTELS,ITC  Hotels
+JBCP,JBCHEPHARM,JB Chemicals & Pharmaceuticals
+JDSL,JSL,Jindal Stainless Ltd
+JKCE,JKCEMENT,JK Cement
+JKLC,JKLAKSHMI,JK Lakshmi Cement Ltd
+JSTL,JSWSTEEL,JSW Steel Limited
+JSW,JSWENERGY,JSW Energy Limited
+JSWCEMEN,JSWCEMENT,JSW Cement Limited
+JUBI,JUBLFOOD,Jubilant Foodworks
+KALYANKJ,KALYANKJIL,Kalyan Jewellers India Ltd
+KEII,KEI,KEI Industries Ltd
+KJC,KAJARIACER,Kajaria Ceramics Limited
+KKC,CUMMINSIND,Cummins India Limited
+KMB,KOTAKBANK,Kotak Mahindra Bank Limited
+KOEL,KIRLOSENG,Kirloskar Oil Engines Ltd
+LAURUS,LAURUSLABS,Laurus Labs Limited
+LICHF,LICHSGFIN,LIC Housing Finance Limited
+LPC,LUPIN,Lupin Ltd.
+MAHGL,MGL,Mahanagar Gas Limited
+MANIPALH,MANIPALHOS,Manipal Health Enterprises Limited
+MAXF,MFSL,Max Financial Services Limited
+MAXHEALT,MAXHEALTH,Max Healthcare Institute Ltd
+MGFL,MANAPPURAM,Manappuram Finance Limited
+MM,M&M,Mahindra & Mahindra Limited
+MMFS,M&MFIN,Mahindra and Mahindra Financial Services Limited
+MOTHERSO,MOTHERSON,Samvardhana Motherson International Limited
+MPHL,MPHASIS,Mphasis
+MRCO,MARICO,Marico Limited
+MSIL,MARUTI,Maruti Suzuki India Limited
+MUTH,MUTHOOTFIN,Muthoot Finance Limited
+NAM,NAM-INDIA,Nippon Life India Asset Management Limited
+NEST,NESTLEIND,Nestle India
+NFIL,NAVINFLUOR,Navin Fluorine International Ltd
+OBER,OBEROIRLTY,Oberoi Realty Ltd
+PATANJAL,PATANJALI,Patanjali Foods
+PEPL,PRESTIGE,Prestige Estates Projects Ltd
+PHNX,PHOENIXLTD,Phoenix Mills Ltd
+PI,PIIND,PI Industries
+PIDI,PIDILITIND,Pidilite Industries Limited
+PIRAMALF,PIRAMALFIN,Piramal Finance Limited
+PIRPHARM,PPLPHARMA,Piramal Pharma Limited
+PLNG,PETRONET,Petronet LNG Ltd.
+POLICYBZ,POLICYBZR,PB Fintech Limited
+POONAWAL,POONAWALLA,Poonawalla Fincorp Limited
+POWERIND,POWERINDIA,Hitachi Energy India Ltd
+PREMIERE,PREMIERENE,Premier Energies
+PWGR,POWERGRID,Power Grid Corporation of India Limited
+RAYMONDL,RAYMONDLSL,Raymond Lifestyle Ltd
+RDCK,RADICO,Radico Khaitan Ltd
+RW,RAYMOND,Raymond Ltd
+SHFL,SHRIRAMFIN,Shriram Finance
+SHYAMMET,SHYAMMETL,Shyam Metalics & Energy Ltd
+SI,SUPREMEIND,Supreme Industries Limited
+SIEM,SIEMENS,Siemens Limited
+SOIL,SOLARINDS,Solar Industries Ltd
+SRCM,SHREECEM,Shree Cement Ltd
+SRIN,SUNTECK,Sunteck Realty
+STARHEAL,STARHEALTH,Star Health & Allied Insurance
+SUNP,SUNPHARMA,Sun Pharmaceutical Industries Ltd
+SYNG,SYNGENE,Syngene International Ltd
+TATA,TATASTEEL,Tata Steel Ltd.
+TATACONS,TATACONSUM,Tata Consumer Products Limited
+TMX,THERMAX,Thermax Limited
+TPW,TORNTPOWER,Torrent Power Ltd
+TPWR,TATAPOWER,Tata Power
+TRCL,RAMCOCEM,Ramco Cements Ltd
+TRP,TORNTPHARM,Torrent Pharmaceuticals Ltd
+TTAN,TITAN,Titan Company
+TURTLEMI,TURTLEMINT,Turtlemint Fintech Solutions Ltd
+TVSL,TVSMOTOR,TVS Motor Company Limited
+UPLL,UPL,UPL Limited
+UTCEM,ULTRACEMCO,UltraTech Cement Ltd
+VGRD,VGUARD,V-Guard Industries Limited
+VOLT,VOLTAS,Voltas Limited
+WAAREEEN,WAAREEENER,Waaree Energies
+WELSPUNL,WELSPUNLIV,Welspun Living Ltd
+WHIRL,WHIRLPOOL,Whirlpool of India
+WLCO,WELCORP,Welspun Corp
+WPRO,WIPRO,Wipro
+ZYDUSLIF,ZYDUSLIFE,Zydus Lifesciences

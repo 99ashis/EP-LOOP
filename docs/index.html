@@ -676,7 +676,8 @@ function coverageBanner(latest){
   const el=document.getElementById('cov-banner');
   if(!latest || !latest.list_date){ el.innerHTML = '<b>Coverage list:</b> not added yet<span class="muted">· Coverage Review starts once the list is uploaded. Potential Coverage shows all candidates until then.</span>'; return; }
   const h = latest.house ? latest.house.charAt(0)+latest.house.slice(1).toLowerCase()+' ' : '';
-  el.innerHTML = `<b>${h}Coverage list last refreshed: ${fmtDate(latest.list_date)}</b><span class="muted">· ${latest.list_size} stocks · ratings and target prices as published</span>`;
+  const um = (latest.unmatched||[]).length ? ` · <span title="${latest.unmatched.join(', ')}">${latest.unmatched.length} not matched to NSE</span>` : '';
+  el.innerHTML = `<b>${h}Coverage list last refreshed: ${fmtDate(latest.list_date)}</b><span class="muted">· ${latest.list_size} stocks${um} · ratings and target prices as published</span>`;
 }
 async function openCoverage(key){
   const rel = document.getElementById('coverage-review-table'), el = document.getElementById('coverage-table');
