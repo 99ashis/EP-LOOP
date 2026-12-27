@@ -87,7 +87,7 @@ above the NEW EP close.
 
 ## 6. Site tabs
 
-* **Calendar** — each day's NEW, Persistent and Sustained EPs with tags.
+* **Today's Episodic Pivot** — each day's NEW, Persistent and Sustained EPs with tags (pick any date on the calendar).
 * **Active EPs** — pick a day to see every NEW EP still live at that
   close: Persistent and Sustained counts, sessions since the NEW EP, %
   vs the NEW EP close, sessions left before Expired, and RS30 / RS60 / DMA
