@@ -129,6 +129,35 @@ RS_LEADERS_MIN_AVG_TRADED_VALUE_CR = 30.0
 RS_LEADERS_AVG_SESSIONS = 50
 
 # ---------------------------------------------------------------------------
+# Coverage tab: Coverage Review (covered stocks) + Potential Coverage
+# ---------------------------------------------------------------------------
+# The house's published coverage list, refreshed weekly (the date in the file
+# name is the list's "as of" date). Analyst names, if present, are never shown.
+COVERAGE_DIR = DATA_DIR / "coverage"
+# File names: <HOUSE>_Coverage_List_YYYY-MM-DD.csv (YYYY_MM_DD also accepted),
+# e.g. JEFFERIES_Coverage_List_2026-12-27.csv. One set of files per research
+# house, so other houses can be added later; the tab uses COVERAGE_HOUSE.
+COVERAGE_HOUSE = "JEFFERIES"
+# Optional upside bands per rating: <HOUSE>_Rating_Bands.csv
+
+# Potential Coverage: ALL of these must hold (agreed 27 Dec 2026)
+POTENTIAL_MIN_CLOSE = 100.0
+POTENTIAL_MIN_RS_PCT = 20.0              # RS30 AND RS60 vs Nifty 500 above +20%
+POTENTIAL_MIN_AVG_TRADED_VALUE_CR = 60.0 # 50-session average traded value
+POTENTIAL_LIQUIDITY_LOOKBACK = 60        # 50-session average now > 60 sessions ago
+POTENTIAL_EP_WINDOW = 60                 # active EP with >= 2 EP events (NEW / Persistent)
+POTENTIAL_MIN_EP_EVENTS = 2              #   in the last 60 sessions
+COVERAGE_CLUSTER_MIN = 3                 # 3+ candidates in one industry = sector cluster
+COVERAGE_NEW_SESSIONS = 5                # "NEW" if first on the list within 5 sessions
+
+# Coverage Review attention flags
+REVIEW_BIG_MOVE_PCT = 10.0               # day move of +/-10% or more
+REVIEW_RS_WEAK_PCT = -20.0               # Buy-rated with RS60 below -20%
+REVIEW_RESULTS_AHEAD_SESSIONS = 5        # results within the next 5 sessions
+REVIEW_STALE_DAYS = 90                   # no update for 90+ days ...
+REVIEW_STALE_MOVE_PCT = 25.0             # ... while price moved +/-25% since
+
+# ---------------------------------------------------------------------------
 # Prior 60-day return / base label on NEW_EP (as of the day before the EP)
 # ---------------------------------------------------------------------------
 BASE_RETURN_SESSIONS = 60
@@ -166,7 +195,8 @@ SITE_DIR = ROOT_DIR / "docs"
 SITE_DATA_DIR = SITE_DIR / "data"
 SITE_ACTIVE_DIR = SITE_DATA_DIR / "active"
 SITE_RS_DIR = SITE_DATA_DIR / "rs"
-for d in [SITE_DATA_DIR, SITE_ACTIVE_DIR, SITE_RS_DIR]:
+SITE_COVERAGE_DIR = SITE_DATA_DIR / "coverage"
+for d in [SITE_DATA_DIR, SITE_ACTIVE_DIR, SITE_RS_DIR, SITE_COVERAGE_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------------------

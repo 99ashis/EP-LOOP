@@ -80,7 +80,7 @@ def download_missing(start: date, end: date) -> None:
 
 def clear_derived_outputs() -> None:
     for folder in [config.EP_STATE_HISTORY_DIR, config.EP_OUTPUT_DIR, config.RESEARCH_QUEUE_DIR,
-                   config.SITE_ACTIVE_DIR, config.SITE_RS_DIR]:
+                   config.SITE_ACTIVE_DIR, config.SITE_RS_DIR, config.SITE_COVERAGE_DIR]:
         folder.mkdir(parents=True, exist_ok=True)
         for f in folder.iterdir():
             if f.name.startswith(".telegram_sent_"):   # keep: they stop alerts being sent twice

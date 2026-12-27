@@ -79,3 +79,18 @@ def members_mask(sessions: list, symbols: list[str]) -> pd.DataFrame | None:
         cols = [s for s in symbols if s in syms]
         mask.loc[rows, cols] = True
     return mask
+
+
+def industries() -> dict[str, str]:
+    """Symbol -> NSE industry, from the latest saved Nifty 500 list (members only)."""
+    paths = sorted(config.INDEX_MEMBERS_DIR.glob(f"{PREFIX}*.csv"))
+    if not paths:
+        return {}
+    try:
+        df = pd.read_csv(paths[-1])
+        df.columns = [c.strip() for c in df.columns]
+        if "Industry" not in df.columns:
+            return {}
+        return dict(zip(df["Symbol"].astype(str).str.strip(), df["Industry"].astype(str).str.strip()))
+    except Exception:  # noqa: BLE001
+        return {}
