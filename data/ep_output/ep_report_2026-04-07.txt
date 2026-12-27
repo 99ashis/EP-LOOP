@@ -1,16 +1,17 @@
 EP DAILY ALERT — 07-Apr-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 23% (+10.8 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-HINDOILEXP      +14.4%  07-Apr-26    +4.4%   -7.5%  N/N/-
-JINDRILL        +14.4%  07-Apr-26   +14.8%   -2.8%  N/N/-
-GALLANTT        +13.7%  07-Apr-26   +12.6%  +14.2%  Y/Y/-
-TITAGARH         +8.7%  07-Apr-26    -6.2%  -16.1%  Y/N/-
-SHARDACROP       +6.8%  07-Apr-26   -16.9%  +19.1%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+HINDOILEXP      +14.4%  07-Apr-26    +4.4%   -7.5%  N/N/-         60d -19.6% Beaten down
+JINDRILL        +14.4%  07-Apr-26   +14.8%   -2.8%  N/N/-         60d -14.8%
+GALLANTT        +13.7%  07-Apr-26   +12.6%  +14.2%  Y/Y/-         60d +2.2%
+TITAGARH         +8.7%  07-Apr-26    -6.2%  -16.1%  Y/N/-         60d -28.2% Beaten down
+SHARDACROP       +6.8%  07-Apr-26   -16.9%  +19.1%  N/N/-         60d +7.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

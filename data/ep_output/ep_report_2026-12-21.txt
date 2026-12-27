@@ -1,18 +1,19 @@
 EP DAILY ALERT — 21-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 39% (-6.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-JSWHL           +19.6%  21-Dec-26    -9.5%  -11.4%  N/N/N
-TANAA            +8.9%  21-Dec-26   -24.3%  -26.2%  N/N/-
-TEJASNET         +5.7%  21-Dec-26   -14.9%  -30.5%  N/N/N
-METROPOLIS       +5.0%  21-Dec-26    +2.7%   +0.9%  Y/Y/Y
-PRIVISCL         +5.0%  21-Dec-26   +15.7%   +7.5%  Y/Y/Y
-ONIXSOLAR        +4.9%  21-Dec-26   -10.4%  -17.1%  Y/N/-
-CROMPTON         +4.2%  21-Dec-26    +0.7%   -9.0%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+JSWHL           +19.6%  21-Dec-26    -9.5%  -11.4%  N/N/N         60d -5.8% Neglected
+TANAA            +8.9%  21-Dec-26   -24.3%  -26.2%  N/N/-         60d -20.6% Beaten down
+TEJASNET         +5.7%  21-Dec-26   -14.9%  -30.5%  N/N/N         60d -25.0% Beaten down
+METROPOLIS       +5.0%  21-Dec-26    +2.7%   +0.9%  Y/Y/Y         60d +6.4% Neglected
+PRIVISCL         +5.0%  21-Dec-26   +15.7%   +7.5%  Y/Y/Y         60d +13.0% Neglected
+ONIXSOLAR        +4.9%  21-Dec-26   -10.4%  -17.1%  Y/N/-         60d -11.5%
+CROMPTON         +4.2%  21-Dec-26    +0.7%   -9.0%  Y/Y/N         60d -3.4%
 
 PERSISTENT EP
 ------------------------------------------------------------

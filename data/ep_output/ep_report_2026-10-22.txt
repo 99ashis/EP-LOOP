@@ -1,13 +1,14 @@
 EP DAILY ALERT — 22-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 13% (-14.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BETA            +18.4%  22-Oct-26   -18.9%  -23.4%  N/N/N
-SUNTECK          +5.3%  22-Oct-26    -4.3%   -7.7%  N/N/N         Results 26-Oct-26 (in 2d)
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BETA            +18.4%  22-Oct-26   -18.9%  -23.4%  N/N/N         60d -28.1% Beaten down
+SUNTECK          +5.3%  22-Oct-26    -4.3%   -7.7%  N/N/N         60d -12.4% Neglected  Results 26-Oct-26 (in 2d)
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,17 +1,18 @@
 EP DAILY ALERT — 05-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 23% (-11.7 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KRISHNADEF      +20.0%  05-Oct-26    -0.6%  -17.4%  N/N/N
-SMCGLOBAL       +15.6%  05-Oct-26   +28.3%  +48.6%  Y/Y/Y
-DCMSHRIRAM      +15.2%  05-Oct-26    -7.0%   -8.3%  N/N/N
-5PAISA          +14.1%  05-Oct-26   -15.5%   -9.1%  N/N/N
-PREMIERPOL      +12.0%  05-Oct-26    +5.5%  +55.8%  Y/Y/-
-NUVAMA           +7.0%  05-Oct-26    +4.7%   -3.4%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KRISHNADEF      +20.0%  05-Oct-26    -0.6%  -17.4%  N/N/N         60d -22.0% Beaten down
+SMCGLOBAL       +15.6%  05-Oct-26   +28.3%  +48.6%  Y/Y/Y         60d +44.0% Extended
+DCMSHRIRAM      +15.2%  05-Oct-26    -7.0%   -8.3%  N/N/N         60d -12.8%
+5PAISA          +14.1%  05-Oct-26   -15.5%   -9.1%  N/N/N         60d -13.7% Neglected
+PREMIERPOL      +12.0%  05-Oct-26    +5.5%  +55.8%  Y/Y/-         60d +51.2% Extended
+NUVAMA           +7.0%  05-Oct-26    +4.7%   -3.4%  N/N/N         60d -7.9%
 
 PERSISTENT EP
 ------------------------------------------------------------

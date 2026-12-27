@@ -1,16 +1,17 @@
 EP DAILY ALERT — 16-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 28% (-15.1 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-NPST            +11.9%  16-Sep-26   +13.2%   +7.2%  N/Y/Y
-CSBBANK         +10.9%  16-Sep-26    -5.4%  -16.0%  N/N/N
-FOSECOIND       +10.0%  16-Sep-26   +25.1%  +21.2%  Y/Y/Y
-PATANJALI        +7.8%  16-Sep-26    -1.4%  -16.8%  N/N/N
-SAMHI            +4.9%  16-Sep-26   -10.4%  -10.2%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+NPST            +11.9%  16-Sep-26   +13.2%   +7.2%  N/Y/Y         60d +4.3%
+CSBBANK         +10.9%  16-Sep-26    -5.4%  -16.0%  N/N/N         60d -18.9% Beaten down
+FOSECOIND       +10.0%  16-Sep-26   +25.1%  +21.2%  Y/Y/Y         60d +18.4%
+PATANJALI        +7.8%  16-Sep-26    -1.4%  -16.8%  N/N/N         60d -19.7% Beaten down
+SAMHI            +4.9%  16-Sep-26   -10.4%  -10.2%  N/N/N         60d -13.1%
 
 PERSISTENT EP
 ------------------------------------------------------------

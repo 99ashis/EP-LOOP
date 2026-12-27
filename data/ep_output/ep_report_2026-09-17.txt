@@ -1,17 +1,18 @@
 EP DAILY ALERT — 17-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 29% (-10.4 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MONQ50          +20.0%  17-Sep-26  +100.9%  +93.6%  Y/Y/Y
-AWHCL            +9.9%  17-Sep-26   -14.7%  -25.6%  N/N/N
-GNFC             +8.4%  17-Sep-26    +8.7%   -4.0%  N/N/Y
-HBLENGINE        +7.4%  17-Sep-26    +1.5%  -10.7%  Y/N/N
-TATAINVEST       +5.5%  17-Sep-26    +5.5%   +2.0%  Y/Y/Y
-INDIACEM         +5.1%  17-Sep-26    -9.6%   -8.3%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MONQ50          +20.0%  17-Sep-26  +100.9%  +93.6%  Y/Y/Y         60d +90.4% Extended
+AWHCL            +9.9%  17-Sep-26   -14.7%  -25.6%  N/N/N         60d -28.8% Beaten down
+GNFC             +8.4%  17-Sep-26    +8.7%   -4.0%  N/N/Y         60d -7.2%
+HBLENGINE        +7.4%  17-Sep-26    +1.5%  -10.7%  Y/N/N         60d -13.8% Neglected
+TATAINVEST       +5.5%  17-Sep-26    +5.5%   +2.0%  Y/Y/Y         60d -1.1% Neglected
+INDIACEM         +5.1%  17-Sep-26    -9.6%   -8.3%  N/N/N         60d -11.4% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

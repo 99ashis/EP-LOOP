@@ -298,6 +298,23 @@
   .phase-bar.RISING{background:var(--emerald);} .phase-bar.FALLING_IMPROVING{background:var(--gold);} .phase-bar.FALLING_DETERIORATING{background:var(--coral);} .phase-bar.FALLING{background:var(--coral); opacity:0.5;}
   .day{position:relative;}
   .phase-note{font-family:'Space Mono',monospace; font-size:11px; color:var(--ink-muted); padding:10px 28px 0;}
+
+  /* ---- two-row market header ---- */
+  .market-strip{flex-direction:column; align-items:stretch; gap:10px;}
+  .ms-row{display:flex; flex-wrap:wrap; align-items:center; gap:8px;}
+  .ms-row + .ms-row{padding-top:10px; border-top:1px dashed var(--hairline);}
+  .ms-date{margin-left:0 !important;}
+  .phase-pill.UPTREND, .phase-pill.RISING_ST{background:var(--emerald);} .phase-pill.MIXED{background:var(--gold);}
+  .phase-pill.CAUTION{background:var(--coral);}
+  .ind .st-UPTREND{color:var(--emerald); font-weight:700;} .ind .st-CAUTION{color:var(--coral); font-weight:700;} .ind .st-NEUTRAL{color:var(--gold); font-weight:700;}
+  .ind .mv-BROAD_STRENGTH{color:var(--emerald); font-weight:700;} .ind .mv-MIXED{color:var(--gold); font-weight:700;} .ind .mv-BROAD_WEAKNESS{color:var(--coral); font-weight:700;}
+  .ms-warn{font-family:'Space Mono',monospace; font-size:11px; color:var(--gold); padding-top:2px;}
+  .tag.base-Neglected{color:var(--emerald); border:1px solid var(--emerald); background:transparent;}
+  .tag.base-Extended{color:var(--coral); border:1px solid var(--coral); background:transparent;}
+  .tag.base-Beaten{color:var(--coral); border:1px solid var(--coral); background:transparent;}
+  .lbl{font-size:10px; padding:1px 6px; border-radius:100px; margin-left:6px;}
+  .lbl.Neglected{color:var(--emerald); border:1px solid var(--emerald);} .lbl.Extended{color:var(--coral); border:1px solid var(--coral);}
+  .lbl.Beaten{color:var(--coral); border:1px solid var(--coral);}
 </style>
 </head>
 <body>
@@ -418,19 +435,44 @@ let REGIME = {};
 const PHASE_TEXT = {RISING:'Rising market', FALLING_IMPROVING:'Falling · breadth improving', FALLING_DETERIORATING:'Falling · breadth deteriorating', FALLING:'Falling market'};
 function yn(v, yes='▲', no='▼'){ return v===true?`<span class="y">${yes}</span>`:(v===false?`<span class="n">${no}</span>`:'<span>·</span>'); }
 function phaseNote(key){ const r=REGIME[key]; if(!r||!r.phase) return ''; const b=r.breadth||{};
-  return `<div class="phase-note">Market that day: <b>${PHASE_TEXT[r.phase]}</b> · MIDSML 400 ${r.ms400.above?'above':'below'} 50-DMA · breadth ${b.pct!==null&&b.pct!==undefined?b.pct.toFixed(0)+'%':'—'}${b.chg10!==null&&b.chg10!==undefined?` (${b.chg10>=0?'+':''}${b.chg10.toFixed(1)} pts / 10 sessions)`:''}</div>`; }
+  const m=r.movers||{}, st=r.st||{};
+  const mv = m.up!==null&&m.up!==undefined ? ` · 3-month movers ▲${m.up} / ▼${m.down} (${({BROAD_STRENGTH:'Broad strength',MIXED:'Mixed',BROAD_WEAKNESS:'Broad weakness'})[m.verdict]||''})` : '';
+  const sh = st.phase ? ` · very short term ${({RISING:'Rising',CAUTION:'Caution',MIXED:'Mixed'})[st.phase]}` : '';
+  return `<div class="phase-note">Market that day: <b>${PHASE_TEXT[r.phase]}</b> · MIDSML 400 ${r.ms400.above?'above':'below'} 50-DMA · stocks above 50-DMA ${b.pct!==null&&b.pct!==undefined?b.pct.toFixed(0)+'%':'—'}${b.chg10!==null&&b.chg10!==undefined?` (${b.chg10>=0?'+':''}${b.chg10.toFixed(1)} pts / 10 sessions)`:''}${mv}${sh}</div>`; }
+const ST_TEXT = {RISING:'Rising', CAUTION:'Caution', MIXED:'Mixed', UPTREND:'Uptrend', NEUTRAL:'Neutral'};
+const MOVERS_TEXT = {BROAD_STRENGTH:'Broad strength', MIXED:'Mixed', BROAD_WEAKNESS:'Broad weakness'};
+function moversChip(m){
+  if(!m || m.up===null || m.up===undefined) return `<span class="ind" title="Nifty 500 member list not downloaded yet">3-month movers (Nifty 500): —</span>`;
+  const arrow = m.net_chg10===null||m.net_chg10===undefined ? '' : (m.net_chg10>0?' <span class="y" title="Better than 10 sessions ago">↗</span>':(m.net_chg10<0?' <span class="n" title="Worse than 10 sessions ago">↘</span>':' →'));
+  return `<span class="ind" title="Of ${m.n} Nifty 500 stocks, how many are up / down 25% or more over the last 3 months (65 sessions). Shows whether a rally is broad or carried by a few stocks. Slow to turn: context, not timing.">3-month movers (Nifty 500) <span class="y">▲${m.up}</span> / <span class="n">▼${m.down}</span> <span class="mv-${m.verdict}">${MOVERS_TEXT[m.verdict]||''}</span>${arrow}</span>`;
+}
+function stChip(name, state){
+  return `<span class="ind" title="10/20-day rule: Uptrend = both averages rising and 10-day above 20-day; Caution = 10-day below 20-day; Neutral otherwise">${name} 10/20-DMA <span class="st-${state}">${ST_TEXT[state]||'—'}</span></span>`;
+}
+function disagreement(r){
+  const m=r.movers||{};
+  if(r.phase==='RISING' && m.verdict==='BROAD_WEAKNESS') return 'Index trend is up, but more Nifty 500 stocks have fallen 25%+ than risen over 3 months: the rally isn\'t broad yet.';
+  if(r.phase && r.phase!=='RISING' && m.verdict==='BROAD_STRENGTH') return 'Index trend is down, but more Nifty 500 stocks have risen 25%+ than fallen over 3 months: strength underneath.';
+  return '';
+}
 function renderMarketStrip(){
   const el=document.getElementById('marketStrip'); const keys=Object.keys(REGIME).sort();
   const key=keys.reverse().find(k=>REGIME[k] && REGIME[k].phase);
-  if(!key){ el.innerHTML='<span class="ms-label">Market</span><span class="phase-pill NA">Not enough history</span>'; return; }
-  const r=REGIME[key], b=r.breadth||{};
-  const chg = b.chg10===null||b.chg10===undefined ? '' : ` <span class="${b.chg10>=0?'y':'n'}">${b.chg10>=0?'↑':'↓'} ${b.chg10>=0?'+':''}${b.chg10.toFixed(1)}</span>`;
-  el.innerHTML = `<span class="ms-label">Market</span><span class="phase-pill ${r.phase}">${PHASE_TEXT[r.phase]}</span>
-    <span class="ind" title="NIFTY MIDSML 400 vs its 50-day average (headline definition)">MIDSML 400 ${yn(r.ms400.above)} 50-DMA</span>
-    <span class="ind" title="Nifty 500 vs its 50-day average">Nifty 500 ${yn(r.n500.above)} 50-DMA</span>
-    <span class="ind" title="Share of NSE stocks above their own 50-day average; arrow = change over 10 sessions">Breadth <b>${b.pct!==null&&b.pct!==undefined?b.pct.toFixed(0)+'%':'—'}</b>${chg}</span>
-    <span class="ind" title="Is each index's 50-day average higher than 10 sessions ago?">50-DMA slope MIDSML ${yn(r.ms400.ma_rising)} · N500 ${yn(r.n500.ma_rising)}</span>
-    <span class="ms-date">at close ${fmtDate(key)}</span>`;
+  if(!key){ el.innerHTML='<div class="ms-row"><span class="ms-label">Market</span><span class="phase-pill NA">Not enough history</span></div>'; return; }
+  const r=REGIME[key], b=r.breadth||{}, st=r.st||{};
+  const chg = b.chg10===null||b.chg10===undefined ? '' : ` <span class="${b.chg10>=0?'y':'n'}">${b.chg10>=0?'↑':'↓'} ${b.chg10>=0?'+':''}${b.chg10.toFixed(1)} pts</span>`;
+  const warn = disagreement(r);
+  el.innerHTML = `<div class="ms-row"><span class="ms-label">Market</span><span class="ms-date">at close ${fmtDate(key)}</span>
+      <span class="phase-pill ${r.phase}">${PHASE_TEXT[r.phase]}</span>
+      <span class="ind" title="NIFTY MIDSML 400 vs its 50-day average (headline definition)">MIDSML 400 ${yn(r.ms400.above)} 50-DMA</span>
+      <span class="ind" title="Nifty 500 vs its 50-day average">Nifty 500 ${yn(r.n500.above)} 50-DMA</span>
+      <span class="ind" title="Share of NSE stocks above their own 50-day average; arrow = change over 10 sessions">Stocks above 50-DMA <b>${b.pct!==null&&b.pct!==undefined?b.pct.toFixed(0)+'%':'—'}</b>${chg}</span>
+      <span class="ind" title="Is each index's 50-day average higher than 10 sessions ago?">50-DMA slope MIDSML ${yn(r.ms400.ma_rising)} · N500 ${yn(r.n500.ma_rising)}</span>
+      ${moversChip(r.movers)}</div>
+    <div class="ms-row"><span class="ms-label">Very short term (10/20-day)</span>
+      <span class="phase-pill ${st.phase==='RISING'?'RISING_ST':(st.phase||'NA')}">${ST_TEXT[st.phase]||'—'}</span>
+      ${stChip('Nifty 500', st.n500)} ${stChip('MIDSML 400', st.ms400)}</div>
+    ${warn?`<div class="ms-warn">${warn}</div>`:''}`;
 }
 
 // ---------------- generic month calendar ----------------
@@ -501,7 +543,8 @@ function candleCell(cell, summary){
 
 function entryTags(type, r){
   const tags = [];
-  if(type==='new'){ if(r.vol_x) tags.push(`<span class="tag">Vol ${num(r.vol_x,1)}×</span>`); if(r.tv_cr) tags.push(`<span class="tag">₹${num(r.tv_cr,0)} cr</span>`); }
+  if(type==='new'){ if(r.vol_x) tags.push(`<span class="tag">Vol ${num(r.vol_x,1)}×</span>`); if(r.tv_cr) tags.push(`<span class="tag">₹${num(r.tv_cr,0)} cr</span>`);
+    const bs=r.base||{}; if(bs.ret60!==null&&bs.ret60!==undefined){ const cls=bs.label?('base-'+bs.label.split(' ')[0]):''; tags.push(`<span class="tag ${cls}" title="Return over the 60 sessions before the NEW EP (day before). Neglected = sideways 6-month base; Extended = up 40%+; Beaten down = down 15%+">Prior 60d ${bs.ret60>=0?'+':''}${num(bs.ret60,1)}%${bs.label?' · '+bs.label:''}</span>`); } }
   if(type==='new' || type==='persistent'){
     tags.push(`<span class="tag ${r.rs30>=0?'up':(r.rs30<0?'down':'')}">RS30 ${r.rs30===null||r.rs30===undefined?'—':(r.rs30>=0?'+':'')+num(r.rs30,1)+'%'}</span>`);
     tags.push(`<span class="tag ${r.rs60>=0?'up':(r.rs60<0?'down':'')}">RS60 ${r.rs60===null||r.rs60===undefined?'—':(r.rs60>=0?'+':'')+num(r.rs60,1)+'%'}</span>`);
@@ -548,6 +591,7 @@ async function openActive(key){
     {key:'vs', label:'vs NEW EP', tip:'Close vs NEW EP close', html:r=>pctCell(r.vs_new_ep), sort:r=>r.vs_new_ep},
     {key:'sessions', label:'Sessions', tip:'Sessions since the NEW EP', html:r=>r.sessions, sort:r=>r.sessions},
     {key:'left', label:'Left', tip:'Sessions left before EXPIRED (resets at each Persistent)', html:r=>r.left, sort:r=>r.left},
+    {key:'base', label:'Prior 60d', tip:'Return over the 60 sessions before the NEW EP (day before). Neglected = sideways 6-month base; Extended = up 40%+; Beaten down = down 15%+', html:r=>{ const b=r.base||{}; return b.ret60===null||b.ret60===undefined?'<span class="muted">—</span>':`${pctCell(b.ret60)}${b.label?`<span class="lbl ${b.label.split(' ')[0]}">${b.label}</span>`:''}`; }, sort:r=>(r.base||{}).ret60},
     {key:'rs30', label:'RS30 at→now', tip:'RS30 vs Nifty 500: at NEW EP (day before) → on this date', html:r=>rsPair(r.at.rs30, r.now.rs30), sort:r=>r.now.rs30},
     {key:'rs60', label:'RS60 at→now', tip:'RS60 vs Nifty 500: at NEW EP (day before) → on this date', html:r=>rsPair(r.at.rs60, r.now.rs60), sort:r=>r.now.rs60},
     {key:'dma_at', label:'DMA at NEW EP', tip:'Above (▲) / below (▼) 20/50/100 DMA, day before the NEW EP', html:r=>dmaHtml(r.at.dma), sort:r=>['20','50','100'].filter(k=>r.at.dma[k]).length},

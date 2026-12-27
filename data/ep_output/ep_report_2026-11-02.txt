@@ -1,24 +1,25 @@
 EP DAILY ALERT — 02-Nov-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 20% (-4.6 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ITI             +20.0%  02-Nov-26   -12.7%  -16.0%  N/N/N
-ENGINERSIN      +15.0%  02-Nov-26    -0.6%  +19.6%  N/N/N
-INOXGREEN       +14.5%  02-Nov-26   -38.4%  -34.3%  N/N/-
-INFOBEAN        +12.6%  02-Nov-26    -6.2%  -12.9%  N/N/N
-AFFLE           +12.3%  02-Nov-26    -9.8%  -12.7%  N/N/N
-PRAJIND         +12.2%  02-Nov-26   -20.2%  -16.6%  N/N/N
-DIXON           +12.0%  02-Nov-26   -13.7%  -13.8%  N/N/N
-KIRLOSBROS      +11.9%  02-Nov-26    -4.3%   -7.8%  N/N/N
-RELIANCE        +11.6%  02-Nov-26    -3.2%   -2.2%  N/N/N
-EUREKAFORB      +11.1%  02-Nov-26   -17.7%  -24.9%  N/N/N
-V2RETAIL         +9.3%  02-Nov-26   -26.7%  -24.7%  N/N/N
-INTELLECT        +5.2%  02-Nov-26   -20.7%  -25.0%  N/N/N
-DALBHARAT        +4.0%  02-Nov-26   -18.9%  -19.8%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ITI             +20.0%  02-Nov-26   -12.7%  -16.0%  N/N/N         60d -23.6% Beaten down
+ENGINERSIN      +15.0%  02-Nov-26    -0.6%  +19.6%  N/N/N         60d +12.0%
+INOXGREEN       +14.5%  02-Nov-26   -38.4%  -34.3%  N/N/-         60d -41.9% Beaten down
+INFOBEAN        +12.6%  02-Nov-26    -6.2%  -12.9%  N/N/N         60d -20.5% Beaten down
+AFFLE           +12.3%  02-Nov-26    -9.8%  -12.7%  N/N/N         60d -20.3% Beaten down
+PRAJIND         +12.2%  02-Nov-26   -20.2%  -16.6%  N/N/N         60d -24.2% Beaten down
+DIXON           +12.0%  02-Nov-26   -13.7%  -13.8%  N/N/N         60d -21.4% Beaten down
+KIRLOSBROS      +11.9%  02-Nov-26    -4.3%   -7.8%  N/N/N         60d -15.3% Beaten down
+RELIANCE        +11.6%  02-Nov-26    -3.2%   -2.2%  N/N/N         60d -9.8% Neglected
+EUREKAFORB      +11.1%  02-Nov-26   -17.7%  -24.9%  N/N/N         60d -32.5% Beaten down
+V2RETAIL         +9.3%  02-Nov-26   -26.7%  -24.7%  N/N/N         60d -32.3% Beaten down
+INTELLECT        +5.2%  02-Nov-26   -20.7%  -25.0%  N/N/N         60d -32.6% Beaten down
+DALBHARAT        +4.0%  02-Nov-26   -18.9%  -19.8%  N/N/N         60d -27.4% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

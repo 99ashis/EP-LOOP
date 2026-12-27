@@ -1,17 +1,18 @@
 EP DAILY ALERT — 19-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 49% (-11.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-EXCELINDUS      +15.0%  19-Aug-26    +7.7%   -5.0%  N/Y/Y
-DLINKINDIA       +6.4%  19-Aug-26   -21.9%  -12.8%  N/N/N
-KIRIINDUS        +5.5%  19-Aug-26    +6.2%   -1.0%  N/Y/Y
-SKFINDUS         +5.0%  19-Aug-26    -7.1%  +24.7%  N/N/Y
-BLACKBUCK        +4.7%  19-Aug-26    +2.8%  +14.1%  Y/Y/Y
-CYIENT           +4.2%  19-Aug-26    +0.8%   -8.4%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+EXCELINDUS      +15.0%  19-Aug-26    +7.7%   -5.0%  N/Y/Y         60d -1.4% Neglected
+DLINKINDIA       +6.4%  19-Aug-26   -21.9%  -12.8%  N/N/N         60d -9.2%
+KIRIINDUS        +5.5%  19-Aug-26    +6.2%   -1.0%  N/Y/Y         60d +2.6% Neglected
+SKFINDUS         +5.0%  19-Aug-26    -7.1%  +24.7%  N/N/Y         60d +28.3%
+BLACKBUCK        +4.7%  19-Aug-26    +2.8%  +14.1%  Y/Y/Y         60d +17.7%
+CYIENT           +4.2%  19-Aug-26    +0.8%   -8.4%  Y/N/N         60d -4.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

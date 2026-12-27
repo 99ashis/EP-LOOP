@@ -1,24 +1,25 @@
 EP DAILY ALERT — 22-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 82% (+58.4 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-IRMENERGY       +20.0%  22-Apr-26    -7.7%  -14.6%  Y/N/-
-ARE&M           +16.1%  22-Apr-26    -6.2%   -9.2%  Y/N/-
-IDEAFORGE       +12.8%  22-Apr-26    +3.9%  +10.1%  Y/Y/-
-WALCHANNAG      +12.6%  22-Apr-26   +15.4%  +26.3%  Y/Y/-
-ETHOSLTD        +10.0%  22-Apr-26    +3.4%   -0.8%  Y/Y/-
-NEOGEN           +9.9%  22-Apr-26    +7.8%  +20.6%  Y/Y/-
-IREDA            +9.0%  22-Apr-26   +10.7%   -2.8%  Y/Y/-
-URBANCO          +8.0%  22-Apr-26   +26.0%   +7.5%  Y/Y/-
-PREMEXPLN        +7.7%  22-Apr-26    -4.2%   +2.1%  Y/Y/-
-DYNAMATECH       +7.4%  22-Apr-26    -2.1%  +24.9%  Y/Y/-
-EXIDEIND         +6.4%  22-Apr-26    +3.3%   -1.3%  Y/Y/-
-CYIENTDLM        +4.9%  22-Apr-26   +16.7%   -5.5%  Y/Y/-
-ABB              +4.6%  22-Apr-26   +21.6%  +50.5%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+IRMENERGY       +20.0%  22-Apr-26    -7.7%  -14.6%  Y/N/-         60d -16.0% Beaten down
+ARE&M           +16.1%  22-Apr-26    -6.2%   -9.2%  Y/N/-         60d -10.6%
+IDEAFORGE       +12.8%  22-Apr-26    +3.9%  +10.1%  Y/Y/-         60d +8.7%
+WALCHANNAG      +12.6%  22-Apr-26   +15.4%  +26.3%  Y/Y/-         60d +24.9%
+ETHOSLTD        +10.0%  22-Apr-26    +3.4%   -0.8%  Y/Y/-         60d -2.2%
+NEOGEN           +9.9%  22-Apr-26    +7.8%  +20.6%  Y/Y/-         60d +19.2%
+IREDA            +9.0%  22-Apr-26   +10.7%   -2.8%  Y/Y/-         60d -4.3%
+URBANCO          +8.0%  22-Apr-26   +26.0%   +7.5%  Y/Y/-         60d +6.1%
+PREMEXPLN        +7.7%  22-Apr-26    -4.2%   +2.1%  Y/Y/-         60d +0.7%
+DYNAMATECH       +7.4%  22-Apr-26    -2.1%  +24.9%  Y/Y/-         60d +23.5%
+EXIDEIND         +6.4%  22-Apr-26    +3.3%   -1.3%  Y/Y/-         60d -2.7%
+CYIENTDLM        +4.9%  22-Apr-26   +16.7%   -5.5%  Y/Y/-         60d -6.9%
+ABB              +4.6%  22-Apr-26   +21.6%  +50.5%  Y/Y/-         60d +49.1% Extended
 
 PERSISTENT EP
 ------------------------------------------------------------

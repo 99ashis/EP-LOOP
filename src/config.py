@@ -129,6 +129,19 @@ RS_LEADERS_MIN_AVG_TRADED_VALUE_CR = 30.0
 RS_LEADERS_AVG_SESSIONS = 50
 
 # ---------------------------------------------------------------------------
+# Prior 60-day return / base label on NEW_EP (as of the day before the EP)
+# ---------------------------------------------------------------------------
+BASE_RETURN_SESSIONS = 60
+BASE_RANGE_SESSIONS = 120             # ~6 months
+BASE_NEGLECTED_MAX_RANGE_PCT = 35.0   # 6-month high-low range, % of average price
+BASE_NEGLECTED_MAX_ABS_RET_PCT = 15.0 # and 60-day return within +/-15%
+BASE_EXTENDED_MIN_RET_PCT = 40.0      # 60-day return above +40%
+BASE_BEATEN_DOWN_MAX_RET_PCT = -15.0  # 60-day return below -15%
+LABEL_NEGLECTED = "Neglected"
+LABEL_EXTENDED = "Extended"
+LABEL_BEATEN_DOWN = "Beaten down"
+
+# ---------------------------------------------------------------------------
 # Labels
 # ---------------------------------------------------------------------------
 STATUS_NEW = "NEW_EP"
@@ -176,6 +189,24 @@ REGIME_CHANGE_SESSIONS = 10            # breadth change and 50-DMA slope look-ba
 REGIME_MAIN_INDEX = "MIDSMALL400"      # headline phase uses this index
 REGIME_BREADTH_MIN_STOCKS = 300        # need this many stocks with a 50-DMA to report breadth
 SITE_REGIME_PATH = SITE_DATA_DIR / "regime.json"
+
+# Very short term trend (10/20-day moving-average rule on each index)
+REGIME_SHORT_MA = 10
+REGIME_LONG_MA = 20
+
+# 3-month movers: Nifty 500 members up / down this much over this many sessions
+MOVERS_LOOKBACK_SESSIONS = 65
+MOVERS_THRESHOLD_PCT = 25.0
+MOVERS_VERDICT_MULTIPLE = 1.5          # winners > 1.5x losers = broad strength (and vice versa)
+MOVERS_MIN_STOCKS = 300                # need this many members with 65 sessions of history
+
+# Nifty 500 membership (NSE publishes the current list only; a copy is saved
+# whenever it changes, so history builds up from the first download)
+INDEX_MEMBERS_DIR = DATA_DIR / "index_members"
+NIFTY500_MEMBERS_URLS = [
+    "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+    "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+]
 
 # ---------------------------------------------------------------------------
 # Efficacy study (Track Record)

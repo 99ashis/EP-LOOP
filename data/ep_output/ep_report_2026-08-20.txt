@@ -1,22 +1,23 @@
 EP DAILY ALERT — 20-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 50% (-10.1 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KRONOX          +20.0%  20-Aug-26    +5.2%  +11.4%  N/Y/Y
-SOLARA          +16.4%  20-Aug-26    -3.8%   -2.8%  Y/Y/Y
-UTTAMSUGAR      +11.7%  20-Aug-26   +27.6%  +20.6%  Y/Y/Y
-HUBTOWN         +10.4%  20-Aug-26   -12.9%  -15.6%  N/N/N
-MANGLMCEM        +9.7%  20-Aug-26    -5.2%   +4.2%  N/N/N
-GENUSPOWER       +8.1%  20-Aug-26    +0.5%   -6.7%  N/N/Y
-DHAMPURSUG       +7.7%  20-Aug-26   +23.1%  +19.2%  Y/Y/Y
-EPL              +7.7%  20-Aug-26    +5.2%  +12.4%  Y/Y/Y
-SAMBHV           +6.9%  20-Aug-26    +5.4%  +12.4%  Y/Y/Y
-ZAGGLE           +6.2%  20-Aug-26    -9.8%  -16.4%  N/N/N
-GOODLUCK         +5.6%  20-Aug-26    -8.3%   -5.8%  N/N/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KRONOX          +20.0%  20-Aug-26    +5.2%  +11.4%  N/Y/Y         60d +13.4%
+SOLARA          +16.4%  20-Aug-26    -3.8%   -2.8%  Y/Y/Y         60d -0.8%
+UTTAMSUGAR      +11.7%  20-Aug-26   +27.6%  +20.6%  Y/Y/Y         60d +22.6%
+HUBTOWN         +10.4%  20-Aug-26   -12.9%  -15.6%  N/N/N         60d -13.7% Neglected
+MANGLMCEM        +9.7%  20-Aug-26    -5.2%   +4.2%  N/N/N         60d +6.2% Neglected
+GENUSPOWER       +8.1%  20-Aug-26    +0.5%   -6.7%  N/N/Y         60d -4.7%
+DHAMPURSUG       +7.7%  20-Aug-26   +23.1%  +19.2%  Y/Y/Y         60d +21.2%
+EPL              +7.7%  20-Aug-26    +5.2%  +12.4%  Y/Y/Y         60d +14.4% Neglected
+SAMBHV           +6.9%  20-Aug-26    +5.4%  +12.4%  Y/Y/Y         60d +14.4%
+ZAGGLE           +6.2%  20-Aug-26    -9.8%  -16.4%  N/N/N         60d -14.4%
+GOODLUCK         +5.6%  20-Aug-26    -8.3%   -5.8%  N/N/Y         60d -3.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

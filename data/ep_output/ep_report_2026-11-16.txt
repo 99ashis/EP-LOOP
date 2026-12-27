@@ -1,16 +1,17 @@
 EP DAILY ALERT — 16-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 44% (+28.6 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 SKYWAYS         +13.4%  16-Nov-26    -6.6%       -  Y/Y/-
-BELRISE          +9.2%  16-Nov-26   -17.9%   -9.6%  N/N/N
-MVELECTRO        +8.7%  16-Nov-26   -15.7%  +34.1%  N/N/-
-PACEDIGITK       +8.1%  16-Nov-26   -10.2%  -11.4%  Y/N/N
-INDRAMEDCO       +6.9%  16-Nov-26   -14.3%  -11.4%  Y/N/N
+BELRISE          +9.2%  16-Nov-26   -17.9%   -9.6%  N/N/N         60d -8.8% Neglected
+MVELECTRO        +8.7%  16-Nov-26   -15.7%  +34.1%  N/N/-         60d +34.8%
+PACEDIGITK       +8.1%  16-Nov-26   -10.2%  -11.4%  Y/N/N         60d -10.7%
+INDRAMEDCO       +6.9%  16-Nov-26   -14.3%  -11.4%  Y/N/N         60d -10.7% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

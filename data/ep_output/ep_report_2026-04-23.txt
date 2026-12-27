@@ -1,30 +1,31 @@
 EP DAILY ALERT — 23-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 77% (+36.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DOLLAR          +19.8%  23-Apr-26    -0.2%  -13.8%  Y/N/-
-RUPA            +17.5%  23-Apr-26    +4.2%   -5.2%  Y/Y/-
-SHAILY          +12.8%  23-Apr-26    +1.7%   -5.0%  N/N/-
-CAMLINFINE      +12.5%  23-Apr-26   -24.4%  -24.9%  Y/N/-
-INDOTECH        +10.0%  23-Apr-26   +60.4%  +70.1%  Y/Y/-
-DRREDDY          +9.4%  23-Apr-26    -8.6%   +4.1%  N/N/-
-MARINE           +8.8%  23-Apr-26   +15.2%  +23.2%  Y/Y/-
-AZAD             +8.2%  23-Apr-26   +18.2%  +33.0%  Y/Y/-
-OFSS             +8.2%  23-Apr-26   +18.4%   +3.7%  Y/Y/-
-TIPSMUSIC        +8.0%  23-Apr-26   +15.3%  +10.3%  Y/Y/-
-DATAPATTNS       +8.0%  23-Apr-26   +12.7%  +69.9%  Y/Y/-
-MARKSANS         +7.6%  23-Apr-26    +2.0%   +5.8%  Y/Y/-
-MANINFRA         +7.6%  23-Apr-26    +0.9%   -7.3%  Y/Y/-
-PPLPHARMA        +6.5%  23-Apr-26    -1.0%   -2.7%  Y/Y/-
-BBL              +6.5%  23-Apr-26   +20.8%  +10.6%  Y/Y/-
-TRUALT           +6.2%  23-Apr-26   +21.3%  +30.4%  Y/Y/-
-WELCORP          +5.7%  23-Apr-26   +37.3%  +50.0%  Y/Y/-
-JUBLINGREA       +5.3%  23-Apr-26   +22.4%   +4.0%  Y/Y/-
-GODAVARIB        +4.2%  23-Apr-26   +12.0%  +24.8%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DOLLAR          +19.8%  23-Apr-26    -0.2%  -13.8%  Y/N/-         60d -13.6%
+RUPA            +17.5%  23-Apr-26    +4.2%   -5.2%  Y/Y/-         60d -5.0%
+SHAILY          +12.8%  23-Apr-26    +1.7%   -5.0%  N/N/-         60d -4.8%
+CAMLINFINE      +12.5%  23-Apr-26   -24.4%  -24.9%  Y/N/-         60d -24.8% Beaten down
+INDOTECH        +10.0%  23-Apr-26   +60.4%  +70.1%  Y/Y/-         60d +70.3% Extended
+DRREDDY          +9.4%  23-Apr-26    -8.6%   +4.1%  N/N/-         60d +4.3%
+MARINE           +8.8%  23-Apr-26   +15.2%  +23.2%  Y/Y/-         60d +23.4%
+AZAD             +8.2%  23-Apr-26   +18.2%  +33.0%  Y/Y/-         60d +33.1%
+OFSS             +8.2%  23-Apr-26   +18.4%   +3.7%  Y/Y/-         60d +3.9%
+TIPSMUSIC        +8.0%  23-Apr-26   +15.3%  +10.3%  Y/Y/-         60d +10.5%
+DATAPATTNS       +8.0%  23-Apr-26   +12.7%  +69.9%  Y/Y/-         60d +70.1% Extended
+MARKSANS         +7.6%  23-Apr-26    +2.0%   +5.8%  Y/Y/-         60d +6.0%
+MANINFRA         +7.6%  23-Apr-26    +0.9%   -7.3%  Y/Y/-         60d -7.1%
+PPLPHARMA        +6.5%  23-Apr-26    -1.0%   -2.7%  Y/Y/-         60d -2.5%
+BBL              +6.5%  23-Apr-26   +20.8%  +10.6%  Y/Y/-         60d +10.8%
+TRUALT           +6.2%  23-Apr-26   +21.3%  +30.4%  Y/Y/-         60d +30.6%
+WELCORP          +5.7%  23-Apr-26   +37.3%  +50.0%  Y/Y/-         60d +50.2% Extended
+JUBLINGREA       +5.3%  23-Apr-26   +22.4%   +4.0%  Y/Y/-         60d +4.2%
+GODAVARIB        +4.2%  23-Apr-26   +12.0%  +24.8%  Y/Y/-         60d +25.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,20 +1,21 @@
 EP DAILY ALERT — 27-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 43% (-10.1 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Uptrend, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SOLARWORLD      +20.0%  27-Nov-26   -30.4%  -34.1%  N/N/N
-WAAREERTL       +20.0%  27-Nov-26   -24.7%  -23.9%  N/N/N
-PRAJIND         +13.4%  27-Nov-26   -32.3%  -39.0%  N/N/N
-CEINSYS          +8.7%  27-Nov-26   -15.1%  -17.5%  N/N/N
-IDEAFORGE        +7.9%  27-Nov-26   -11.0%  -11.8%  Y/Y/-
-GOKEX            +7.7%  27-Nov-26    -1.1%   -7.4%  Y/Y/N
-SUPRIYA          +7.5%  27-Nov-26   -40.5%  -24.5%  N/N/N
-POCL             +5.5%  27-Nov-26   -27.5%  -33.5%  N/N/N
-ESCORTS          +4.8%  27-Nov-26   -18.4%  -19.9%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SOLARWORLD      +20.0%  27-Nov-26   -30.4%  -34.1%  N/N/N         60d -31.5% Beaten down
+WAAREERTL       +20.0%  27-Nov-26   -24.7%  -23.9%  N/N/N         60d -21.4% Beaten down
+PRAJIND         +13.4%  27-Nov-26   -32.3%  -39.0%  N/N/N         60d -36.4% Beaten down
+CEINSYS          +8.7%  27-Nov-26   -15.1%  -17.5%  N/N/N         60d -15.0%
+IDEAFORGE        +7.9%  27-Nov-26   -11.0%  -11.8%  Y/Y/-         60d -9.2%
+GOKEX            +7.7%  27-Nov-26    -1.1%   -7.4%  Y/Y/N         60d -4.9% Neglected
+SUPRIYA          +7.5%  27-Nov-26   -40.5%  -24.5%  N/N/N         60d -21.9% Beaten down
+POCL             +5.5%  27-Nov-26   -27.5%  -33.5%  N/N/N         60d -30.9% Beaten down
+ESCORTS          +4.8%  27-Nov-26   -18.4%  -19.9%  N/N/N         60d -17.3% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

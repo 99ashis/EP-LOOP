@@ -1,18 +1,19 @@
 EP DAILY ALERT — 03-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 45% (+3.5 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SOLEX           +20.0%  03-Dec-26   -12.6%  -19.9%  N/N/N
-SKMEGGPROD      +13.7%  03-Dec-26    -4.6%  -21.4%  N/Y/N
-KECL            +13.2%  03-Dec-26   -14.3%  -16.4%  Y/N/-
-SHIPROCKET      +10.2%  03-Dec-26   -21.2%  -19.3%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SOLEX           +20.0%  03-Dec-26   -12.6%  -19.9%  N/N/N         60d -16.4% Beaten down
+SKMEGGPROD      +13.7%  03-Dec-26    -4.6%  -21.4%  N/Y/N         60d -17.8% Beaten down
+KECL            +13.2%  03-Dec-26   -14.3%  -16.4%  Y/N/-         60d -12.8%
+SHIPROCKET      +10.2%  03-Dec-26   -21.2%  -19.3%  N/N/-         60d -15.7% Beaten down
 MOMSBELIEF       +9.6%  03-Dec-26    -6.2%       -  Y/-/-
-KAYNES           +8.7%  03-Dec-26   -25.5%  -28.1%  N/N/N
-FORTIS           +8.3%  03-Dec-26    +1.4%  -15.5%  Y/Y/N
+KAYNES           +8.7%  03-Dec-26   -25.5%  -28.1%  N/N/N         60d -24.5% Beaten down
+FORTIS           +8.3%  03-Dec-26    +1.4%  -15.5%  Y/Y/N         60d -11.9% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

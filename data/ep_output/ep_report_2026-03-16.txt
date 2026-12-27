@@ -1,11 +1,12 @@
 EP DAILY ALERT — 16-Mar-26
 ============================================================
 Market: Falling market (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 12%)
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 BAJEL           +20.0%  16-Mar-26    -1.4%       -  N/-/-
 MRPL            +16.1%  16-Mar-26    +8.2%       -  N/-/-
 ITI             +14.4%  16-Mar-26    -9.3%       -  N/-/-

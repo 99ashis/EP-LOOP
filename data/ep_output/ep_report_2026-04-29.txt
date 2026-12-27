@@ -1,20 +1,21 @@
 EP DAILY ALERT — 29-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 78% (+8.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SAPPHIRE        +19.0%  29-Apr-26    -1.4%   -3.9%  Y/N/-
-DEVYANI         +13.8%  29-Apr-26    -3.1%   +0.7%  Y/N/-
-WHEELS          +13.3%  29-Apr-26   +12.6%  +49.3%  Y/Y/-
-BANDHANBNK      +11.0%  29-Apr-26    -5.4%  +20.1%  Y/Y/-
-EMCURE           +7.6%  29-Apr-26    -0.2%   +8.6%  Y/Y/-
-GODFRYPHLP       +7.5%  29-Apr-26    -3.6%   +5.1%  Y/Y/-
-CONCORDBIO       +5.8%  29-Apr-26   -10.7%  -12.0%  Y/N/-
-SKYGOLD          +5.1%  29-Apr-26   +24.6%  +38.7%  Y/Y/-
-WELENT           +4.4%  29-Apr-26    +4.4%  +12.0%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SAPPHIRE        +19.0%  29-Apr-26    -1.4%   -3.9%  Y/N/-         60d -4.1%
+DEVYANI         +13.8%  29-Apr-26    -3.1%   +0.7%  Y/N/-         60d +0.4%
+WHEELS          +13.3%  29-Apr-26   +12.6%  +49.3%  Y/Y/-         60d +49.0% Extended
+BANDHANBNK      +11.0%  29-Apr-26    -5.4%  +20.1%  Y/Y/-         60d +19.9%
+EMCURE           +7.6%  29-Apr-26    -0.2%   +8.6%  Y/Y/-         60d +8.3%
+GODFRYPHLP       +7.5%  29-Apr-26    -3.6%   +5.1%  Y/Y/-         60d +4.9%
+CONCORDBIO       +5.8%  29-Apr-26   -10.7%  -12.0%  Y/N/-         60d -12.3%
+SKYGOLD          +5.1%  29-Apr-26   +24.6%  +38.7%  Y/Y/-         60d +38.5%
+WELENT           +4.4%  29-Apr-26    +4.4%  +12.0%  Y/Y/-         60d +11.7%
 
 PERSISTENT EP
 ------------------------------------------------------------

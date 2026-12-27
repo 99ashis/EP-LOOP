@@ -1,22 +1,23 @@
 EP DAILY ALERT — 14-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 54% (+1.7 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-GALAXYSURF      +20.0%  14-Aug-26    +3.8%  +10.2%  Y/Y/Y
-APEX            +15.9%  14-Aug-26   -11.0%  -19.7%  N/N/N
-TVSSRICHAK      +12.1%  14-Aug-26    -9.4%   +5.6%  Y/N/Y
-RGL             +10.7%  14-Aug-26    -9.5%   +4.0%  N/N/Y
-BALUFORGE       +10.6%  14-Aug-26    -6.8%  -10.0%  Y/N/N
-TASTYBITE       +10.1%  14-Aug-26    +1.9%  +17.6%  N/Y/Y
-LGEINDIA         +9.6%  14-Aug-26    -1.0%   -0.7%  Y/Y/Y
-ELGIEQUIP        +5.7%  14-Aug-26    -4.6%   +1.5%  N/N/Y
-SJS              +5.3%  14-Aug-26    +6.3%  +16.3%  Y/Y/Y
-GPPL             +4.6%  14-Aug-26    -3.0%   -5.3%  Y/N/N
-ASAHIINDIA       +4.2%  14-Aug-26    -0.3%   +2.5%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+GALAXYSURF      +20.0%  14-Aug-26    +3.8%  +10.2%  Y/Y/Y         60d +15.3%
+APEX            +15.9%  14-Aug-26   -11.0%  -19.7%  N/N/N         60d -14.6%
+TVSSRICHAK      +12.1%  14-Aug-26    -9.4%   +5.6%  Y/N/Y         60d +10.7% Neglected
+RGL             +10.7%  14-Aug-26    -9.5%   +4.0%  N/N/Y         60d +9.1%
+BALUFORGE       +10.6%  14-Aug-26    -6.8%  -10.0%  Y/N/N         60d -4.9%
+TASTYBITE       +10.1%  14-Aug-26    +1.9%  +17.6%  N/Y/Y         60d +22.6%
+LGEINDIA         +9.6%  14-Aug-26    -1.0%   -0.7%  Y/Y/Y         60d +4.4% Neglected
+ELGIEQUIP        +5.7%  14-Aug-26    -4.6%   +1.5%  N/N/Y         60d +6.5% Neglected
+SJS              +5.3%  14-Aug-26    +6.3%  +16.3%  Y/Y/Y         60d +21.3%
+GPPL             +4.6%  14-Aug-26    -3.0%   -5.3%  Y/N/N         60d -0.3% Neglected
+ASAHIINDIA       +4.2%  14-Aug-26    -0.3%   +2.5%  Y/Y/Y         60d +7.5% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,19 +1,20 @@
 EP DAILY ALERT — 16-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 62% (-1.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-NIITLTD         +18.4%  16-Jun-26   +26.8%  +32.5%  Y/Y/Y
-RPTECH          +18.1%  16-Jun-26   +21.6%  +56.7%  Y/Y/Y
-TARSONS         +15.5%  16-Jun-26    -6.9%   +0.2%  N/N/Y
-XPROINDIA       +15.2%  16-Jun-26   +17.9%  +41.8%  Y/Y/Y
-CEWATER         +12.7%  16-Jun-26   -13.7%   +3.4%  Y/N/N
-ORCHPHARMA       +9.1%  16-Jun-26   +52.6%  +80.6%  Y/Y/Y
-WABAG            +7.7%  16-Jun-26    +7.0%  +25.7%  Y/Y/Y
-KPIL             +4.7%  16-Jun-26    +3.4%  +11.3%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+NIITLTD         +18.4%  16-Jun-26   +26.8%  +32.5%  Y/Y/Y         60d +39.5%
+RPTECH          +18.1%  16-Jun-26   +21.6%  +56.7%  Y/Y/Y         60d +63.8% Extended
+TARSONS         +15.5%  16-Jun-26    -6.9%   +0.2%  N/N/Y         60d +7.2%
+XPROINDIA       +15.2%  16-Jun-26   +17.9%  +41.8%  Y/Y/Y         60d +48.8% Extended
+CEWATER         +12.7%  16-Jun-26   -13.7%   +3.4%  Y/N/N         60d +10.4%
+ORCHPHARMA       +9.1%  16-Jun-26   +52.6%  +80.6%  Y/Y/Y         60d +87.6% Extended
+WABAG            +7.7%  16-Jun-26    +7.0%  +25.7%  Y/Y/Y         60d +32.7%
+KPIL             +4.7%  16-Jun-26    +3.4%  +11.3%  Y/Y/Y         60d +18.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,18 +1,19 @@
 EP DAILY ALERT — 04-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 58% (-0.4 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Uptrend, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MANYAVAR        +16.0%  04-Aug-26    -1.3%   -8.7%  Y/Y/Y
-PNGSREVA        +15.3%  04-Aug-26    +7.8%   -5.7%  Y/Y/Y
-PAUSHAKLTD      +12.6%  04-Aug-26   +38.8%  +24.3%  Y/Y/Y
-MANINFRA        +11.8%  04-Aug-26    -7.8%  -28.5%  N/N/N
-ALIVUS          +10.0%  04-Aug-26   +10.6%   +5.8%  Y/Y/Y
-KEI              +9.5%  04-Aug-26   -13.6%   -4.2%  Y/N/Y
-WONDERLA         +4.9%  04-Aug-26    -1.9%  -10.4%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MANYAVAR        +16.0%  04-Aug-26    -1.3%   -8.7%  Y/Y/Y         60d -6.1%
+PNGSREVA        +15.3%  04-Aug-26    +7.8%   -5.7%  Y/Y/Y         60d -3.2%
+PAUSHAKLTD      +12.6%  04-Aug-26   +38.8%  +24.3%  Y/Y/Y         60d +26.9%
+MANINFRA        +11.8%  04-Aug-26    -7.8%  -28.5%  N/N/N         60d -25.9% Beaten down
+ALIVUS          +10.0%  04-Aug-26   +10.6%   +5.8%  Y/Y/Y         60d +8.3% Neglected
+KEI              +9.5%  04-Aug-26   -13.6%   -4.2%  Y/N/Y         60d -1.7% Neglected
+WONDERLA         +4.9%  04-Aug-26    -1.9%  -10.4%  Y/Y/N         60d -7.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

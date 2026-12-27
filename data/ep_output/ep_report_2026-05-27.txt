@@ -1,19 +1,20 @@
 EP DAILY ALERT — 27-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 76% (+2.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KSHINTL         +11.6%  27-May-26   +36.0% +101.0%  Y/Y/-
-REFEX           +11.4%  27-May-26   +28.0%  +26.5%  Y/Y/-
-PENIND           +9.6%  27-May-26    -6.6%   +8.6%  N/Y/-
-MODISONLTD       +9.4%  27-May-26   +77.9%  +82.8%  Y/Y/-
-USHAMART         +6.2%  27-May-26    +6.6%  +21.1%  Y/Y/-
-HONASA           +6.0%  27-May-26   +12.4%  +31.6%  Y/Y/-
-PINELABS         +5.7%  27-May-26   -24.8%  -31.4%  N/N/-
-GILLETTE         +4.8%  27-May-26    -0.0%   -6.0%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KSHINTL         +11.6%  27-May-26   +36.0% +101.0%  Y/Y/-         60d +98.5% Extended
+REFEX           +11.4%  27-May-26   +28.0%  +26.5%  Y/Y/-         60d +24.0%
+PENIND           +9.6%  27-May-26    -6.6%   +8.6%  N/Y/-         60d +6.1%
+MODISONLTD       +9.4%  27-May-26   +77.9%  +82.8%  Y/Y/-         60d +80.3% Extended
+USHAMART         +6.2%  27-May-26    +6.6%  +21.1%  Y/Y/-         60d +18.6%
+HONASA           +6.0%  27-May-26   +12.4%  +31.6%  Y/Y/-         60d +29.1%
+PINELABS         +5.7%  27-May-26   -24.8%  -31.4%  N/N/-         60d -33.9% Beaten down
+GILLETTE         +4.8%  27-May-26    -0.0%   -6.0%  Y/Y/-         60d -8.5%
 
 PERSISTENT EP
 ------------------------------------------------------------

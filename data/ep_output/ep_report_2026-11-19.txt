@@ -1,19 +1,20 @@
 EP DAILY ALERT — 19-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 44% (+12.8 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TINNARUBR       +19.6%  19-Nov-26   -18.6%  -21.5%  Y/N/N
-GLOBUSSPR       +14.2%  19-Nov-26   -17.7%  -22.1%  N/N/N
-V2RETAIL        +11.1%  19-Nov-26   -23.9%  -36.1%  N/N/N
-EPACK           +10.6%  19-Nov-26   -21.2%  -29.1%  N/N/N
-BLUESTARCO       +8.8%  19-Nov-26    -0.1%   +6.9%  Y/Y/Y
-IPL              +8.1%  19-Nov-26   -18.3%  -17.2%  N/N/N
-TATATECH         +7.2%  19-Nov-26   -13.4%  -20.8%  N/N/N
-ARVINDFASN       +5.0%  19-Nov-26   -17.1%  -19.4%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TINNARUBR       +19.6%  19-Nov-26   -18.6%  -21.5%  Y/N/N         60d -21.0% Beaten down
+GLOBUSSPR       +14.2%  19-Nov-26   -17.7%  -22.1%  N/N/N         60d -21.6% Beaten down
+V2RETAIL        +11.1%  19-Nov-26   -23.9%  -36.1%  N/N/N         60d -35.6% Beaten down
+EPACK           +10.6%  19-Nov-26   -21.2%  -29.1%  N/N/N         60d -28.6% Beaten down
+BLUESTARCO       +8.8%  19-Nov-26    -0.1%   +6.9%  Y/Y/Y         60d +7.4% Neglected
+IPL              +8.1%  19-Nov-26   -18.3%  -17.2%  N/N/N         60d -16.8% Beaten down
+TATATECH         +7.2%  19-Nov-26   -13.4%  -20.8%  N/N/N         60d -20.3% Beaten down
+ARVINDFASN       +5.0%  19-Nov-26   -17.1%  -19.4%  N/N/N         60d -18.9% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

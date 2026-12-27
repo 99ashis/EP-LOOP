@@ -25,7 +25,7 @@ from datetime import date, datetime, timedelta, timezone
 import pandas as pd
 
 from src import config
-from src.data import benchmarks, calendar
+from src.data import benchmarks, calendar, index_members
 from src.data.bhavcopy_downloader import BhavcopyDownloadError, download_raw_bhavcopy, raw_path
 from src.enrichment import results_calendar
 from src.pipeline import process_dates
@@ -81,9 +81,11 @@ def download_missing(start: date, end: date) -> None:
 def clear_derived_outputs() -> None:
     for folder in [config.EP_STATE_HISTORY_DIR, config.EP_OUTPUT_DIR, config.RESEARCH_QUEUE_DIR,
                    config.SITE_ACTIVE_DIR, config.SITE_RS_DIR]:
-        if folder.exists():
-            shutil.rmtree(folder)
         folder.mkdir(parents=True, exist_ok=True)
+        for f in folder.iterdir():
+            if f.name.startswith(".telegram_sent_"):   # keep: they stop alerts being sent twice
+                continue
+            shutil.rmtree(f) if f.is_dir() else f.unlink()
     for p in config.SITE_DATA_DIR.glob("*.json"):
         p.unlink()
     for p in [config.EP_STATE_LATEST, config.EFFICACY_EVENTS_LOG_PATH, config.EFFICACY_TRACKER_PATH]:
@@ -107,6 +109,7 @@ def main() -> None:
         start = date.fromisoformat(args.start) if args.start else (archive[0] if archive else end)
         download_missing(start, end)
         results_calendar.fetch_and_store(end)
+        index_members.fetch_and_store(end)
 
     sessions = [d for d in calendar.archived_sessions() if d <= end]
     clear_derived_outputs()

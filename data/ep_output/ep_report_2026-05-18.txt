@@ -1,16 +1,17 @@
 EP DAILY ALERT — 18-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 64% (-15.0 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SUVEN           +19.6%  18-May-26   +50.6%  +43.4%  N/Y/-
-GLAND           +15.4%  18-May-26    +0.4%   +7.6%  Y/Y/-
-GESHIP          +10.6%  18-May-26    -1.3%  +19.2%  Y/Y/-
-SANSTAR          +8.7%  18-May-26   +23.0%  +16.1%  Y/Y/-
-MUKANDLTD        +5.6%  18-May-26    +8.1%   +9.6%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SUVEN           +19.6%  18-May-26   +50.6%  +43.4%  N/Y/-         60d +38.7%
+GLAND           +15.4%  18-May-26    +0.4%   +7.6%  Y/Y/-         60d +2.9%
+GESHIP          +10.6%  18-May-26    -1.3%  +19.2%  Y/Y/-         60d +14.4%
+SANSTAR          +8.7%  18-May-26   +23.0%  +16.1%  Y/Y/-         60d +11.4%
+MUKANDLTD        +5.6%  18-May-26    +8.1%   +9.6%  Y/Y/-         60d +4.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

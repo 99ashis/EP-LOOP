@@ -1,27 +1,28 @@
 EP DAILY ALERT — 22-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 66% (+19.5 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-THEMISMED       +15.4%  22-Jun-26    +3.1%  +26.1%  N/Y/Y
-SUBROS          +14.5%  22-Jun-26    -6.8%   +1.9%  Y/N/Y
-IGARASHI        +14.3%  22-Jun-26    +4.5%  +26.2%  Y/Y/Y
-GPTINFRA        +11.7%  22-Jun-26    +3.5%   +9.3%  Y/Y/Y
-DENTA           +11.3%  22-Jun-26    -1.2%  +12.4%  Y/Y/Y
-KSCL            +11.2%  22-Jun-26   -15.1%   +1.8%  N/N/N
-EKC             +11.1%  22-Jun-26    -7.8%   +0.4%  Y/N/Y
-EIMCOELECO      +11.0%  22-Jun-26    -0.4%   -3.0%  Y/N/N
-EBGNG            +9.3%  22-Jun-26   +13.9%  +23.7%  Y/Y/Y
-CLEANMAX         +9.0%  22-Jun-26   +17.8%  +52.6%  Y/Y/-
-GREAVESCOT       +7.1%  22-Jun-26   +18.5%  +39.8%  Y/Y/Y
-LXCHEM           +6.9%  22-Jun-26    -6.8%  +19.2%  N/Y/Y
-HAPPYFORGE       +6.1%  22-Jun-26    +4.0%   +8.5%  Y/Y/Y
-IONEXCHANG       +5.5%  22-Jun-26   -12.8%   -0.7%  Y/N/N
-URBANCO          +5.2%  22-Jun-26   -10.9%   +5.2%  Y/N/Y
-LEMONTREE        +5.0%  22-Jun-26    -6.9%   -2.9%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+THEMISMED       +15.4%  22-Jun-26    +3.1%  +26.1%  N/Y/Y         60d +35.2%
+SUBROS          +14.5%  22-Jun-26    -6.8%   +1.9%  Y/N/Y         60d +10.9%
+IGARASHI        +14.3%  22-Jun-26    +4.5%  +26.2%  Y/Y/Y         60d +35.2%
+GPTINFRA        +11.7%  22-Jun-26    +3.5%   +9.3%  Y/Y/Y         60d +18.4%
+DENTA           +11.3%  22-Jun-26    -1.2%  +12.4%  Y/Y/Y         60d +21.5%
+KSCL            +11.2%  22-Jun-26   -15.1%   +1.8%  N/N/N         60d +10.8% Neglected
+EKC             +11.1%  22-Jun-26    -7.8%   +0.4%  Y/N/Y         60d +9.5% Neglected
+EIMCOELECO      +11.0%  22-Jun-26    -0.4%   -3.0%  Y/N/N         60d +6.0% Neglected
+EBGNG            +9.3%  22-Jun-26   +13.9%  +23.7%  Y/Y/Y         60d +32.8%
+CLEANMAX         +9.0%  22-Jun-26   +17.8%  +52.6%  Y/Y/-         60d +61.7% Extended
+GREAVESCOT       +7.1%  22-Jun-26   +18.5%  +39.8%  Y/Y/Y         60d +48.8% Extended
+LXCHEM           +6.9%  22-Jun-26    -6.8%  +19.2%  N/Y/Y         60d +28.2%
+HAPPYFORGE       +6.1%  22-Jun-26    +4.0%   +8.5%  Y/Y/Y         60d +17.6%
+IONEXCHANG       +5.5%  22-Jun-26   -12.8%   -0.7%  Y/N/N         60d +8.3% Neglected
+URBANCO          +5.2%  22-Jun-26   -10.9%   +5.2%  Y/N/Y         60d +14.2%
+LEMONTREE        +5.0%  22-Jun-26    -6.9%   -2.9%  Y/N/N         60d +6.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,18 +1,19 @@
 EP DAILY ALERT — 15-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 59% (+2.0 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ELIN            +13.2%  15-Jul-26   -12.1%  -18.7%  N/N/N
-DAMCAPITAL       +7.9%  15-Jul-26    +3.2%   -1.4%  Y/Y/Y
-LTTS             +6.5%  15-Jul-26    -6.1%   -6.9%  Y/N/N
-GROWW            +6.2%  15-Jul-26    +6.3%   -2.0%  Y/Y/Y
-ROLEXRINGS       +5.9%  15-Jul-26    +3.1%   +5.5%  Y/Y/Y
-JUBLPHARMA       +5.5%  15-Jul-26    -4.7%   +5.1%  Y/N/Y
-ICICIPRULI       +4.2%  15-Jul-26    -0.2%  -12.1%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ELIN            +13.2%  15-Jul-26   -12.1%  -18.7%  N/N/N         60d -16.3% Beaten down
+DAMCAPITAL       +7.9%  15-Jul-26    +3.2%   -1.4%  Y/Y/Y         60d +1.0%
+LTTS             +6.5%  15-Jul-26    -6.1%   -6.9%  Y/N/N         60d -4.5% Neglected
+GROWW            +6.2%  15-Jul-26    +6.3%   -2.0%  Y/Y/Y         60d +0.4%
+ROLEXRINGS       +5.9%  15-Jul-26    +3.1%   +5.5%  Y/Y/Y         60d +7.8%
+JUBLPHARMA       +5.5%  15-Jul-26    -4.7%   +5.1%  Y/N/Y         60d +7.5% Neglected
+ICICIPRULI       +4.2%  15-Jul-26    -0.2%  -12.1%  Y/N/N         60d -9.7%
 
 PERSISTENT EP
 ------------------------------------------------------------

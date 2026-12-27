@@ -1,21 +1,22 @@
 EP DAILY ALERT — 08-Apr-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 41% (+26.2 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-CHOLAHLDNG      +17.0%  08-Apr-26   -10.6%  -15.7%  N/N/-
-MANINDS         +14.9%  08-Apr-26    +1.0%   +8.1%  Y/Y/-
-ASHOKLEY        +12.8%  08-Apr-26   -16.7%   -7.1%  N/N/-
-STOVEKRAFT      +11.4%  08-Apr-26    +6.8%   -6.0%  N/N/-
-ADANIGREEN      +11.3%  08-Apr-26    +2.5%   +1.3%  Y/Y/-
-CRAFTSMAN        +9.0%  08-Apr-26    -5.7%   -4.2%  N/N/-
-INDSWFTLAB       +8.6%  08-Apr-26    +7.5%  +64.7%  N/Y/-
-BOSCHLTD         +7.5%  08-Apr-26    +3.6%   -3.1%  Y/N/-
-JUBLFOOD         +5.5%  08-Apr-26   -11.2%  -11.9%  N/N/-
-CELLO            +4.9%  08-Apr-26    -1.6%  -14.6%  Y/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+CHOLAHLDNG      +17.0%  08-Apr-26   -10.6%  -15.7%  N/N/-         60d -27.1% Beaten down
+MANINDS         +14.9%  08-Apr-26    +1.0%   +8.1%  Y/Y/-         60d -3.4%
+ASHOKLEY        +12.8%  08-Apr-26   -16.7%   -7.1%  N/N/-         60d -18.6% Beaten down
+STOVEKRAFT      +11.4%  08-Apr-26    +6.8%   -6.0%  N/N/-         60d -17.5% Beaten down
+ADANIGREEN      +11.3%  08-Apr-26    +2.5%   +1.3%  Y/Y/-         60d -10.2%
+CRAFTSMAN        +9.0%  08-Apr-26    -5.7%   -4.2%  N/N/-         60d -15.7% Beaten down
+INDSWFTLAB       +8.6%  08-Apr-26    +7.5%  +64.7%  N/Y/-         60d +53.2% Extended
+BOSCHLTD         +7.5%  08-Apr-26    +3.6%   -3.1%  Y/N/-         60d -14.6%
+JUBLFOOD         +5.5%  08-Apr-26   -11.2%  -11.9%  N/N/-         60d -23.4% Beaten down
+CELLO            +4.9%  08-Apr-26    -1.6%  -14.6%  Y/N/-         60d -26.0% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

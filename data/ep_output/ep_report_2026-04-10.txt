@@ -1,27 +1,28 @@
 EP DAILY ALERT — 10-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 57% (+44.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-NIACL           +19.8%  10-Apr-26    -7.5%   -7.4%  Y/N/-
-COHANCE         +19.3%  10-Apr-26    +9.6%  -28.8%  Y/N/-
-HIRECT          +19.0%  10-Apr-26   -40.2%  -43.8%  N/N/-
-INFOBEAN        +17.6%  10-Apr-26   -76.4%  -76.1%  Y/N/-
-AEQUS           +15.2%  10-Apr-26    -7.8%   -2.8%  Y/N/-
-ROSSTECH        +14.8%  10-Apr-26   +24.5%  +37.4%  Y/Y/-
-AVANTIFEED      +13.5%  10-Apr-26    +1.0%  +53.3%  Y/Y/-
-SHRIPISTON      +11.9%  10-Apr-26   +15.7%   +3.8%  Y/Y/-
-BAJAJCON        +10.0%  10-Apr-26    +8.4%  +48.2%  Y/Y/-
-SAATVIKGL        +9.8%  10-Apr-26   +10.1%   +6.2%  Y/Y/-
-ABDL             +9.2%  10-Apr-26    -1.0%   -4.0%  Y/N/-
-POWERMECH        +8.8%  10-Apr-26    +0.9%   -5.1%  Y/Y/-
-ADANIENSOL       +7.3%  10-Apr-26   +13.9%  +12.6%  Y/Y/-
-INOXINDIA        +6.6%  10-Apr-26   +13.8%  +15.5%  Y/Y/-
-ABREL            +5.6%  10-Apr-26    +4.9%  -14.5%  Y/Y/-
-ACE              +5.0%  10-Apr-26    +6.0%   +1.2%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+NIACL           +19.8%  10-Apr-26    -7.5%   -7.4%  Y/N/-         60d -15.6% Beaten down
+COHANCE         +19.3%  10-Apr-26    +9.6%  -28.8%  Y/N/-         60d -37.0% Beaten down
+HIRECT          +19.0%  10-Apr-26   -40.2%  -43.8%  N/N/-         60d -52.0% Beaten down
+INFOBEAN        +17.6%  10-Apr-26   -76.4%  -76.1%  Y/N/-         60d -84.3% Beaten down
+AEQUS           +15.2%  10-Apr-26    -7.8%   -2.8%  Y/N/-         60d -11.1%
+ROSSTECH        +14.8%  10-Apr-26   +24.5%  +37.4%  Y/Y/-         60d +29.2%
+AVANTIFEED      +13.5%  10-Apr-26    +1.0%  +53.3%  Y/Y/-         60d +45.0% Extended
+SHRIPISTON      +11.9%  10-Apr-26   +15.7%   +3.8%  Y/Y/-         60d -4.5%
+BAJAJCON        +10.0%  10-Apr-26    +8.4%  +48.2%  Y/Y/-         60d +40.0%
+SAATVIKGL        +9.8%  10-Apr-26   +10.1%   +6.2%  Y/Y/-         60d -2.0%
+ABDL             +9.2%  10-Apr-26    -1.0%   -4.0%  Y/N/-         60d -12.3%
+POWERMECH        +8.8%  10-Apr-26    +0.9%   -5.1%  Y/Y/-         60d -13.3%
+ADANIENSOL       +7.3%  10-Apr-26   +13.9%  +12.6%  Y/Y/-         60d +4.4%
+INOXINDIA        +6.6%  10-Apr-26   +13.8%  +15.5%  Y/Y/-         60d +7.3%
+ABREL            +5.6%  10-Apr-26    +4.9%  -14.5%  Y/Y/-         60d -22.7% Beaten down
+ACE              +5.0%  10-Apr-26    +6.0%   +1.2%  Y/Y/-         60d -7.1%
 
 PERSISTENT EP
 ------------------------------------------------------------

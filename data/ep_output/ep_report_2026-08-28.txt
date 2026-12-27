@@ -1,14 +1,15 @@
 EP DAILY ALERT — 28-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 50% (-3.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PRECWIRE        +20.0%  28-Aug-26   +10.2%   -7.8%  N/Y/Y
-MASTEK          +18.0%  28-Aug-26    -9.9%   -8.8%  N/N/N
-ARIS             +5.2%  28-Aug-26   +25.8%  +21.4%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PRECWIRE        +20.0%  28-Aug-26   +10.2%   -7.8%  N/Y/Y         60d -3.2%
+MASTEK          +18.0%  28-Aug-26    -9.9%   -8.8%  N/N/N         60d -4.2%
+ARIS             +5.2%  28-Aug-26   +25.8%  +21.4%  Y/Y/Y         60d +26.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

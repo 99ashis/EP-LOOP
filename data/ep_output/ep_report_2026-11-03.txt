@@ -1,19 +1,20 @@
 EP DAILY ALERT — 03-Nov-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 23% (+3.6 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-IZMO            +16.6%  03-Nov-26   -22.8%  -27.0%  N/N/N
-NELCAST         +14.2%  03-Nov-26   +34.8%  +20.4%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+IZMO            +16.6%  03-Nov-26   -22.8%  -27.0%  N/N/N         60d -33.3% Beaten down
+NELCAST         +14.2%  03-Nov-26   +34.8%  +20.4%  Y/Y/Y         60d +14.1% Neglected
 TECHNOCRAF      +13.3%  03-Nov-26    +3.7%       -  N/Y/-
-KRBL            +10.6%  03-Nov-26    -6.4%   +3.1%  N/N/N
-MARICO          +10.0%  03-Nov-26    -0.4%   +0.0%  Y/N/N
-MOLDTKPAC        +8.0%  03-Nov-26   -54.0%  -51.0%  N/N/N
-ASAHIINDIA       +5.4%  03-Nov-26    +0.8%   +7.8%  Y/N/Y
-PFIZER           +5.0%  03-Nov-26    -7.5%  -19.6%  N/N/N
+KRBL            +10.6%  03-Nov-26    -6.4%   +3.1%  N/N/N         60d -3.2% Neglected
+MARICO          +10.0%  03-Nov-26    -0.4%   +0.0%  Y/N/N         60d -6.3% Neglected
+MOLDTKPAC        +8.0%  03-Nov-26   -54.0%  -51.0%  N/N/N         60d -57.3% Beaten down
+ASAHIINDIA       +5.4%  03-Nov-26    +0.8%   +7.8%  Y/N/Y         60d +1.5% Neglected
+PFIZER           +5.0%  03-Nov-26    -7.5%  -19.6%  N/N/N         60d -25.9% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,24 +1,25 @@
 EP DAILY ALERT — 06-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 61% (+11.4 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MOLDTECH        +19.4%  06-Aug-26   +21.8%  +23.7%  Y/Y/Y
-GMMPFAUDLR      +14.3%  06-Aug-26    +1.5%   -8.0%  Y/Y/Y
-NAVINFLUOR      +13.7%  06-Aug-26    -1.7%   +3.5%  N/Y/Y
-DECNGOLD        +13.3%  06-Aug-26   -11.8%  +66.3%  Y/Y/-
-BIRLANU         +10.2%  06-Aug-26    -4.0%  -19.1%  Y/Y/Y
-BAJAJELEC        +9.9%  06-Aug-26    +4.6%  -16.6%  Y/Y/N
-KOLTEPATIL       +9.3%  06-Aug-26    +2.6%   +1.4%  Y/Y/Y
-TATATECH         +6.3%  06-Aug-26    -3.8%  +15.4%  Y/Y/Y
-HERITGFOOD       +6.1%  06-Aug-26    +0.5%  -14.8%  Y/Y/Y
-HAL              +5.9%  06-Aug-26    +0.1%   -6.5%  Y/Y/Y
-ROLEXRINGS       +5.5%  06-Aug-26    -3.9%   -7.2%  Y/Y/Y
-SUNDRMFAST       +5.3%  06-Aug-26   +13.5%  +19.5%  Y/Y/Y
-KABRAEXTRU       +5.1%  06-Aug-26   +85.8%  +86.5%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MOLDTECH        +19.4%  06-Aug-26   +21.8%  +23.7%  Y/Y/Y         60d +27.8%
+GMMPFAUDLR      +14.3%  06-Aug-26    +1.5%   -8.0%  Y/Y/Y         60d -3.8% Neglected
+NAVINFLUOR      +13.7%  06-Aug-26    -1.7%   +3.5%  N/Y/Y         60d +7.6% Neglected
+DECNGOLD        +13.3%  06-Aug-26   -11.8%  +66.3%  Y/Y/-         60d +70.5% Extended
+BIRLANU         +10.2%  06-Aug-26    -4.0%  -19.1%  Y/Y/Y         60d -15.0% Beaten down
+BAJAJELEC        +9.9%  06-Aug-26    +4.6%  -16.6%  Y/Y/N         60d -12.5% Neglected
+KOLTEPATIL       +9.3%  06-Aug-26    +2.6%   +1.4%  Y/Y/Y         60d +5.5% Neglected
+TATATECH         +6.3%  06-Aug-26    -3.8%  +15.4%  Y/Y/Y         60d +19.5%
+HERITGFOOD       +6.1%  06-Aug-26    +0.5%  -14.8%  Y/Y/Y         60d -10.7% Neglected
+HAL              +5.9%  06-Aug-26    +0.1%   -6.5%  Y/Y/Y         60d -2.3% Neglected
+ROLEXRINGS       +5.5%  06-Aug-26    -3.9%   -7.2%  Y/Y/Y         60d -3.1%
+SUNDRMFAST       +5.3%  06-Aug-26   +13.5%  +19.5%  Y/Y/Y         60d +23.7%
+KABRAEXTRU       +5.1%  06-Aug-26   +85.8%  +86.5%  Y/Y/Y         60d +90.6% Extended
 
 PERSISTENT EP
 ------------------------------------------------------------

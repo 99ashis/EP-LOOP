@@ -1,19 +1,20 @@
 EP DAILY ALERT — 16-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 42% (-3.5 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-WAKEFIT         +17.4%  16-Dec-26   -14.2%  -18.1%  N/N/N
-ARROWGREEN      +15.3%  16-Dec-26   -14.5%  -33.8%  Y/N/-
-MAPMYINDIA       +9.1%  16-Dec-26   -20.5%  -26.4%  N/N/N
-KIRLOSENG        +8.1%  16-Dec-26   -24.1%  -31.3%  N/N/N
-RICOAUTO         +5.5%  16-Dec-26   -11.2%  -29.1%  Y/N/N
-LANDMARK         +5.4%  16-Dec-26   -16.3%  -20.8%  N/N/N
-USHAMART         +4.2%  16-Dec-26   -14.4%  -17.9%  N/N/N
-BERGEPAINT       +4.2%  16-Dec-26   -16.6%   -9.9%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+WAKEFIT         +17.4%  16-Dec-26   -14.2%  -18.1%  N/N/N         60d -10.7% Neglected
+ARROWGREEN      +15.3%  16-Dec-26   -14.5%  -33.8%  Y/N/-         60d -26.4% Beaten down
+MAPMYINDIA       +9.1%  16-Dec-26   -20.5%  -26.4%  N/N/N         60d -19.0% Beaten down
+KIRLOSENG        +8.1%  16-Dec-26   -24.1%  -31.3%  N/N/N         60d -23.9% Beaten down
+RICOAUTO         +5.5%  16-Dec-26   -11.2%  -29.1%  Y/N/N         60d -21.7% Beaten down
+LANDMARK         +5.4%  16-Dec-26   -16.3%  -20.8%  N/N/N         60d -13.4%
+USHAMART         +4.2%  16-Dec-26   -14.4%  -17.9%  N/N/N         60d -10.5% Neglected
+BERGEPAINT       +4.2%  16-Dec-26   -16.6%   -9.9%  N/N/N         60d -2.5% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

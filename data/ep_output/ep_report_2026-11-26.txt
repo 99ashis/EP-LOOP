@@ -1,15 +1,16 @@
 EP DAILY ALERT — 26-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 40% (-8.4 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DHAMPURSUG      +13.2%  26-Nov-26   -23.7%  -15.4%  N/N/N
-ZAGGLE           +9.0%  26-Nov-26   -21.3%  -23.8%  N/N/N
-PRESTIGE         +8.7%  26-Nov-26    +9.9%   +2.4%  Y/Y/Y
-J&KBANK          +4.8%  26-Nov-26    +2.5%   +0.2%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DHAMPURSUG      +13.2%  26-Nov-26   -23.7%  -15.4%  N/N/N         60d -13.4%
+ZAGGLE           +9.0%  26-Nov-26   -21.3%  -23.8%  N/N/N         60d -21.8% Beaten down
+PRESTIGE         +8.7%  26-Nov-26    +9.9%   +2.4%  Y/Y/Y         60d +4.3% Neglected
+J&KBANK          +4.8%  26-Nov-26    +2.5%   +0.2%  Y/Y/Y         60d +2.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

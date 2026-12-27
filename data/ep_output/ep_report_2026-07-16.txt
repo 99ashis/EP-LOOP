@@ -1,16 +1,17 @@
 EP DAILY ALERT — 16-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 57% (-2.4 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BECTORFOOD      +13.8%  16-Jul-26    -5.1%  -13.8%  N/N/N
-EMMVEE           +8.2%  16-Jul-26    +5.4%  +25.5%  N/Y/Y
-UNIMECH          +7.5%  16-Jul-26   +18.2%  +22.8%  Y/Y/Y
-ABB              +6.4%  16-Jul-26    -2.5%   +0.8%  Y/Y/Y
-AVANTIFEED       +4.7%  16-Jul-26   -17.9%  -34.6%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BECTORFOOD      +13.8%  16-Jul-26    -5.1%  -13.8%  N/N/N         60d -12.1% Neglected
+EMMVEE           +8.2%  16-Jul-26    +5.4%  +25.5%  N/Y/Y         60d +27.2%
+UNIMECH          +7.5%  16-Jul-26   +18.2%  +22.8%  Y/Y/Y         60d +24.5%
+ABB              +6.4%  16-Jul-26    -2.5%   +0.8%  Y/Y/Y         60d +2.5%
+AVANTIFEED       +4.7%  16-Jul-26   -17.9%  -34.6%  Y/N/N         60d -32.9% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,20 +1,21 @@
 EP DAILY ALERT — 22-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 71% (-16.1 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-LAXMIDENTL      +20.0%  22-May-26    +6.3%  +15.3%  Y/Y/-
-RAMCOSYS        +20.0%  22-May-26   -10.5%  -22.2%  N/N/-
-NIBE            +12.4%  22-May-26   +34.4%  +18.8%  Y/Y/-
-TALBROAUTO      +12.4%  22-May-26   +22.1%  +17.6%  N/Y/-
-RATEGAIN         +9.5%  22-May-26   +22.5%  +20.2%  Y/Y/-
-JSWCEMENT        +8.3%  22-May-26    -0.0%   +7.5%  Y/Y/-
-SFL              +7.2%  22-May-26   +12.8%   +7.7%  Y/Y/-
-MINDACORP        +7.0%  22-May-26    +0.1%   -4.0%  Y/Y/-
-IXIGO            +4.6%  22-May-26   -10.2%  -11.9%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+LAXMIDENTL      +20.0%  22-May-26    +6.3%  +15.3%  Y/Y/-         60d +10.9%
+RAMCOSYS        +20.0%  22-May-26   -10.5%  -22.2%  N/N/-         60d -26.6% Beaten down
+NIBE            +12.4%  22-May-26   +34.4%  +18.8%  Y/Y/-         60d +14.4%
+TALBROAUTO      +12.4%  22-May-26   +22.1%  +17.6%  N/Y/-         60d +13.1%
+RATEGAIN         +9.5%  22-May-26   +22.5%  +20.2%  Y/Y/-         60d +15.8%
+JSWCEMENT        +8.3%  22-May-26    -0.0%   +7.5%  Y/Y/-         60d +3.1%
+SFL              +7.2%  22-May-26   +12.8%   +7.7%  Y/Y/-         60d +3.3%
+MINDACORP        +7.0%  22-May-26    +0.1%   -4.0%  Y/Y/-         60d -8.4%
+IXIGO            +4.6%  22-May-26   -10.2%  -11.9%  N/N/-         60d -16.3% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

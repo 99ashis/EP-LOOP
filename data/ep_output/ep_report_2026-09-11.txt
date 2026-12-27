@@ -1,18 +1,19 @@
 EP DAILY ALERT — 11-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 38% (-12.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-AWFIS           +17.5%  11-Sep-26    -7.8%  -17.1%  N/N/N
-SMSPHARMA       +11.0%  11-Sep-26   +13.1%  +11.7%  Y/Y/Y
-RACLGEAR        +10.6%  11-Sep-26   +29.3%  +22.8%  Y/Y/Y
-MOBIKWIK         +7.7%  11-Sep-26    -0.3%   -1.1%  Y/N/N
-BLACKBUCK        +7.2%  11-Sep-26    +9.3%   +7.5%  N/Y/Y
-SIKA             +5.9%  11-Sep-26    -3.2%  +11.8%  Y/N/N
-SUNTV            +4.5%  11-Sep-26    -9.2%  -11.6%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+AWFIS           +17.5%  11-Sep-26    -7.8%  -17.1%  N/N/N         60d -17.8% Beaten down
+SMSPHARMA       +11.0%  11-Sep-26   +13.1%  +11.7%  Y/Y/Y         60d +11.0% Neglected
+RACLGEAR        +10.6%  11-Sep-26   +29.3%  +22.8%  Y/Y/Y         60d +22.1%
+MOBIKWIK         +7.7%  11-Sep-26    -0.3%   -1.1%  Y/N/N         60d -1.8%
+BLACKBUCK        +7.2%  11-Sep-26    +9.3%   +7.5%  N/Y/Y         60d +6.8% Neglected
+SIKA             +5.9%  11-Sep-26    -3.2%  +11.8%  Y/N/N         60d +11.1%
+SUNTV            +4.5%  11-Sep-26    -9.2%  -11.6%  N/N/N         60d -12.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

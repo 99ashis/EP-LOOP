@@ -59,6 +59,7 @@ def _entry(row: pd.Series) -> dict:
     if label == config.STATUS_NEW:
         e["vol_x"] = _clean(row.get("VOLUME_MULTIPLE"))
         e["cs"] = _clean(row.get("CLOSE_STRENGTH"))
+        e["base"] = {"ret60": _clean(row.get("PRIOR_60D_RET")), "label": _clean(row.get("BASE_LABEL"))}
     if label in (config.STATUS_PERSISTENT, config.STATUS_SUSTAINED):
         e["count"] = int(row["PERSISTENT_COUNT"] if label == config.STATUS_PERSISTENT else row["SUSTAINED_COUNT"])
         e["sessions"] = _clean(row.get("SESSIONS_SINCE_NEW_EP"))
@@ -103,6 +104,7 @@ def save_day(output: pd.DataFrame, active: pd.DataFrame, leaders: pd.DataFrame, 
             "vs_new_ep": _clean(r["PCT_VS_NEW_EP_CLOSE"]),
             "p": int(r["PERSISTENT_COUNT"]), "s": int(r["SUSTAINED_COUNT"]),
             "sessions": _clean(r["SESSIONS_SINCE_NEW_EP"]), "left": _clean(r["SESSIONS_LEFT"]),
+            "base": {"ret60": _clean(r.get("NEP_PRIOR_60D_RET")), "label": _clean(r.get("NEP_BASE_LABEL"))},
             "at": {"rs30": _clean(r.get("NEP_RS30")), "rs60": _clean(r.get("NEP_RS60")), "dma": _dma(r, "NEP_")},
             "now": {"rs30": _clean(r.get("NOW_RS30")), "rs60": _clean(r.get("NOW_RS60")), "dma": _dma(r, "NOW_")},
         })
@@ -139,7 +141,22 @@ def regime_entry(row: pd.Series) -> dict:
         "ms400": idx("MIDSMALL400"),
         "breadth": {"pct": _clean(row.get("BREADTH_PCT")), "chg10": _clean(row.get("BREADTH_CHANGE_10")),
                     "above50": None if above is None or pd.isna(above) else bool(above)},
+        "st": {"phase": _clean(row.get("ST_PHASE")), "n500": _clean(row.get("NIFTY500_ST")),
+               "ms400": _clean(row.get("MIDSMALL400_ST"))},
+        "movers": {"up": _int(row.get("MOVERS_UP")), "down": _int(row.get("MOVERS_DOWN")),
+                   "n": _int(row.get("MOVERS_N")), "verdict": _clean(row.get("MOVERS_VERDICT")),
+                   "net_chg10": _int(row.get("MOVERS_NET_CHANGE_10"))},
     }
+
+
+def _int(v):
+    v = _clean(v)
+    return None if v is None else int(round(float(v)))
+
+
+ST_TEXT = {"RISING": "Rising", "CAUTION": "Caution", "MIXED": "Mixed",
+           "UPTREND": "Uptrend", "NEUTRAL": "Neutral"}
+MOVERS_TEXT = {"BROAD_STRENGTH": "broad strength", "MIXED": "mixed", "BROAD_WEAKNESS": "broad weakness"}
 
 
 def regime_line(row: pd.Series | None) -> str:
@@ -150,7 +167,14 @@ def regime_line(row: pd.Series | None) -> str:
     n5 = row.get("NIFTY500_ABOVE_MA50")
     n5s = "" if pd.isna(n5) else f", Nifty 500 {'above' if bool(n5) else 'below'} 50-DMA"
     br = "" if pd.isna(b) else f", breadth {b:.0f}% ({'+' if c >= 0 else ''}{c:.1f} pts in 10 sessions)" if not pd.isna(c) else f", breadth {b:.0f}%"
-    return f"Market: {PHASE_TEXT.get(row['PHASE'], row['PHASE'])} (MIDSML 400 {ms} 50-DMA{n5s}{br})"
+    line = f"Market: {PHASE_TEXT.get(row['PHASE'], row['PHASE'])} (MIDSML 400 {ms} 50-DMA{n5s}{br})"
+    if not pd.isna(row.get("MOVERS_UP")):
+        line += (f"\n3-month movers (Nifty 500): {int(row['MOVERS_UP'])} up 25%+ / {int(row['MOVERS_DOWN'])} down 25%+"
+                 f" — {MOVERS_TEXT.get(row['MOVERS_VERDICT'], '')}")
+    if isinstance(row.get("ST_PHASE"), str):
+        line += (f"\nVery short term (10/20-day): {ST_TEXT[row['ST_PHASE']]}"
+                 f" (Nifty 500 {ST_TEXT.get(row.get('NIFTY500_ST'), '-')}, MIDSML 400 {ST_TEXT.get(row.get('MIDSMALL400_ST'), '-')})")
+    return line
 
 
 def save_regime(regime: pd.DataFrame, dates: list[date]) -> None:

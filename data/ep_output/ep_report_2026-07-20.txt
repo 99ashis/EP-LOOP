@@ -1,17 +1,18 @@
 EP DAILY ALERT — 20-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 58% (-1.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TATVA           +20.0%  20-Jul-26   +16.2%  +10.4%  Y/Y/Y
-TINNARUBR       +20.0%  20-Jul-26    +7.5%  +38.0%  Y/Y/Y
-BEPL            +13.0%  20-Jul-26   +15.1%   +8.7%  Y/Y/Y
-JGCHEM           +9.8%  20-Jul-26    +1.9%  +10.1%  Y/Y/Y
-STYRENIX         +5.8%  20-Jul-26    -2.6%   -1.8%  N/N/Y
-PNB              +5.7%  20-Jul-26    -3.6%   -8.6%  N/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TATVA           +20.0%  20-Jul-26   +16.2%  +10.4%  Y/Y/Y         60d +11.6% Neglected
+TINNARUBR       +20.0%  20-Jul-26    +7.5%  +38.0%  Y/Y/Y         60d +39.3%
+BEPL            +13.0%  20-Jul-26   +15.1%   +8.7%  Y/Y/Y         60d +10.0%
+JGCHEM           +9.8%  20-Jul-26    +1.9%  +10.1%  Y/Y/Y         60d +11.4%
+STYRENIX         +5.8%  20-Jul-26    -2.6%   -1.8%  N/N/Y         60d -0.5% Neglected
+PNB              +5.7%  20-Jul-26    -3.6%   -8.6%  N/Y/N         60d -7.3% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

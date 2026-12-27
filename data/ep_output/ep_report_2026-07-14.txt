@@ -1,14 +1,15 @@
 EP DAILY ALERT — 14-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 56% (+1.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-LANDMARK        +17.4%  14-Jul-26    +8.4%   -7.8%  N/Y/Y
-BIOCON           +6.4%  14-Jul-26    -7.2%  +14.0%  N/N/Y
-CONCOR           +6.3%  14-Jul-26    -3.0%   -8.5%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+LANDMARK        +17.4%  14-Jul-26    +8.4%   -7.8%  N/Y/Y         60d -4.5% Neglected
+BIOCON           +6.4%  14-Jul-26    -7.2%  +14.0%  N/N/Y         60d +17.3%
+CONCOR           +6.3%  14-Jul-26    -3.0%   -8.5%  N/N/N         60d -5.2% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

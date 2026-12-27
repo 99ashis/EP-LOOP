@@ -1,15 +1,16 @@
 EP DAILY ALERT — 25-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 50% (-7.9 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-GENESYS         +20.0%  25-Aug-26   -48.8%  -35.8%  N/N/N
-FMGOETZE        +10.5%  25-Aug-26    +1.9%  +11.4%  Y/Y/Y
-GIPCL            +6.9%  25-Aug-26    +6.2%   +4.2%  Y/Y/Y
-GODREJAGRO       +6.5%  25-Aug-26    +0.6%   -4.4%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+GENESYS         +20.0%  25-Aug-26   -48.8%  -35.8%  N/N/N         60d -32.0% Beaten down
+FMGOETZE        +10.5%  25-Aug-26    +1.9%  +11.4%  Y/Y/Y         60d +15.1%
+GIPCL            +6.9%  25-Aug-26    +6.2%   +4.2%  Y/Y/Y         60d +8.0%
+GODREJAGRO       +6.5%  25-Aug-26    +0.6%   -4.4%  Y/Y/N         60d -0.6% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

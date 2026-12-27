@@ -1,18 +1,19 @@
 EP DAILY ALERT — 20-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 42% (+3.0 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-OAL             +20.0%  20-Nov-26   -23.4%  +25.1%  N/N/N
-JLHL            +12.9%  20-Nov-26    +3.1%  -10.8%  Y/Y/N
-AJMERA          +11.8%  20-Nov-26    +7.2%  +11.6%  Y/Y/Y
-INDUSINDBK       +8.6%  20-Nov-26    -5.7%   -9.7%  Y/Y/N
-EIHOTEL          +7.8%  20-Nov-26    -4.5%   +0.8%  Y/Y/Y
-NAVA             +6.3%  20-Nov-26   -15.4%   -6.6%  Y/N/N
-CUB              +6.2%  20-Nov-26    -3.0%   +6.2%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+OAL             +20.0%  20-Nov-26   -23.4%  +25.1%  N/N/N         60d +26.7%
+JLHL            +12.9%  20-Nov-26    +3.1%  -10.8%  Y/Y/N         60d -9.2%
+AJMERA          +11.8%  20-Nov-26    +7.2%  +11.6%  Y/Y/Y         60d +13.2% Neglected
+INDUSINDBK       +8.6%  20-Nov-26    -5.7%   -9.7%  Y/Y/N         60d -8.2% Neglected
+EIHOTEL          +7.8%  20-Nov-26    -4.5%   +0.8%  Y/Y/Y         60d +2.4% Neglected
+NAVA             +6.3%  20-Nov-26   -15.4%   -6.6%  Y/N/N         60d -5.1% Neglected
+CUB              +6.2%  20-Nov-26    -3.0%   +6.2%  Y/Y/Y         60d +7.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

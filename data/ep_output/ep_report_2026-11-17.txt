@@ -1,20 +1,21 @@
 EP DAILY ALERT — 17-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 45% (+25.3 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TTKHLTCARE      +18.5%  17-Nov-26   -17.1%  -18.1%  N/N/N
-KMCSHIL         +15.6%  17-Nov-26    -9.3%  +17.3%  Y/Y/-
-FIRSTCRY        +12.8%  17-Nov-26   -19.5%  -23.7%  N/N/N
-LEAPIND          +9.9%  17-Nov-26   -19.0%  -25.0%  N/N/-
-SIGNATURE        +9.1%  17-Nov-26    -2.3%   -5.6%  Y/Y/N
-KPIGREEN         +7.8%  17-Nov-26   -24.6%   -4.7%  N/N/N         Results 13-Nov-26 (2d ago)
-APTUS            +7.2%  17-Nov-26   -31.9%  -32.7%  N/N/N
-GREAVESCOT       +6.7%  17-Nov-26    -8.6%  +13.7%  Y/Y/Y
-TATAINVEST       +5.7%  17-Nov-26   -14.6%  -12.1%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TTKHLTCARE      +18.5%  17-Nov-26   -17.1%  -18.1%  N/N/N         60d -16.9% Beaten down
+KMCSHIL         +15.6%  17-Nov-26    -9.3%  +17.3%  Y/Y/-         60d +18.5%
+FIRSTCRY        +12.8%  17-Nov-26   -19.5%  -23.7%  N/N/N         60d -22.5% Beaten down
+LEAPIND          +9.9%  17-Nov-26   -19.0%  -25.0%  N/N/-         60d -23.8% Beaten down
+SIGNATURE        +9.1%  17-Nov-26    -2.3%   -5.6%  Y/Y/N         60d -4.4% Neglected
+KPIGREEN         +7.8%  17-Nov-26   -24.6%   -4.7%  N/N/N         60d -3.5%  Results 13-Nov-26 (2d ago)
+APTUS            +7.2%  17-Nov-26   -31.9%  -32.7%  N/N/N         60d -31.5% Beaten down
+GREAVESCOT       +6.7%  17-Nov-26    -8.6%  +13.7%  Y/Y/Y         60d +14.9%
+TATAINVEST       +5.7%  17-Nov-26   -14.6%  -12.1%  Y/N/N         60d -10.9% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

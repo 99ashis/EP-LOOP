@@ -1,19 +1,20 @@
 EP DAILY ALERT — 23-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 39% (-4.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-WHIRLPOOL       +20.0%  23-Sep-26    -6.2%   -9.0%  N/N/N
-EKC             +12.8%  23-Sep-26    -8.0%  -13.1%  N/N/N
-ELECON          +10.9%  23-Sep-26    +0.1%  -18.7%  Y/N/N
-PGIL             +8.9%  23-Sep-26   -46.8%  -39.5%  N/N/N
-FILATEX          +7.6%  23-Sep-26   +23.2%  +96.3%  Y/Y/Y
-BIKAJI           +6.8%  23-Sep-26    -7.2%  -12.9%  N/N/N
-CLEANMAX         +6.6%  23-Sep-26    +9.8%   +6.0%  Y/Y/Y
-TEXRAIL          +4.7%  23-Sep-26   +15.0%  +11.7%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+WHIRLPOOL       +20.0%  23-Sep-26    -6.2%   -9.0%  N/N/N         60d -9.9% Neglected
+EKC             +12.8%  23-Sep-26    -8.0%  -13.1%  N/N/N         60d -14.0% Neglected
+ELECON          +10.9%  23-Sep-26    +0.1%  -18.7%  Y/N/N         60d -19.6% Beaten down
+PGIL             +8.9%  23-Sep-26   -46.8%  -39.5%  N/N/N         60d -40.4% Beaten down
+FILATEX          +7.6%  23-Sep-26   +23.2%  +96.3%  Y/Y/Y         60d +95.4% Extended
+BIKAJI           +6.8%  23-Sep-26    -7.2%  -12.9%  N/N/N         60d -13.8% Neglected
+CLEANMAX         +6.6%  23-Sep-26    +9.8%   +6.0%  Y/Y/Y         60d +5.2%
+TEXRAIL          +4.7%  23-Sep-26   +15.0%  +11.7%  Y/Y/Y         60d +10.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -36,6 +36,8 @@ class Features:
     avg_traded_value_cr: pd.DataFrame   # 50-session average, ending on the row's date
     pct_from_52w_high: pd.DataFrame
     close_ff: pd.DataFrame              # adjusted close, forward-filled up to 5 sessions
+    ret60: pd.DataFrame                 # 60-session return, %
+    range6m: pd.DataFrame               # 120-session high-low range, % of average price
 
 
 def compute_features(panel: Panel, benchmarks: pd.DataFrame) -> Features:
@@ -75,6 +77,11 @@ def compute_features(panel: Panel, benchmarks: pd.DataFrame) -> Features:
     high = close_ff.rolling(config.HIGH_52W_SESSIONS, min_periods=config.HIGH_52W_SESSIONS).max()
     pct_from_high = (close_ff / high - 1.0) * 100.0
 
+    nb, nr = config.BASE_RETURN_SESSIONS, config.BASE_RANGE_SESSIONS
+    ret60 = (close_ff / close_ff.shift(nb) - 1.0) * 100.0
+    roll = close_ff.rolling(nr, min_periods=nr - 10)
+    range6m = (roll.max() - roll.min()) / roll.mean() * 100.0
+
     return Features(
         move_pct=move_pct,
         close_strength=cs,
@@ -86,6 +93,8 @@ def compute_features(panel: Panel, benchmarks: pd.DataFrame) -> Features:
         avg_traded_value_cr=avg_tv,
         pct_from_52w_high=pct_from_high,
         close_ff=close_ff,
+        ret60=ret60,
+        range6m=range6m,
     )
 
 
@@ -116,3 +125,18 @@ def _round(x, nd: int = 2):
     except TypeError:
         return None
     return round(float(x), nd)
+
+
+def base_label(ret60, range6m):
+    """Neglected / Extended / Beaten down, from values as of the day before the EP."""
+    if ret60 is None or (isinstance(ret60, float) and np.isnan(ret60)):
+        return None
+    if ret60 > config.BASE_EXTENDED_MIN_RET_PCT:
+        return config.LABEL_EXTENDED
+    if ret60 < config.BASE_BEATEN_DOWN_MAX_RET_PCT:
+        return config.LABEL_BEATEN_DOWN
+    if (range6m is not None and not (isinstance(range6m, float) and np.isnan(range6m))
+            and range6m <= config.BASE_NEGLECTED_MAX_RANGE_PCT
+            and abs(ret60) <= config.BASE_NEGLECTED_MAX_ABS_RET_PCT):
+        return config.LABEL_NEGLECTED
+    return None

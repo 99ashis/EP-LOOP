@@ -1,12 +1,13 @@
 EP DAILY ALERT — 15-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 22% (-3.9 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ORIENTELEC      +13.4%  15-Oct-26    +2.7%   +5.8%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ORIENTELEC      +13.4%  15-Oct-26    +2.7%   +5.8%  Y/N/N         60d +0.2% Neglected
 SEJALLTD        +10.3%  15-Oct-26   +29.9%       -  Y/-/-
 
 PERSISTENT EP

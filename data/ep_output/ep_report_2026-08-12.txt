@@ -1,19 +1,20 @@
 EP DAILY ALERT — 12-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 55% (+3.5 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TCPLPACK        +19.6%  12-Aug-26   +20.9%  +33.3%  Y/Y/Y
-TDPOWERSYS      +16.0%  12-Aug-26    +0.0%   -7.8%  Y/Y/Y
-TIIL            +10.3%  12-Aug-26    -1.3%   +3.3%  Y/Y/Y
-ELLEN           +10.0%  12-Aug-26    +8.2%   +1.8%  Y/Y/Y
-PITTIENG         +8.7%  12-Aug-26    -4.2%   +1.5%  Y/Y/Y
-KENNAMET         +8.2%  12-Aug-26    +4.9%   +8.0%  Y/Y/-
-BERGEPAINT       +4.7%  12-Aug-26    +1.9%   -4.8%  Y/Y/Y
-WSTCSTPAPR       +4.6%  12-Aug-26    +8.8%  +22.7%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TCPLPACK        +19.6%  12-Aug-26   +20.9%  +33.3%  Y/Y/Y         60d +38.4%
+TDPOWERSYS      +16.0%  12-Aug-26    +0.0%   -7.8%  Y/Y/Y         60d -2.7%
+TIIL            +10.3%  12-Aug-26    -1.3%   +3.3%  Y/Y/Y         60d +8.4% Neglected
+ELLEN           +10.0%  12-Aug-26    +8.2%   +1.8%  Y/Y/Y         60d +6.9%
+PITTIENG         +8.7%  12-Aug-26    -4.2%   +1.5%  Y/Y/Y         60d +6.6%
+KENNAMET         +8.2%  12-Aug-26    +4.9%   +8.0%  Y/Y/-         60d +13.1%
+BERGEPAINT       +4.7%  12-Aug-26    +1.9%   -4.8%  Y/Y/Y         60d +0.3% Neglected
+WSTCSTPAPR       +4.6%  12-Aug-26    +8.8%  +22.7%  Y/Y/Y         60d +27.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

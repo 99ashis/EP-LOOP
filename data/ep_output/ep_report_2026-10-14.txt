@@ -1,18 +1,19 @@
 EP DAILY ALERT — 14-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 25% (-0.8 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 MVELECTRO       +17.2%  14-Oct-26   +22.0%       -  N/-/-
-NIBE            +13.7%  14-Oct-26    -7.6%  -14.0%  N/N/N
-V2RETAIL        +12.7%  14-Oct-26   -25.5%  -26.2%  N/N/N
-ELECON          +10.7%  14-Oct-26    +9.6%   +0.1%  Y/Y/N
-SPORTKING        +7.8%  14-Oct-26    +0.1%  +11.6%  Y/N/Y
-JKPAPER          +5.7%  14-Oct-26    +2.8%   +7.8%  N/N/N
-BHEL             +4.9%  14-Oct-26    +8.8%  +10.2%  Y/Y/Y
+NIBE            +13.7%  14-Oct-26    -7.6%  -14.0%  N/N/N         60d -19.3% Beaten down
+V2RETAIL        +12.7%  14-Oct-26   -25.5%  -26.2%  N/N/N         60d -31.5% Beaten down
+ELECON          +10.7%  14-Oct-26    +9.6%   +0.1%  Y/Y/N         60d -5.2% Neglected
+SPORTKING        +7.8%  14-Oct-26    +0.1%  +11.6%  Y/N/Y         60d +6.3%
+JKPAPER          +5.7%  14-Oct-26    +2.8%   +7.8%  N/N/N         60d +2.5% Neglected
+BHEL             +4.9%  14-Oct-26    +8.8%  +10.2%  Y/Y/Y         60d +4.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,26 +1,27 @@
 EP DAILY ALERT — 19-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 63% (+2.6 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-RELTD           +18.6%  19-Jun-26    +6.0%   +0.4%  Y/Y/Y
-NACLIND         +15.6%  19-Jun-26    -3.2%  +26.1%  Y/Y/Y
-GARFIBRES       +14.2%  19-Jun-26    +4.3%   +5.2%  Y/Y/Y
-RML             +13.6%  19-Jun-26    +7.7%  +26.0%  Y/Y/Y
-TARIL           +10.1%  19-Jun-26    +3.5%   +6.6%  Y/Y/Y
-AEROENTER        +9.2%  19-Jun-26   +26.0%  +51.5%  Y/Y/Y
-BERGEPAINT       +9.0%  19-Jun-26    +5.2%  +15.8%  N/Y/Y
-BHAGCHEM         +7.8%  19-Jun-26    -2.2%  +28.9%  Y/Y/Y
-TATACAP          +6.2%  19-Jun-26    +4.8%   +0.7%  Y/Y/Y
-ITCHOTELS        +6.1%  19-Jun-26    -5.0%   -4.2%  Y/Y/N
-SWSOLAR          +6.0%  19-Jun-26    +2.6%  +20.9%  Y/Y/Y
-AADHARHFC        +5.9%  19-Jun-26    -3.0%   -4.2%  Y/Y/Y
-POONAWALLA       +5.5%  19-Jun-26   -10.8%   -7.7%  Y/N/N
-VENUSPIPES       +4.3%  19-Jun-26    +5.6%  +42.1%  Y/Y/Y
-PNCINFRA         +4.2%  19-Jun-26    -1.4%   +7.5%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+RELTD           +18.6%  19-Jun-26    +6.0%   +0.4%  Y/Y/Y         60d +6.2% Neglected
+NACLIND         +15.6%  19-Jun-26    -3.2%  +26.1%  Y/Y/Y         60d +32.0%
+GARFIBRES       +14.2%  19-Jun-26    +4.3%   +5.2%  Y/Y/Y         60d +11.1% Neglected
+RML             +13.6%  19-Jun-26    +7.7%  +26.0%  Y/Y/Y         60d +31.9%
+TARIL           +10.1%  19-Jun-26    +3.5%   +6.6%  Y/Y/Y         60d +12.5%
+AEROENTER        +9.2%  19-Jun-26   +26.0%  +51.5%  Y/Y/Y         60d +57.4% Extended
+BERGEPAINT       +9.0%  19-Jun-26    +5.2%  +15.8%  N/Y/Y         60d +21.7%
+BHAGCHEM         +7.8%  19-Jun-26    -2.2%  +28.9%  Y/Y/Y         60d +34.8%
+TATACAP          +6.2%  19-Jun-26    +4.8%   +0.7%  Y/Y/Y         60d +6.6% Neglected
+ITCHOTELS        +6.1%  19-Jun-26    -5.0%   -4.2%  Y/Y/N         60d +1.7%
+SWSOLAR          +6.0%  19-Jun-26    +2.6%  +20.9%  Y/Y/Y         60d +26.8%
+AADHARHFC        +5.9%  19-Jun-26    -3.0%   -4.2%  Y/Y/Y         60d +1.7% Neglected
+POONAWALLA       +5.5%  19-Jun-26   -10.8%   -7.7%  Y/N/N         60d -1.8% Neglected
+VENUSPIPES       +4.3%  19-Jun-26    +5.6%  +42.1%  Y/Y/Y         60d +48.0% Extended
+PNCINFRA         +4.2%  19-Jun-26    -1.4%   +7.5%  Y/Y/Y         60d +13.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

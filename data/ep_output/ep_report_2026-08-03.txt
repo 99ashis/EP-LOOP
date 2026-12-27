@@ -1,22 +1,23 @@
 EP DAILY ALERT — 03-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 59% (+0.6 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Uptrend, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DALMIASUG       +17.4%  03-Aug-26    +1.9%  -10.4%  N/Y/Y
-ETHOSLTD        +15.0%  03-Aug-26    +6.4%   +6.3%  N/Y/Y
-URBANCO         +13.0%  03-Aug-26    -2.6%  -12.8%  N/Y/Y
-BALRAMCHIN      +10.3%  03-Aug-26    +4.7%  +10.3%  N/Y/Y
-LUMAXIND         +9.2%  03-Aug-26    -1.8%   -1.0%  Y/N/Y
-ASKAUTOLTD       +7.9%  03-Aug-26   +12.9%  +13.4%  Y/Y/Y
-TEGA             +6.9%  03-Aug-26   -19.5%  -11.8%  N/N/N
-APLAPOLLO        +6.7%  03-Aug-26    -3.3%   -6.4%  N/N/N
-INDGN            +5.8%  03-Aug-26    -1.8%   -4.8%  Y/Y/Y
-GODFRYPHLP       +5.3%  03-Aug-26    -7.2%   -9.0%  Y/N/N
-ICRA             +4.7%  03-Aug-26    -7.2%  -11.2%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DALMIASUG       +17.4%  03-Aug-26    +1.9%  -10.4%  N/Y/Y         60d -9.0%
+ETHOSLTD        +15.0%  03-Aug-26    +6.4%   +6.3%  N/Y/Y         60d +7.7% Neglected
+URBANCO         +13.0%  03-Aug-26    -2.6%  -12.8%  N/Y/Y         60d -11.4%
+BALRAMCHIN      +10.3%  03-Aug-26    +4.7%  +10.3%  N/Y/Y         60d +11.7%
+LUMAXIND         +9.2%  03-Aug-26    -1.8%   -1.0%  Y/N/Y         60d +0.4%
+ASKAUTOLTD       +7.9%  03-Aug-26   +12.9%  +13.4%  Y/Y/Y         60d +14.8% Neglected
+TEGA             +6.9%  03-Aug-26   -19.5%  -11.8%  N/N/N         60d -10.4% Neglected
+APLAPOLLO        +6.7%  03-Aug-26    -3.3%   -6.4%  N/N/N         60d -5.0% Neglected
+INDGN            +5.8%  03-Aug-26    -1.8%   -4.8%  Y/Y/Y         60d -3.4% Neglected
+GODFRYPHLP       +5.3%  03-Aug-26    -7.2%   -9.0%  Y/N/N         60d -7.6% Neglected
+ICRA             +4.7%  03-Aug-26    -7.2%  -11.2%  N/N/N         60d -9.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

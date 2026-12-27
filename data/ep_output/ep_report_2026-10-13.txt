@@ -1,20 +1,21 @@
 EP DAILY ALERT — 13-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 22% (-4.6 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ADVANCE         +13.8%  13-Oct-26   +12.2%  +15.4%  Y/Y/Y
-PNCINFRA        +12.4%  13-Oct-26   -23.2%  -37.3%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ADVANCE         +13.8%  13-Oct-26   +12.2%  +15.4%  Y/Y/Y         60d +9.4% Neglected
+PNCINFRA        +12.4%  13-Oct-26   -23.2%  -37.3%  N/N/N         60d -43.4% Beaten down
 CMLL            +10.6%  13-Oct-26   +17.2%       -  Y/Y/-
-63MOONS          +9.8%  13-Oct-26   +17.6%  +24.9%  N/N/Y
-BANDHANBNK       +9.2%  13-Oct-26    -0.1%  -20.5%  N/N/N
-BSOFT            +8.8%  13-Oct-26    +1.8%   +0.2%  N/N/N
-HCLTECH          +8.4%  13-Oct-26    +2.5%   +9.1%  N/N/N
-FIRSTCRY         +5.2%  13-Oct-26    -3.1%  -14.6%  N/N/N
-TATAELXSI        +5.2%  13-Oct-26    -3.3%   -1.9%  Y/N/N
+63MOONS          +9.8%  13-Oct-26   +17.6%  +24.9%  N/N/Y         60d +18.8%
+BANDHANBNK       +9.2%  13-Oct-26    -0.1%  -20.5%  N/N/N         60d -26.6% Beaten down
+BSOFT            +8.8%  13-Oct-26    +1.8%   +0.2%  N/N/N         60d -5.8%
+HCLTECH          +8.4%  13-Oct-26    +2.5%   +9.1%  N/N/N         60d +3.0% Neglected
+FIRSTCRY         +5.2%  13-Oct-26    -3.1%  -14.6%  N/N/N         60d -20.6% Beaten down
+TATAELXSI        +5.2%  13-Oct-26    -3.3%   -1.9%  Y/N/N         60d -7.9%
 
 PERSISTENT EP
 ------------------------------------------------------------

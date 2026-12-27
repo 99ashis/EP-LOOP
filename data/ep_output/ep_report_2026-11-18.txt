@@ -1,19 +1,20 @@
 EP DAILY ALERT — 18-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 41% (+18.5 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-OMPOWER         +20.0%  18-Nov-26   -28.3%  -24.9%  N/N/N
-SUBROS          +13.1%  18-Nov-26   -19.5%  -18.7%  Y/N/N
-VESUVIUS        +10.8%  18-Nov-26   -24.8%  -23.4%  N/N/N
-GREENLAM        +10.6%  18-Nov-26   -12.5%  -20.9%  N/N/N
-NDRAUTO          +7.8%  18-Nov-26    -8.2%   -9.5%  Y/Y/N
-INDIASHLTR       +5.3%  18-Nov-26   -12.0%   -6.3%  Y/N/N
-BBTC             +5.0%  18-Nov-26   -14.8%  -14.9%  Y/N/N
-FINEORG          +4.2%  18-Nov-26    -5.7%   +1.4%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+OMPOWER         +20.0%  18-Nov-26   -28.3%  -24.9%  N/N/N         60d -23.0% Beaten down
+SUBROS          +13.1%  18-Nov-26   -19.5%  -18.7%  Y/N/N         60d -16.9% Beaten down
+VESUVIUS        +10.8%  18-Nov-26   -24.8%  -23.4%  N/N/N         60d -21.5% Beaten down
+GREENLAM        +10.6%  18-Nov-26   -12.5%  -20.9%  N/N/N         60d -19.1% Beaten down
+NDRAUTO          +7.8%  18-Nov-26    -8.2%   -9.5%  Y/Y/N         60d -7.7% Neglected
+INDIASHLTR       +5.3%  18-Nov-26   -12.0%   -6.3%  Y/N/N         60d -4.5% Neglected
+BBTC             +5.0%  18-Nov-26   -14.8%  -14.9%  Y/N/N         60d -13.0% Neglected
+FINEORG          +4.2%  18-Nov-26    -5.7%   +1.4%  Y/Y/Y         60d +3.3% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

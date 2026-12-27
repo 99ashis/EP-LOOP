@@ -1,28 +1,29 @@
 EP DAILY ALERT — 05-Nov-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 above 50-DMA, breadth 39% (+26.1 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Uptrend, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-POKARNA         +20.0%  05-Nov-26    -7.5%  -27.6%  N/N/N
-GYFTR           +15.7%  05-Nov-26    +7.7%  +15.0%  Y/Y/-
-IXIGO           +13.2%  05-Nov-26    -9.8%  -13.9%  N/N/N
-MBEL            +11.8%  05-Nov-26    +2.2%   -9.0%  N/N/N
-UNOMINDA        +11.5%  05-Nov-26    -2.1%   -2.9%  Y/Y/Y
-TARC            +10.8%  05-Nov-26   -12.7%   -9.7%  N/N/N
-ASHOKLEY        +10.5%  05-Nov-26    -4.4%   -9.2%  Y/N/N
-DEVYANI          +8.9%  05-Nov-26   -16.7%   -7.9%  N/N/N
-SOBHA            +8.8%  05-Nov-26    -1.7%   -7.3%  Y/N/N
-JKTYRE           +8.7%  05-Nov-26    -3.6%  -11.7%  Y/N/N
-BLUEJET          +8.4%  05-Nov-26    -7.8%   -6.5%  Y/N/N
-PRICOLLTD        +7.6%  05-Nov-26   -10.2%   -4.3%  Y/N/N
-BALKRISIND       +7.0%  05-Nov-26    +1.6%   -5.0%  Y/Y/Y
-MRF              +6.7%  05-Nov-26    -5.1%   -8.1%  N/N/N
-MOTHERSON        +5.3%  05-Nov-26    -1.7%   -1.4%  Y/N/Y
-BUILDPRO         +4.3%  05-Nov-26   -85.4%  -82.4%  N/N/N
-BERGEPAINT       +4.1%  05-Nov-26    +8.1%   -4.6%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+POKARNA         +20.0%  05-Nov-26    -7.5%  -27.6%  N/N/N         60d -31.6% Beaten down
+GYFTR           +15.7%  05-Nov-26    +7.7%  +15.0%  Y/Y/-         60d +11.0%
+IXIGO           +13.2%  05-Nov-26    -9.8%  -13.9%  N/N/N         60d -17.9% Beaten down
+MBEL            +11.8%  05-Nov-26    +2.2%   -9.0%  N/N/N         60d -13.0% Neglected
+UNOMINDA        +11.5%  05-Nov-26    -2.1%   -2.9%  Y/Y/Y         60d -6.9% Neglected
+TARC            +10.8%  05-Nov-26   -12.7%   -9.7%  N/N/N         60d -13.6% Neglected
+ASHOKLEY        +10.5%  05-Nov-26    -4.4%   -9.2%  Y/N/N         60d -13.2% Neglected
+DEVYANI          +8.9%  05-Nov-26   -16.7%   -7.9%  N/N/N         60d -11.9%
+SOBHA            +8.8%  05-Nov-26    -1.7%   -7.3%  Y/N/N         60d -11.3% Neglected
+JKTYRE           +8.7%  05-Nov-26    -3.6%  -11.7%  Y/N/N         60d -15.7% Beaten down
+BLUEJET          +8.4%  05-Nov-26    -7.8%   -6.5%  Y/N/N         60d -10.4%
+PRICOLLTD        +7.6%  05-Nov-26   -10.2%   -4.3%  Y/N/N         60d -8.3%
+BALKRISIND       +7.0%  05-Nov-26    +1.6%   -5.0%  Y/Y/Y         60d -9.0% Neglected
+MRF              +6.7%  05-Nov-26    -5.1%   -8.1%  N/N/N         60d -12.1% Neglected
+MOTHERSON        +5.3%  05-Nov-26    -1.7%   -1.4%  Y/N/Y         60d -5.3% Neglected
+BUILDPRO         +4.3%  05-Nov-26   -85.4%  -82.4%  N/N/N         60d -86.4% Beaten down
+BERGEPAINT       +4.1%  05-Nov-26    +8.1%   -4.6%  Y/Y/N         60d -8.6% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,29 +1,30 @@
 EP DAILY ALERT — 06-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 86% (+3.9 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-RAYMOND         +17.1%  06-May-26   +20.6%  +14.4%  Y/Y/-
-SHOPERSTOP      +14.7%  06-May-26    -7.2%  -18.3%  N/N/-
-ALKYLAMINE      +14.0%  06-May-26   +15.4%   -0.7%  Y/Y/-
-GANDHAR         +13.8%  06-May-26    +0.2%   -2.1%  N/Y/-
-SUNFLAG         +13.1%  06-May-26   +59.6%  +47.5%  Y/Y/-
-GRWRHITECH      +12.7%  06-May-26   +13.6%  +37.6%  Y/Y/-
-WOCKPHARMA      +11.7%  06-May-26   +24.0%  +16.9%  Y/Y/-
-FSL             +11.3%  06-May-26    -4.5%  -28.2%  N/N/-
-ARVINDFASN      +10.0%  06-May-26    +5.3%   -7.7%  N/Y/-
-CARTRADE         +9.8%  06-May-26    -9.8%  -33.1%  N/N/-
-CIGNITITEC       +9.8%  06-May-26    +4.6%  -28.3%  N/N/-
-COFORGE          +9.6%  06-May-26    +3.6%  -29.8%  N/N/-
-FUSION           +9.1%  06-May-26   +21.7%  +11.7%  Y/Y/-
-DSSL             +9.0%  06-May-26   +36.6%  +33.7%  Y/Y/-
-SHANTIGOLD       +8.8%  06-May-26    +7.3%   +3.0%  Y/Y/-
-SRF              +7.8%  06-May-26    -4.3%   -9.8%  Y/N/-
-AJANTPHARM       +6.9%  06-May-26    -9.3%   +4.1%  Y/Y/-
-JSLL             +4.7%  06-May-26   +15.4%  +11.0%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+RAYMOND         +17.1%  06-May-26   +20.6%  +14.4%  Y/Y/-         60d +14.3%
+SHOPERSTOP      +14.7%  06-May-26    -7.2%  -18.3%  N/N/-         60d -18.4% Beaten down
+ALKYLAMINE      +14.0%  06-May-26   +15.4%   -0.7%  Y/Y/-         60d -0.8%
+GANDHAR         +13.8%  06-May-26    +0.2%   -2.1%  N/Y/-         60d -2.2%
+SUNFLAG         +13.1%  06-May-26   +59.6%  +47.5%  Y/Y/-         60d +47.3% Extended
+GRWRHITECH      +12.7%  06-May-26   +13.6%  +37.6%  Y/Y/-         60d +37.5%
+WOCKPHARMA      +11.7%  06-May-26   +24.0%  +16.9%  Y/Y/-         60d +16.8%
+FSL             +11.3%  06-May-26    -4.5%  -28.2%  N/N/-         60d -28.3% Beaten down
+ARVINDFASN      +10.0%  06-May-26    +5.3%   -7.7%  N/Y/-         60d -7.8%
+CARTRADE         +9.8%  06-May-26    -9.8%  -33.1%  N/N/-         60d -33.2% Beaten down
+CIGNITITEC       +9.8%  06-May-26    +4.6%  -28.3%  N/N/-         60d -28.4% Beaten down
+COFORGE          +9.6%  06-May-26    +3.6%  -29.8%  N/N/-         60d -29.9% Beaten down
+FUSION           +9.1%  06-May-26   +21.7%  +11.7%  Y/Y/-         60d +11.6%
+DSSL             +9.0%  06-May-26   +36.6%  +33.7%  Y/Y/-         60d +33.6%
+SHANTIGOLD       +8.8%  06-May-26    +7.3%   +3.0%  Y/Y/-         60d +2.9%
+SRF              +7.8%  06-May-26    -4.3%   -9.8%  Y/N/-         60d -9.9%
+AJANTPHARM       +6.9%  06-May-26    -9.3%   +4.1%  Y/Y/-         60d +4.0%
+JSLL             +4.7%  06-May-26   +15.4%  +11.0%  Y/Y/-         60d +10.9%
 
 PERSISTENT EP
 ------------------------------------------------------------

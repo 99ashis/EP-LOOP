@@ -1,17 +1,18 @@
 EP DAILY ALERT — 27-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 54% (-7.1 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PYRAMID         +19.3%  27-Jul-26    -2.2%   -5.6%  N/N/Y
-CAPILLARY       +12.4%  27-Jul-26    -7.9%  -18.6%  N/N/N
-MONARCH         +11.1%  27-Jul-26    +4.8%  +18.6%  Y/Y/Y
-KFINTECH        +10.7%  27-Jul-26    +2.9%  -10.8%  N/N/N
-MBAPL           +10.6%  27-Jul-26   -77.1%  -72.5%  N/N/N
-VRLLOG           +8.1%  27-Jul-26    +2.2%   -4.5%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PYRAMID         +19.3%  27-Jul-26    -2.2%   -5.6%  N/N/Y         60d -5.0% Neglected
+CAPILLARY       +12.4%  27-Jul-26    -7.9%  -18.6%  N/N/N         60d -17.9% Beaten down
+MONARCH         +11.1%  27-Jul-26    +4.8%  +18.6%  Y/Y/Y         60d +19.3%
+KFINTECH        +10.7%  27-Jul-26    +2.9%  -10.8%  N/N/N         60d -10.1% Neglected
+MBAPL           +10.6%  27-Jul-26   -77.1%  -72.5%  N/N/N         60d -71.8% Beaten down
+VRLLOG           +8.1%  27-Jul-26    +2.2%   -4.5%  Y/Y/N         60d -3.9% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

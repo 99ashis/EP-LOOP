@@ -1,18 +1,19 @@
 EP DAILY ALERT — 18-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 42% (-2.3 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KRSNAA          +15.4%  18-Dec-26    -2.4%  -11.5%  N/N/N
-PIRAMALFIN       +7.5%  18-Dec-26   -17.3%  -30.9%  N/N/N
-BLSE             +7.4%  18-Dec-26   +14.4%  -48.9%  Y/Y/N
-NLCINDIA         +6.4%  18-Dec-26   -12.9%  -24.9%  N/N/N
-DOMS             +5.8%  18-Dec-26   +18.9%   +7.8%  Y/Y/Y
-POLYMED          +5.8%  18-Dec-26    +9.2%   -4.8%  Y/Y/Y
-NATCOPHARM       +5.6%  18-Dec-26    +0.2%   -2.5%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KRSNAA          +15.4%  18-Dec-26    -2.4%  -11.5%  N/N/N         60d -6.3% Neglected
+PIRAMALFIN       +7.5%  18-Dec-26   -17.3%  -30.9%  N/N/N         60d -25.6% Beaten down
+BLSE             +7.4%  18-Dec-26   +14.4%  -48.9%  Y/Y/N         60d -43.6% Beaten down
+NLCINDIA         +6.4%  18-Dec-26   -12.9%  -24.9%  N/N/N         60d -19.7% Beaten down
+DOMS             +5.8%  18-Dec-26   +18.9%   +7.8%  Y/Y/Y         60d +13.0% Neglected
+POLYMED          +5.8%  18-Dec-26    +9.2%   -4.8%  Y/Y/Y         60d +0.4% Neglected
+NATCOPHARM       +5.6%  18-Dec-26    +0.2%   -2.5%  Y/Y/N         60d +2.7% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

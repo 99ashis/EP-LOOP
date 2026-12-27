@@ -26,7 +26,7 @@ import logging
 import sys
 from datetime import date, datetime, timedelta, timezone
 
-from src.data import benchmarks, calendar
+from src.data import benchmarks, calendar, index_members
 from src.data.bhavcopy_downloader import BhavcopyDownloadError, download_raw_bhavcopy
 from src.enrichment import results_calendar
 from src.ep import state_store
@@ -70,6 +70,7 @@ def run(target: date) -> int:
     ready = sorted(set(ready))
 
     results_calendar.fetch_and_store(target)
+    index_members.fetch_and_store(target)
 
     if not ready:
         logger.info("Nothing new to process (last processed: %s).", last)

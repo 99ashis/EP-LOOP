@@ -1,24 +1,25 @@
 EP DAILY ALERT — 17-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 80% (+65.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BHARATWIRE      +20.0%  17-Apr-26    +7.5%   +7.5%  Y/Y/-
-ADFFOODS        +15.2%  17-Apr-26    +1.2%   +5.2%  Y/Y/-
-STYLEBAAZA      +13.9%  17-Apr-26    +0.7%  +19.7%  Y/N/-
-RAMRAT          +12.8%  17-Apr-26   +12.3%  +19.7%  Y/Y/-
-NAVA            +12.2%  17-Apr-26    +7.6%  +15.0%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BHARATWIRE      +20.0%  17-Apr-26    +7.5%   +7.5%  Y/Y/-         60d +4.0%
+ADFFOODS        +15.2%  17-Apr-26    +1.2%   +5.2%  Y/Y/-         60d +1.7%
+STYLEBAAZA      +13.9%  17-Apr-26    +0.7%  +19.7%  Y/N/-         60d +16.2%
+RAMRAT          +12.8%  17-Apr-26   +12.3%  +19.7%  Y/Y/-         60d +16.2%
+NAVA            +12.2%  17-Apr-26    +7.6%  +15.0%  Y/Y/-         60d +11.5%
 STALLION         +8.8%  17-Apr-26   +23.9%       -  Y/Y/-
-IRCON            +8.7%  17-Apr-26    +1.5%   -8.7%  Y/Y/-
-GUJGASLTD        +8.1%  17-Apr-26   -14.9%  -14.4%  Y/N/-
-TRITURBINE       +7.9%  17-Apr-26    -0.3%   -3.4%  Y/Y/-
-SHAKTIPUMP       +7.3%  17-Apr-26    +4.8%  -22.3%  Y/N/-
-COLPAL           +6.5%  17-Apr-26   -10.5%   -2.6%  Y/N/-
-ENGINERSIN       +5.9%  17-Apr-26    +5.0%  +21.3%  Y/Y/-
-CRISIL           +5.1%  17-Apr-26    -4.7%  -10.8%  Y/N/-
+IRCON            +8.7%  17-Apr-26    +1.5%   -8.7%  Y/Y/-         60d -12.2%
+GUJGASLTD        +8.1%  17-Apr-26   -14.9%  -14.4%  Y/N/-         60d -17.9% Beaten down
+TRITURBINE       +7.9%  17-Apr-26    -0.3%   -3.4%  Y/Y/-         60d -6.9%
+SHAKTIPUMP       +7.3%  17-Apr-26    +4.8%  -22.3%  Y/N/-         60d -25.9% Beaten down
+COLPAL           +6.5%  17-Apr-26   -10.5%   -2.6%  Y/N/-         60d -6.1%
+ENGINERSIN       +5.9%  17-Apr-26    +5.0%  +21.3%  Y/Y/-         60d +17.8%
+CRISIL           +5.1%  17-Apr-26    -4.7%  -10.8%  Y/N/-         60d -14.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

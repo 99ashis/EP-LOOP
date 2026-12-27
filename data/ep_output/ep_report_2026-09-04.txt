@@ -1,17 +1,18 @@
 EP DAILY ALERT — 04-Sep-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 47% (-5.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MARSONS          +9.6%  04-Sep-26    +9.6%   +0.1%  Y/Y/N
-TEJASNET         +8.2%  04-Sep-26   +12.9%   -1.6%  Y/Y/Y
-SKIPPER          +8.1%  04-Sep-26    +2.2%   -2.4%  Y/Y/Y
-IGL              +5.8%  04-Sep-26    -1.5%  -12.4%  N/N/N
-MAHSEAMLES       +5.3%  04-Sep-26   +14.5%   +4.6%  Y/Y/Y
-NUVOCO           +4.2%  04-Sep-26    -7.8%   +4.6%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MARSONS          +9.6%  04-Sep-26    +9.6%   +0.1%  Y/Y/N         60d +4.7%
+TEJASNET         +8.2%  04-Sep-26   +12.9%   -1.6%  Y/Y/Y         60d +3.0%
+SKIPPER          +8.1%  04-Sep-26    +2.2%   -2.4%  Y/Y/Y         60d +2.2%
+IGL              +5.8%  04-Sep-26    -1.5%  -12.4%  N/N/N         60d -7.9% Neglected
+MAHSEAMLES       +5.3%  04-Sep-26   +14.5%   +4.6%  Y/Y/Y         60d +9.2% Neglected
+NUVOCO           +4.2%  04-Sep-26    -7.8%   +4.6%  Y/Y/Y         60d +9.2% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

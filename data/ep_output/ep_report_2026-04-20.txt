@@ -1,18 +1,19 @@
 EP DAILY ALERT — 20-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 77% (+60.9 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-JNKINDIA        +10.4%  20-Apr-26   +28.9%  +41.2%  Y/Y/-
-KOLTEPATIL       +9.9%  20-Apr-26    +4.2%   -0.1%  Y/Y/-
-SWSOLAR          +9.3%  20-Apr-26    -0.8%   +0.5%  Y/Y/-
-KIRLPNU          +8.0%  20-Apr-26   +10.0%  +20.7%  Y/Y/-
-JYOTICNC         +5.1%  20-Apr-26   -12.5%  -21.4%  N/N/-
-CESC             +4.6%  20-Apr-26    +9.7%  +11.8%  Y/Y/-
-AEGISLOG         +4.4%  20-Apr-26    +4.3%   +0.9%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+JNKINDIA        +10.4%  20-Apr-26   +28.9%  +41.2%  Y/Y/-         60d +38.6%
+KOLTEPATIL       +9.9%  20-Apr-26    +4.2%   -0.1%  Y/Y/-         60d -2.7%
+SWSOLAR          +9.3%  20-Apr-26    -0.8%   +0.5%  Y/Y/-         60d -2.1%
+KIRLPNU          +8.0%  20-Apr-26   +10.0%  +20.7%  Y/Y/-         60d +18.1%
+JYOTICNC         +5.1%  20-Apr-26   -12.5%  -21.4%  N/N/-         60d -24.0% Beaten down
+CESC             +4.6%  20-Apr-26    +9.7%  +11.8%  Y/Y/-         60d +9.2%
+AEGISLOG         +4.4%  20-Apr-26    +4.3%   +0.9%  Y/Y/-         60d -1.7%
 
 PERSISTENT EP
 ------------------------------------------------------------

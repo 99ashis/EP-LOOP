@@ -1,20 +1,21 @@
 EP DAILY ALERT — 25-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 77% (-5.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-HARIOMPIPE      +20.0%  25-May-26   +20.8%   -5.6%  Y/Y/-
-APTECHT         +16.4%  25-May-26   +14.7%   +6.2%  N/Y/-
-KOPRAN          +15.5%  25-May-26    +9.2%  +24.1%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+HARIOMPIPE      +20.0%  25-May-26   +20.8%   -5.6%  Y/Y/-         60d -8.3%
+APTECHT         +16.4%  25-May-26   +14.7%   +6.2%  N/Y/-         60d +3.5%
+KOPRAN          +15.5%  25-May-26    +9.2%  +24.1%  Y/Y/-         60d +21.3%
 TVSELECT        +13.6%  25-May-26   +14.7%       -  N/Y/-
-JAYKAY          +13.5%  25-May-26    +9.2%  +15.6%  Y/Y/-
-BLUEJET          +9.2%  25-May-26   +15.4%  +23.9%  N/Y/-
-JWL              +7.0%  25-May-26    -0.7%   -1.6%  N/Y/-
-ASTRAMICRO       +5.2%  25-May-26   +14.2%  +31.9%  Y/Y/-
-NH               +4.5%  25-May-26    +5.7%   +3.8%  Y/Y/-
+JAYKAY          +13.5%  25-May-26    +9.2%  +15.6%  Y/Y/-         60d +12.9%
+BLUEJET          +9.2%  25-May-26   +15.4%  +23.9%  N/Y/-         60d +21.1%
+JWL              +7.0%  25-May-26    -0.7%   -1.6%  N/Y/-         60d -4.4%
+ASTRAMICRO       +5.2%  25-May-26   +14.2%  +31.9%  Y/Y/-         60d +29.2%
+NH               +4.5%  25-May-26    +5.7%   +3.8%  Y/Y/-         60d +1.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

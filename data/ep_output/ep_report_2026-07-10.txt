@@ -1,20 +1,21 @@
 EP DAILY ALERT — 10-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 59% (+2.0 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PPAP            +16.9%  10-Jul-26   +30.3%  +29.7%  Y/Y/Y
-J&KBANK         +14.4%  10-Jul-26   +19.4%  +33.4%  Y/Y/Y
-MOBIKWIK        +10.3%  10-Jul-26    +0.4%   +4.8%  Y/Y/Y
-INDIANB          +9.8%  10-Jul-26    -5.7%  -21.3%  N/N/N
-BFINVEST         +9.5%  10-Jul-26   +11.6%   +9.7%  N/Y/Y
-MRPL             +8.6%  10-Jul-26    -1.8%  -17.6%  N/N/N
-IFBIND           +7.9%  10-Jul-26   +10.7%  +15.1%  Y/Y/Y
-CDSL             +6.3%  10-Jul-26    +9.0%   +0.0%  Y/Y/Y
-BSOFT            +5.6%  10-Jul-26   -16.1%  -28.2%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PPAP            +16.9%  10-Jul-26   +30.3%  +29.7%  Y/Y/Y         60d +33.0%
+J&KBANK         +14.4%  10-Jul-26   +19.4%  +33.4%  Y/Y/Y         60d +36.7%
+MOBIKWIK        +10.3%  10-Jul-26    +0.4%   +4.8%  Y/Y/Y         60d +8.0%
+INDIANB          +9.8%  10-Jul-26    -5.7%  -21.3%  N/N/N         60d -18.0% Beaten down
+BFINVEST         +9.5%  10-Jul-26   +11.6%   +9.7%  N/Y/Y         60d +13.0%
+MRPL             +8.6%  10-Jul-26    -1.8%  -17.6%  N/N/N         60d -14.3%
+IFBIND           +7.9%  10-Jul-26   +10.7%  +15.1%  Y/Y/Y         60d +18.4%
+CDSL             +6.3%  10-Jul-26    +9.0%   +0.0%  Y/Y/Y         60d +3.3% Neglected
+BSOFT            +5.6%  10-Jul-26   -16.1%  -28.2%  N/N/N         60d -24.9% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

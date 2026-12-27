@@ -1,15 +1,16 @@
 EP DAILY ALERT — 30-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 26% (-2.0 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ALICON          +20.0%  30-Sep-26    +6.0%  +17.4%  Y/Y/Y
-IRCON           +14.3%  30-Sep-26   -11.5%  -18.0%  N/N/N
-TVSELECT        +11.2%  30-Sep-26   -10.7%  -19.7%  N/N/N
-RITES            +8.7%  30-Sep-26    -7.0%   -5.3%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ALICON          +20.0%  30-Sep-26    +6.0%  +17.4%  Y/Y/Y         60d +11.8% Neglected
+IRCON           +14.3%  30-Sep-26   -11.5%  -18.0%  N/N/N         60d -23.7% Beaten down
+TVSELECT        +11.2%  30-Sep-26   -10.7%  -19.7%  N/N/N         60d -25.4% Beaten down
+RITES            +8.7%  30-Sep-26    -7.0%   -5.3%  N/N/N         60d -11.0% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

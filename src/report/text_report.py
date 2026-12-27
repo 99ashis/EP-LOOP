@@ -45,7 +45,7 @@ def _table(rows: pd.DataFrame, kind: str) -> list[str]:
         head = f"{'TICKER':<14}{'% CHG':>8}  {'NEW EP':<10}{'COUNT':>6}{'VS NEW EP':>11}"
     else:
         cnt = f"{'COUNT':>6}" if kind == "persistent" else ""
-        head = f"{'TICKER':<14}{'% CHG':>8}  {'NEW EP':<10}{cnt}{'RS30':>8}{'RS60':>8}  DMA20/50/100  RESULTS"
+        head = f"{'TICKER':<14}{'% CHG':>8}  {'NEW EP':<10}{cnt}{'RS30':>8}{'RS60':>8}  DMA20/50/100  {'PRIOR 60D / RESULTS' if kind == 'new' else 'RESULTS'}"
     lines = [head, "-" * len(head)]
     if rows.empty:
         lines.append("None today")
@@ -56,7 +56,11 @@ def _table(rows: pd.DataFrame, kind: str) -> list[str]:
             lines.append(base + f"{int(r['SUSTAINED_COUNT']):>6}{_p(r['PCT_VS_NEW_EP_CLOSE']):>11}")
             continue
         cnt = f"{int(r['PERSISTENT_COUNT']):>6}" if kind == "persistent" else ""
-        lines.append(base + cnt + f"{_p(r['RS30']):>8}{_p(r['RS60']):>8}  {_dma(r):<13} {_results(r)}".rstrip())
+        extra = _results(r)
+        if kind == "new" and not pd.isna(r.get("PRIOR_60D_RET")):
+            lbl = r.get("BASE_LABEL")
+            extra = (f"60d {_p(r['PRIOR_60D_RET'])}" + (f" {lbl}" if isinstance(lbl, str) else "") + ("  " + extra if extra else ""))
+        lines.append(base + cnt + f"{_p(r['RS30']):>8}{_p(r['RS60']):>8}  {_dma(r):<13} {extra}".rstrip())
     return lines
 
 

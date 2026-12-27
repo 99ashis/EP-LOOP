@@ -1,18 +1,19 @@
 EP DAILY ALERT — 30-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 45% (-5.3 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KITEX           +20.0%  30-Nov-26    +2.9%   -2.1%  N/Y/N
-PDSL            +13.8%  30-Nov-26   +18.4%  +11.8%  Y/Y/Y
-CENTENKA        +12.3%  30-Nov-26   -27.9%  -19.6%  N/N/N
-ENRIN            +7.4%  30-Nov-26    -9.1%   -6.1%  Y/Y/N
-GODFRYPHLP       +7.4%  30-Nov-26   -11.3%  -17.2%  Y/N/N
-BAJAJHLDNG       +7.3%  30-Nov-26    -0.1%   +1.4%  Y/Y/Y
-APLAPOLLO        +6.2%  30-Nov-26   -39.3%  -35.2%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KITEX           +20.0%  30-Nov-26    +2.9%   -2.1%  N/Y/N         60d -0.3%
+PDSL            +13.8%  30-Nov-26   +18.4%  +11.8%  Y/Y/Y         60d +13.6% Neglected
+CENTENKA        +12.3%  30-Nov-26   -27.9%  -19.6%  N/N/N         60d -17.8% Beaten down
+ENRIN            +7.4%  30-Nov-26    -9.1%   -6.1%  Y/Y/N         60d -4.3%
+GODFRYPHLP       +7.4%  30-Nov-26   -11.3%  -17.2%  Y/N/N         60d -15.4% Beaten down
+BAJAJHLDNG       +7.3%  30-Nov-26    -0.1%   +1.4%  Y/Y/Y         60d +3.2% Neglected
+APLAPOLLO        +6.2%  30-Nov-26   -39.3%  -35.2%  N/N/N         60d -33.4% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,18 +1,19 @@
 EP DAILY ALERT — 29-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 17% (-8.1 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-POONAWALLA       +9.5%  29-Oct-26    -4.5%   -5.6%  N/N/N
-AURIONPRO        +8.4%  29-Oct-26   -16.1%  -19.3%  N/N/N         Results 02-Nov-26 (in 2d)
-ZENSARTECH       +8.1%  29-Oct-26   +21.9%   +5.2%  Y/Y/Y
-VGUARD           +7.9%  29-Oct-26   -13.5%   -8.7%  N/N/N
-JSWENERGY        +5.6%  29-Oct-26    -3.3%   -5.5%  Y/N/N
-TATACAP          +5.5%  29-Oct-26    -9.8%   -8.0%  N/N/N
-HUHTAMAKI        +4.3%  29-Oct-26    -4.8%  -15.6%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+POONAWALLA       +9.5%  29-Oct-26    -4.5%   -5.6%  N/N/N         60d -13.0% Neglected
+AURIONPRO        +8.4%  29-Oct-26   -16.1%  -19.3%  N/N/N         60d -26.7% Beaten down  Results 02-Nov-26 (in 2d)
+ZENSARTECH       +8.1%  29-Oct-26   +21.9%   +5.2%  Y/Y/Y         60d -2.2% Neglected
+VGUARD           +7.9%  29-Oct-26   -13.5%   -8.7%  N/N/N         60d -16.1% Beaten down
+JSWENERGY        +5.6%  29-Oct-26    -3.3%   -5.5%  Y/N/N         60d -12.9% Neglected
+TATACAP          +5.5%  29-Oct-26    -9.8%   -8.0%  N/N/N         60d -15.3% Beaten down
+HUHTAMAKI        +4.3%  29-Oct-26    -4.8%  -15.6%  Y/N/N         60d -23.0% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

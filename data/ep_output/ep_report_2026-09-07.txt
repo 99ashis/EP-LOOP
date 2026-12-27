@@ -1,16 +1,17 @@
 EP DAILY ALERT — 07-Sep-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 42% (-6.7 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MVGJL           +20.0%  07-Sep-26   +14.0%  +19.9%  Y/Y/Y
-CENTUM          +16.2%  07-Sep-26    +3.3%   +6.0%  Y/Y/Y
-STAR            +11.2%  07-Sep-26    +2.4%   +2.0%  Y/Y/N
-SIGNPOST        +10.3%  07-Sep-26   -22.5%  -17.4%  N/N/N
-IONEXCHANG       +7.3%  07-Sep-26    -5.2%  +19.0%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MVGJL           +20.0%  07-Sep-26   +14.0%  +19.9%  Y/Y/Y         60d +25.0%
+CENTUM          +16.2%  07-Sep-26    +3.3%   +6.0%  Y/Y/Y         60d +11.1%
+STAR            +11.2%  07-Sep-26    +2.4%   +2.0%  Y/Y/N         60d +7.1% Neglected
+SIGNPOST        +10.3%  07-Sep-26   -22.5%  -17.4%  N/N/N         60d -12.3%
+IONEXCHANG       +7.3%  07-Sep-26    -5.2%  +19.0%  Y/Y/Y         60d +24.1%
 
 PERSISTENT EP
 ------------------------------------------------------------

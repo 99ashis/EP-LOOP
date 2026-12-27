@@ -1,15 +1,16 @@
 EP DAILY ALERT — 25-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 39% (-3.5 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-JWL             +20.0%  25-Nov-26   -24.2%  -25.5%  N/N/N
-ARIS            +14.1%  25-Nov-26   +12.4%  +15.1%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+JWL             +20.0%  25-Nov-26   -24.2%  -25.5%  N/N/N         60d -24.9% Beaten down
+ARIS            +14.1%  25-Nov-26   +12.4%  +15.1%  Y/Y/Y         60d +15.6%
 KOPRAN           +9.1%  25-Nov-26    -5.5%       -  Y/Y/-
-DABUR            +7.8%  25-Nov-26    -4.0%   +0.4%  Y/Y/Y
+DABUR            +7.8%  25-Nov-26    -4.0%   +0.4%  Y/Y/Y         60d +1.0% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,20 +1,21 @@
 EP DAILY ALERT — 02-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 60% (-2.4 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-COMSYN          +19.4%  02-Jul-26    -0.7%   -8.2%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+COMSYN          +19.4%  02-Jul-26    -0.7%   -8.2%  N/N/-         60d +2.2%
 SIKA            +12.8%  02-Jul-26   +22.2%       -  Y/Y/-
-CONTROLPR       +12.5%  02-Jul-26    +0.2%   +3.9%  Y/Y/N
-IKIO            +11.7%  02-Jul-26    -3.9%  +23.2%  N/N/Y
-CANTABIL        +11.3%  02-Jul-26    +3.8%   -5.7%  Y/Y/N
-ZENSARTECH       +9.7%  02-Jul-26   -15.3%  -31.2%  N/N/N
-PICCADIL         +8.7%  02-Jul-26    -4.0%   -4.4%  N/N/N
-MAPMYINDIA       +8.1%  02-Jul-26   -12.8%  -12.4%  N/N/N
-HAPPSTMNDS       +4.5%  02-Jul-26    -8.9%  -24.6%  N/N/N
+CONTROLPR       +12.5%  02-Jul-26    +0.2%   +3.9%  Y/Y/N         60d +14.2% Neglected
+IKIO            +11.7%  02-Jul-26    -3.9%  +23.2%  N/N/Y         60d +33.6%
+CANTABIL        +11.3%  02-Jul-26    +3.8%   -5.7%  Y/Y/N         60d +4.7%
+ZENSARTECH       +9.7%  02-Jul-26   -15.3%  -31.2%  N/N/N         60d -20.8% Beaten down
+PICCADIL         +8.7%  02-Jul-26    -4.0%   -4.4%  N/N/N         60d +6.0% Neglected
+MAPMYINDIA       +8.1%  02-Jul-26   -12.8%  -12.4%  N/N/N         60d -2.0%
+HAPPSTMNDS       +4.5%  02-Jul-26    -8.9%  -24.6%  N/N/N         60d -14.2% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

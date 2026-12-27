@@ -1,18 +1,19 @@
 EP DAILY ALERT — 13-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 73% (-3.6 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-JARO            +18.4%  13-May-26   -19.1%  -12.7%  N/N/-
-SAIL            +14.3%  13-May-26   +15.0%  +17.0%  N/Y/-
-TEXRAIL         +13.7%  13-May-26   +13.5%   -7.3%  N/Y/-
-MOLDTKPAC       +13.6%  13-May-26   +17.8%  +13.0%  Y/Y/-
-FOSECOIND       +13.3%  13-May-26   -10.0%   +6.8%  Y/N/-
-VERANDA         +11.6%  13-May-26   +45.0%  +13.9%  Y/Y/-
-POCL            +10.6%  13-May-26   +18.4%   +9.4%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+JARO            +18.4%  13-May-26   -19.1%  -12.7%  N/N/-         60d -18.5% Beaten down
+SAIL            +14.3%  13-May-26   +15.0%  +17.0%  N/Y/-         60d +11.2%
+TEXRAIL         +13.7%  13-May-26   +13.5%   -7.3%  N/Y/-         60d -13.1%
+MOLDTKPAC       +13.6%  13-May-26   +17.8%  +13.0%  Y/Y/-         60d +7.1%
+FOSECOIND       +13.3%  13-May-26   -10.0%   +6.8%  Y/N/-         60d +0.9%
+VERANDA         +11.6%  13-May-26   +45.0%  +13.9%  Y/Y/-         60d +8.1%
+POCL            +10.6%  13-May-26   +18.4%   +9.4%  Y/Y/-         60d +3.6%
 
 PERSISTENT EP
 ------------------------------------------------------------

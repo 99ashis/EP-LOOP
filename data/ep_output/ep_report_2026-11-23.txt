@@ -1,14 +1,15 @@
 EP DAILY ALERT — 23-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 39% (+2.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-THOMASCOOK      +12.8%  23-Nov-26    +4.8%   -1.4%  Y/Y/Y
-SPORTKING        +8.1%  23-Nov-26    +0.5%   +0.5%  Y/Y/Y
-CHALET           +5.5%  23-Nov-26   -12.0%   -7.7%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+THOMASCOOK      +12.8%  23-Nov-26    +4.8%   -1.4%  Y/Y/Y         60d +1.1% Neglected
+SPORTKING        +8.1%  23-Nov-26    +0.5%   +0.5%  Y/Y/Y         60d +3.0% Neglected
+CHALET           +5.5%  23-Nov-26   -12.0%   -7.7%  Y/N/N         60d -5.2% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

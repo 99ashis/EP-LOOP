@@ -1,13 +1,14 @@
 EP DAILY ALERT — 01-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 23% (-6.7 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-OMNI             +7.9%  01-Oct-26    +3.0%  +17.5%  Y/N/Y
-SCHNEIDER        +6.0%  01-Oct-26    +0.4%  -13.8%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+OMNI             +7.9%  01-Oct-26    +3.0%  +17.5%  Y/N/Y         60d +12.0%
+SCHNEIDER        +6.0%  01-Oct-26    +0.4%  -13.8%  N/N/-         60d -19.4% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

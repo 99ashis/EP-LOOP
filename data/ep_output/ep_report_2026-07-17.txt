@@ -1,15 +1,16 @@
 EP DAILY ALERT — 17-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 56% (-5.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-RESPONIND       +15.8%  17-Jul-26    -4.4%  +22.9%  N/Y/Y
-NILKAMAL         +9.9%  17-Jul-26    +3.2%   +0.2%  Y/Y/Y
-LIBERTSHOE       +8.0%  17-Jul-26    +3.9%   -5.2%  N/Y/Y
-FEDERALBNK       +6.9%  17-Jul-26    +5.0%   +9.3%  N/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+RESPONIND       +15.8%  17-Jul-26    -4.4%  +22.9%  N/Y/Y         60d +24.5%
+NILKAMAL         +9.9%  17-Jul-26    +3.2%   +0.2%  Y/Y/Y         60d +1.8% Neglected
+LIBERTSHOE       +8.0%  17-Jul-26    +3.9%   -5.2%  N/Y/Y         60d -3.6% Neglected
+FEDERALBNK       +6.9%  17-Jul-26    +5.0%   +9.3%  N/Y/Y         60d +11.0% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------
