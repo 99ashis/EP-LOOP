@@ -41,7 +41,7 @@ src/
     track_record.py         Track Record stats
     audit.py                per-stock Audit view
   report/
-    json_report.py          site data (Calendar, Active EPs, RS Leaders)
+    json_report.py          site data (Today's Episodic Pivot, Active EPs, RS Leaders)
     text_report.py          daily text report
   research/trigger.py       research queue rules
   notify/telegram_sender.py
