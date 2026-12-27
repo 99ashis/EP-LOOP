@@ -1,13 +1,14 @@
 EP DAILY ALERT — 01-Sep-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 43% (-7.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TNPETRO          +9.6%  01-Sep-26   +27.8%  +35.9%  Y/Y/Y
-ENGINERSIN       +6.9%  01-Sep-26   +13.5%   +5.8%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TNPETRO          +9.6%  01-Sep-26   +27.8%  +35.9%  Y/Y/Y         60d +40.3% Extended
+ENGINERSIN       +6.9%  01-Sep-26   +13.5%   +5.8%  Y/Y/Y         60d +10.1%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,11 +1,12 @@
 EP DAILY ALERT — 25-Mar-26
 ============================================================
 Market: Falling market (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 15%)
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 RPSGVENT        +20.0%  25-Mar-26   -11.9%       -  N/N/-
 ASTEC           +19.0%  25-Mar-26    -6.5%       -  N/N/-
 SPARC           +17.5%  25-Mar-26    -7.9%       -  N/N/-

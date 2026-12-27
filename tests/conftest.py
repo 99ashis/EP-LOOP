@@ -24,6 +24,7 @@ def isolated_dirs(tmp_path, monkeypatch):
         "BENCHMARK_HISTORY_PATH": tmp_path / "bench" / "b.parquet", "EFFICACY_DIR": tmp_path / "eff",
         "EFFICACY_EVENTS_LOG_PATH": tmp_path / "eff" / "events.parquet",
         "EFFICACY_TRACKER_PATH": tmp_path / "eff" / "tracker.parquet",
+        "INDEX_MEMBERS_DIR": tmp_path / "members",
     }
     for k, v in mapping.items():
         monkeypatch.setattr(config, k, v)

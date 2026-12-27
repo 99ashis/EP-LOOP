@@ -1,17 +1,18 @@
 EP DAILY ALERT — 16-Oct-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 24% (+1.4 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ONWARDTEC       +20.0%  16-Oct-26   +30.4%  +26.9%  Y/Y/Y         Results 16-Oct-26 (today)
-EUROPRATIK      +13.8%  16-Oct-26   -32.9%  -43.6%  N/N/N
-OAL              +8.7%  16-Oct-26   +34.7%  +71.4%  Y/Y/Y
-TECHM            +8.5%  16-Oct-26    +5.7%   +9.7%  Y/Y/Y
-WIPRO            +6.0%  16-Oct-26    +0.8%   +4.5%  Y/Y/N
-INDHOTEL         +4.1%  16-Oct-26    +8.2%   +6.4%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ONWARDTEC       +20.0%  16-Oct-26   +30.4%  +26.9%  Y/Y/Y         60d +21.9%  Results 16-Oct-26 (today)
+EUROPRATIK      +13.8%  16-Oct-26   -32.9%  -43.6%  N/N/N         60d -48.6% Beaten down
+OAL              +8.7%  16-Oct-26   +34.7%  +71.4%  Y/Y/Y         60d +66.4% Extended
+TECHM            +8.5%  16-Oct-26    +5.7%   +9.7%  Y/Y/Y         60d +4.7% Neglected
+WIPRO            +6.0%  16-Oct-26    +0.8%   +4.5%  Y/Y/N         60d -0.5% Neglected
+INDHOTEL         +4.1%  16-Oct-26    +8.2%   +6.4%  Y/Y/Y         60d +1.4% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

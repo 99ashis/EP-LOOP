@@ -1,20 +1,21 @@
 EP DAILY ALERT — 11-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 49% (+34.7 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-AVANTEL         +14.4%  11-Nov-26   -14.3%  -11.0%  N/N/N
-SHAKTIPUMP      +12.2%  11-Nov-26   -29.1%  -29.8%  N/N/N
-ASHOKA          +11.1%  11-Nov-26   -13.4%   -9.2%  Y/N/N
-ALEMBICLTD       +8.5%  11-Nov-26    -5.1%  +26.1%  Y/Y/Y
-TANLA            +7.1%  11-Nov-26   +28.0%   +9.6%  Y/Y/Y
-TDPOWERSYS       +6.7%  11-Nov-26   -27.5%  -60.9%  N/N/N
-COROMANDEL       +6.0%  11-Nov-26    -7.8%   -8.9%  Y/Y/N
-BANKBARODA       +5.8%  11-Nov-26    +6.5%   +4.0%  Y/Y/Y
-RCF              +5.8%  11-Nov-26    -9.5%  -16.6%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+AVANTEL         +14.4%  11-Nov-26   -14.3%  -11.0%  N/N/N         60d -11.5% Neglected
+SHAKTIPUMP      +12.2%  11-Nov-26   -29.1%  -29.8%  N/N/N         60d -30.3% Beaten down
+ASHOKA          +11.1%  11-Nov-26   -13.4%   -9.2%  Y/N/N         60d -9.6% Neglected
+ALEMBICLTD       +8.5%  11-Nov-26    -5.1%  +26.1%  Y/Y/Y         60d +25.7%
+TANLA            +7.1%  11-Nov-26   +28.0%   +9.6%  Y/Y/Y         60d +9.1% Neglected
+TDPOWERSYS       +6.7%  11-Nov-26   -27.5%  -60.9%  N/N/N         60d -61.4% Beaten down
+COROMANDEL       +6.0%  11-Nov-26    -7.8%   -8.9%  Y/Y/N         60d -9.4% Neglected
+BANKBARODA       +5.8%  11-Nov-26    +6.5%   +4.0%  Y/Y/Y         60d +3.6% Neglected
+RCF              +5.8%  11-Nov-26    -9.5%  -16.6%  Y/N/N         60d -17.0% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

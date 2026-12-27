@@ -1,17 +1,18 @@
 EP DAILY ALERT — 14-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 45% (-0.3 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ADFFOODS        +13.0%  14-Dec-26   -19.7%  -23.8%  N/N/N
-BAJAJHCARE      +12.0%  14-Dec-26    -3.0%   -3.8%  Y/Y/Y
-AVANTIFEED      +11.1%  14-Dec-26    -3.8%  -15.9%  Y/Y/N
-TATACOMM         +8.6%  14-Dec-26    -8.3%   -7.5%  N/Y/Y
-MINDACORP        +7.8%  14-Dec-26    +3.4%   -3.4%  Y/Y/Y
-PATANJALI        +6.1%  14-Dec-26   -21.3%   -8.2%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ADFFOODS        +13.0%  14-Dec-26   -19.7%  -23.8%  N/N/N         60d -17.8% Beaten down
+BAJAJHCARE      +12.0%  14-Dec-26    -3.0%   -3.8%  Y/Y/Y         60d +2.2% Neglected
+AVANTIFEED      +11.1%  14-Dec-26    -3.8%  -15.9%  Y/Y/N         60d -10.0%
+TATACOMM         +8.6%  14-Dec-26    -8.3%   -7.5%  N/Y/Y         60d -1.5% Neglected
+MINDACORP        +7.8%  14-Dec-26    +3.4%   -3.4%  Y/Y/Y         60d +2.6% Neglected
+PATANJALI        +6.1%  14-Dec-26   -21.3%   -8.2%  N/N/N         60d -2.2% Neglected
 VARMORA          +5.8%  14-Dec-26    -3.5%       -  Y/Y/-
 
 PERSISTENT EP

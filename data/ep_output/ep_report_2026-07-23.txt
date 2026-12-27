@@ -1,17 +1,18 @@
 EP DAILY ALERT — 23-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 49% (-3.4 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KRISHANA         +8.4%  23-Jul-26   -82.3%  -80.0%  N/N/N
-SURYODAY         +7.2%  23-Jul-26    +0.1%  +22.3%  Y/Y/Y
-CHEMPLASTS       +6.8%  23-Jul-26    -3.9%  -19.3%  N/N/N
-TARC             +6.5%  23-Jul-26    -7.0%  -13.2%  N/N/N
-LXCHEM           +4.8%  23-Jul-26    +8.7%  +22.0%  Y/Y/Y
-GRAPHITE         +4.5%  23-Jul-26    -9.1%  -15.5%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KRISHANA         +8.4%  23-Jul-26   -82.3%  -80.0%  N/N/N         60d -77.5% Beaten down
+SURYODAY         +7.2%  23-Jul-26    +0.1%  +22.3%  Y/Y/Y         60d +24.8%
+CHEMPLASTS       +6.8%  23-Jul-26    -3.9%  -19.3%  N/N/N         60d -16.7% Beaten down
+TARC             +6.5%  23-Jul-26    -7.0%  -13.2%  N/N/N         60d -10.7%
+LXCHEM           +4.8%  23-Jul-26    +8.7%  +22.0%  Y/Y/Y         60d +24.5%
+GRAPHITE         +4.5%  23-Jul-26    -9.1%  -15.5%  Y/N/N         60d -13.0% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

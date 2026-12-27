@@ -1,20 +1,21 @@
 EP DAILY ALERT — 10-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 59% (+5.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-AARTIPHARM      +20.0%  10-Aug-26    -3.3%   -8.9%  N/Y/Y
-KPL             +20.0%  10-Aug-26    +4.5%  +50.1%  N/Y/-
-KABRAEXTRU      +13.8%  10-Aug-26   +80.5%  +89.7%  Y/Y/Y
-POWERINDIA      +10.6%  10-Aug-26    -6.6%   -3.3%  Y/N/Y
-PAYTM            +9.9%  10-Aug-26   +25.6%  +22.5%  Y/Y/Y
-GARUDA           +7.8%  10-Aug-26    -1.9%   +0.5%  Y/Y/Y
-BEML             +5.4%  10-Aug-26    -0.3%   -9.3%  Y/Y/Y
-VISAKAIND        +4.9%  10-Aug-26   +28.3%  +24.8%  Y/Y/Y
-POLYMED          +4.6%  10-Aug-26    +0.1%   +0.1%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+AARTIPHARM      +20.0%  10-Aug-26    -3.3%   -8.9%  N/Y/Y         60d -2.9% Neglected
+KPL             +20.0%  10-Aug-26    +4.5%  +50.1%  N/Y/-         60d +56.1% Extended
+KABRAEXTRU      +13.8%  10-Aug-26   +80.5%  +89.7%  Y/Y/Y         60d +95.7% Extended
+POWERINDIA      +10.6%  10-Aug-26    -6.6%   -3.3%  Y/N/Y         60d +2.7%
+PAYTM            +9.9%  10-Aug-26   +25.6%  +22.5%  Y/Y/Y         60d +28.5%
+GARUDA           +7.8%  10-Aug-26    -1.9%   +0.5%  Y/Y/Y         60d +6.4%
+BEML             +5.4%  10-Aug-26    -0.3%   -9.3%  Y/Y/Y         60d -3.3%
+VISAKAIND        +4.9%  10-Aug-26   +28.3%  +24.8%  Y/Y/Y         60d +30.7%
+POLYMED          +4.6%  10-Aug-26    +0.1%   +0.1%  Y/Y/Y         60d +6.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

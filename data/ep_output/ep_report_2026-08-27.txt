@@ -1,14 +1,15 @@
 EP DAILY ALERT — 27-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 49% (-5.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BBTC            +13.1%  27-Aug-26    -6.2%  -10.3%  N/N/N
-WHIRLPOOL        +9.0%  27-Aug-26    -2.0%  -11.6%  N/N/N
-MOSCHIP          +6.7%  27-Aug-26   -18.4%  -10.4%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BBTC            +13.1%  27-Aug-26    -6.2%  -10.3%  N/N/N         60d -5.7% Neglected
+WHIRLPOOL        +9.0%  27-Aug-26    -2.0%  -11.6%  N/N/N         60d -7.0% Neglected
+MOSCHIP          +6.7%  27-Aug-26   -18.4%  -10.4%  N/N/N         60d -5.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,21 +1,22 @@
 EP DAILY ALERT — 13-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 53% (+37.7 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KECL            +10.7%  13-Apr-26   +18.5%  +10.3%  Y/Y/-
-KIRLOSBROS      +10.6%  13-Apr-26    +3.1%   +3.0%  Y/Y/-
-PURVA           +10.6%  13-Apr-26    -8.1%  -11.3%  Y/N/-
-KRN              +8.3%  13-Apr-26   +10.1%  +38.4%  Y/Y/-
-RATNAVEER        +7.8%  13-Apr-26    -3.7%   +2.4%  Y/N/-
-ONESOURCE        +7.4%  13-Apr-26   +13.5%  -13.8%  Y/Y/-
-NTPCGREEN        +7.3%  13-Apr-26   +12.4%  +10.7%  Y/Y/-
-TATAINVEST       +7.1%  13-Apr-26    +1.6%   +2.7%  Y/Y/-
-WAAREERTL        +5.8%  13-Apr-26    +9.9%   +4.6%  Y/Y/-
-SARDAEN          +4.4%  13-Apr-26   +13.2%  +17.7%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KECL            +10.7%  13-Apr-26   +18.5%  +10.3%  Y/Y/-         60d +4.7%
+KIRLOSBROS      +10.6%  13-Apr-26    +3.1%   +3.0%  Y/Y/-         60d -2.6%
+PURVA           +10.6%  13-Apr-26    -8.1%  -11.3%  Y/N/-         60d -16.9% Beaten down
+KRN              +8.3%  13-Apr-26   +10.1%  +38.4%  Y/Y/-         60d +32.7%
+RATNAVEER        +7.8%  13-Apr-26    -3.7%   +2.4%  Y/N/-         60d -3.3%
+ONESOURCE        +7.4%  13-Apr-26   +13.5%  -13.8%  Y/Y/-         60d -19.4% Beaten down
+NTPCGREEN        +7.3%  13-Apr-26   +12.4%  +10.7%  Y/Y/-         60d +5.1%
+TATAINVEST       +7.1%  13-Apr-26    +1.6%   +2.7%  Y/Y/-         60d -3.0%
+WAAREERTL        +5.8%  13-Apr-26    +9.9%   +4.6%  Y/Y/-         60d -1.0%
+SARDAEN          +4.4%  13-Apr-26   +13.2%  +17.7%  Y/Y/-         60d +12.1%
 
 PERSISTENT EP
 ------------------------------------------------------------

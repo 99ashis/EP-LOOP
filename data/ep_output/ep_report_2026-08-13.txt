@@ -1,22 +1,23 @@
 EP DAILY ALERT — 13-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 55% (+5.6 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-JUBLCPL         +20.0%  13-Aug-26    -4.9%   +7.5%  Y/Y/Y
-SURAKSHA        +12.6%  13-Aug-26    -1.5%  -15.1%  Y/Y/N
-PRECWIRE        +11.0%  13-Aug-26    +2.7%   +7.6%  Y/Y/Y
-MIDHANI          +8.9%  13-Aug-26    -5.8%   -2.7%  N/N/Y
-ASTRAL           +8.7%  13-Aug-26    +5.0%  -10.7%  Y/Y/N
-SOLARINDS        +8.5%  13-Aug-26    -1.8%   -1.4%  Y/Y/Y
-INGERRAND        +7.3%  13-Aug-26    -7.0%   -7.0%  N/N/Y
-RSL              +7.0%  13-Aug-26   +18.6%  +11.8%  Y/Y/-
-SARDAEN          +6.9%  13-Aug-26    -3.0%  -14.2%  N/N/N
-LMW              +6.8%  13-Aug-26    +8.0%  +14.3%  Y/Y/Y
-GPIL             +6.2%  13-Aug-26   -12.5%  -24.6%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+JUBLCPL         +20.0%  13-Aug-26    -4.9%   +7.5%  Y/Y/Y         60d +12.9%
+SURAKSHA        +12.6%  13-Aug-26    -1.5%  -15.1%  Y/Y/N         60d -9.8% Neglected
+PRECWIRE        +11.0%  13-Aug-26    +2.7%   +7.6%  Y/Y/Y         60d +13.0%
+MIDHANI          +8.9%  13-Aug-26    -5.8%   -2.7%  N/N/Y         60d +2.7%
+ASTRAL           +8.7%  13-Aug-26    +5.0%  -10.7%  Y/Y/N         60d -5.3% Neglected
+SOLARINDS        +8.5%  13-Aug-26    -1.8%   -1.4%  Y/Y/Y         60d +4.0%
+INGERRAND        +7.3%  13-Aug-26    -7.0%   -7.0%  N/N/Y         60d -1.6% Neglected
+RSL              +7.0%  13-Aug-26   +18.6%  +11.8%  Y/Y/-         60d +17.2%
+SARDAEN          +6.9%  13-Aug-26    -3.0%  -14.2%  N/N/N         60d -8.8% Neglected
+LMW              +6.8%  13-Aug-26    +8.0%  +14.3%  Y/Y/Y         60d +19.7%
+GPIL             +6.2%  13-Aug-26   -12.5%  -24.6%  N/N/N         60d -19.2% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

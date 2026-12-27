@@ -1,20 +1,21 @@
 EP DAILY ALERT — 12-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 53% (+37.6 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-JARO            +16.1%  12-Nov-26   -27.0%  -25.9%  N/N/N
-GODREJIND       +11.9%  12-Nov-26   -17.5%  -23.3%  Y/N/N
-DCXINDIA        +10.8%  12-Nov-26   -15.0%  -14.9%  Y/N/N
-HINDOILEXP      +10.2%  12-Nov-26    -6.4%   +7.9%  Y/Y/Y
-ABREL           +10.2%  12-Nov-26   -16.9%  -22.5%  Y/N/N
-KMEW             +9.9%  12-Nov-26   -82.5%  -76.6%  N/N/N         Results 06-Nov-26 (3d ago)
-AVANTIFEED       +8.3%  12-Nov-26   -11.7%  -18.4%  Y/N/N
-RANEHOLDIN       +7.7%  12-Nov-26    -7.4%  -13.5%  Y/N/N
-GRANULES         +5.2%  12-Nov-26   -13.2%   -7.3%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+JARO            +16.1%  12-Nov-26   -27.0%  -25.9%  N/N/N         60d -25.4% Beaten down
+GODREJIND       +11.9%  12-Nov-26   -17.5%  -23.3%  Y/N/N         60d -22.8% Beaten down
+DCXINDIA        +10.8%  12-Nov-26   -15.0%  -14.9%  Y/N/N         60d -14.4%
+HINDOILEXP      +10.2%  12-Nov-26    -6.4%   +7.9%  Y/Y/Y         60d +8.4% Neglected
+ABREL           +10.2%  12-Nov-26   -16.9%  -22.5%  Y/N/N         60d -22.0% Beaten down
+KMEW             +9.9%  12-Nov-26   -82.5%  -76.6%  N/N/N         60d -76.0% Beaten down  Results 06-Nov-26 (3d ago)
+AVANTIFEED       +8.3%  12-Nov-26   -11.7%  -18.4%  Y/N/N         60d -17.8% Beaten down
+RANEHOLDIN       +7.7%  12-Nov-26    -7.4%  -13.5%  Y/N/N         60d -13.0% Neglected
+GRANULES         +5.2%  12-Nov-26   -13.2%   -7.3%  N/N/N         60d -6.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,20 +1,21 @@
 EP DAILY ALERT — 24-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 49% (-10.2 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MARATHON        +20.0%  24-Aug-26   -14.8%  -30.7%  N/N/N
-RATNAMANI       +14.6%  24-Aug-26   -13.4%  -11.4%  Y/N/N
-MAXESTATES      +11.0%  24-Aug-26    +9.3%   +6.7%  Y/Y/Y
-VMM              +9.7%  24-Aug-26   -13.7%  -17.3%  N/N/N
-TVSSCS           +9.5%  24-Aug-26   -15.1%   -2.0%  N/N/-
-OPTIEMUS         +8.4%  24-Aug-26    -0.9%  +28.2%  N/N/Y
-KRBL             +7.6%  24-Aug-26   +10.4%  +10.5%  Y/Y/Y
-YATHARTH         +6.1%  24-Aug-26    +2.3%   +2.7%  Y/Y/Y
-GUJALKALI        +5.7%  24-Aug-26   +15.5%   -2.9%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MARATHON        +20.0%  24-Aug-26   -14.8%  -30.7%  N/N/N         60d -28.2% Beaten down
+RATNAMANI       +14.6%  24-Aug-26   -13.4%  -11.4%  Y/N/N         60d -9.0%
+MAXESTATES      +11.0%  24-Aug-26    +9.3%   +6.7%  Y/Y/Y         60d +9.1%
+VMM              +9.7%  24-Aug-26   -13.7%  -17.3%  N/N/N         60d -14.8% Neglected
+TVSSCS           +9.5%  24-Aug-26   -15.1%   -2.0%  N/N/-         60d +0.4%
+OPTIEMUS         +8.4%  24-Aug-26    -0.9%  +28.2%  N/N/Y         60d +30.7%
+KRBL             +7.6%  24-Aug-26   +10.4%  +10.5%  Y/Y/Y         60d +13.0%
+YATHARTH         +6.1%  24-Aug-26    +2.3%   +2.7%  Y/Y/Y         60d +5.2%
+GUJALKALI        +5.7%  24-Aug-26   +15.5%   -2.9%  Y/Y/Y         60d -0.5%
 
 PERSISTENT EP
 ------------------------------------------------------------

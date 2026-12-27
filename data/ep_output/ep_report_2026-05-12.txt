@@ -1,13 +1,14 @@
 EP DAILY ALERT — 12-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 70% (-8.1 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BUTTERFLY       +14.2%  12-May-26   -11.4%   +1.7%  Y/Y/-
-OIL              +7.7%  12-May-26   -12.2%   -5.6%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BUTTERFLY       +14.2%  12-May-26   -11.4%   +1.7%  Y/Y/-         60d -1.0%
+OIL              +7.7%  12-May-26   -12.2%   -5.6%  N/N/-         60d -8.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

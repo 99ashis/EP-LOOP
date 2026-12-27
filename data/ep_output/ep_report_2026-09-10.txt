@@ -1,13 +1,14 @@
 EP DAILY ALERT — 10-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 40% (-9.3 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-INDOCO          +10.0%  10-Sep-26    +4.4%   -0.6%  N/N/Y
-KSL              +6.3%  10-Sep-26    +3.9%  +12.3%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+INDOCO          +10.0%  10-Sep-26    +4.4%   -0.6%  N/N/Y         60d -0.8%
+KSL              +6.3%  10-Sep-26    +3.9%  +12.3%  Y/Y/Y         60d +12.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

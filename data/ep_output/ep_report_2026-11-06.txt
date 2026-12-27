@@ -1,18 +1,19 @@
 EP DAILY ALERT — 06-Nov-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 above 50-DMA, breadth 37% (+27.4 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Uptrend, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MMFL            +19.9%  06-Nov-26   -14.9%  -18.1%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MMFL            +19.9%  06-Nov-26   -14.9%  -18.1%  Y/N/N         60d -20.3% Beaten down
 SYMBIOTEC       +19.0%  06-Nov-26   +11.6%       -  Y/-/-
-IVALUE          +13.7%  06-Nov-26   -15.6%  -28.1%  N/N/N
-SAILIFE         +11.9%  06-Nov-26    -2.3%  +14.0%  Y/Y/Y
-TTKPRESTIG      +10.5%  06-Nov-26    +4.7%   -6.8%  Y/Y/N
-BOMDYEING        +7.2%  06-Nov-26   -13.1%  -16.7%  Y/N/N
-GLENMARK         +4.4%  06-Nov-26    -1.1%  +12.4%  Y/Y/Y
+IVALUE          +13.7%  06-Nov-26   -15.6%  -28.1%  N/N/N         60d -30.3% Beaten down
+SAILIFE         +11.9%  06-Nov-26    -2.3%  +14.0%  Y/Y/Y         60d +11.8%
+TTKPRESTIG      +10.5%  06-Nov-26    +4.7%   -6.8%  Y/Y/N         60d -9.0% Neglected
+BOMDYEING        +7.2%  06-Nov-26   -13.1%  -16.7%  Y/N/N         60d -18.9% Beaten down
+GLENMARK         +4.4%  06-Nov-26    -1.1%  +12.4%  Y/Y/Y         60d +10.2% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

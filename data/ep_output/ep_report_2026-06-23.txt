@@ -1,18 +1,19 @@
 EP DAILY ALERT — 23-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 61% (+7.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ORIENTHOT       +17.5%  23-Jun-26   +10.7%  +22.0%  Y/Y/Y
-STERTOOLS       +12.3%  23-Jun-26    -7.1%  +28.9%  Y/Y/Y
-PACEDIGITK      +12.1%  23-Jun-26    -3.5%   +2.8%  N/Y/Y
-GARUDA          +11.1%  23-Jun-26   -14.9%   -2.0%  Y/N/N
-POKARNA          +7.0%  23-Jun-26   +14.5%  +13.9%  Y/Y/Y
-GENUSPOWER       +7.0%  23-Jun-26    -1.8%  +26.1%  Y/Y/-
-COSMOFIRST       +5.5%  23-Jun-26    -5.7%  +14.9%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ORIENTHOT       +17.5%  23-Jun-26   +10.7%  +22.0%  Y/Y/Y         60d +31.1%
+STERTOOLS       +12.3%  23-Jun-26    -7.1%  +28.9%  Y/Y/Y         60d +37.9%
+PACEDIGITK      +12.1%  23-Jun-26    -3.5%   +2.8%  N/Y/Y         60d +11.8%
+GARUDA          +11.1%  23-Jun-26   -14.9%   -2.0%  Y/N/N         60d +7.0%
+POKARNA          +7.0%  23-Jun-26   +14.5%  +13.9%  Y/Y/Y         60d +23.0%
+GENUSPOWER       +7.0%  23-Jun-26    -1.8%  +26.1%  Y/Y/-         60d +35.1%
+COSMOFIRST       +5.5%  23-Jun-26    -5.7%  +14.9%  Y/Y/Y         60d +24.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

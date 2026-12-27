@@ -1,19 +1,20 @@
 EP DAILY ALERT — 15-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 44% (-3.3 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-GALAPREC        +16.1%  15-Dec-26    +4.6%  +12.9%  Y/Y/Y
-RAYMONDLSL      +11.7%  15-Dec-26    -3.9%  -28.6%  N/N/N
-LOKESHMACH      +10.2%  15-Dec-26   -26.1%   -7.4%  N/N/-
-HLEGLAS         +10.0%  15-Dec-26    -8.5%   +1.4%  Y/Y/Y
-GOLDIAM          +9.1%  15-Dec-26   -16.3%  -21.2%  N/N/N
-CMPDI            +8.3%  15-Dec-26    -9.0%  -13.4%  Y/N/N
-HGINFRA          +4.6%  15-Dec-26   -16.5%  -30.7%  N/N/N
-LTFOODS          +4.1%  15-Dec-26    -1.6%   -9.3%  N/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+GALAPREC        +16.1%  15-Dec-26    +4.6%  +12.9%  Y/Y/Y         60d +20.6%
+RAYMONDLSL      +11.7%  15-Dec-26    -3.9%  -28.6%  N/N/N         60d -20.8% Beaten down
+LOKESHMACH      +10.2%  15-Dec-26   -26.1%   -7.4%  N/N/-         60d +0.4%
+HLEGLAS         +10.0%  15-Dec-26    -8.5%   +1.4%  Y/Y/Y         60d +9.2%
+GOLDIAM          +9.1%  15-Dec-26   -16.3%  -21.2%  N/N/N         60d -13.5%
+CMPDI            +8.3%  15-Dec-26    -9.0%  -13.4%  Y/N/N         60d -5.7%
+HGINFRA          +4.6%  15-Dec-26   -16.5%  -30.7%  N/N/N         60d -22.9% Beaten down
+LTFOODS          +4.1%  15-Dec-26    -1.6%   -9.3%  N/Y/N         60d -1.5% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

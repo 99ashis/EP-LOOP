@@ -1,22 +1,23 @@
 EP DAILY ALERT — 05-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 79% (+1.9 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-OMAXAUTO        +20.0%  05-May-26   +57.5%  +34.6%  Y/Y/-
-ADSL            +16.1%  05-May-26   +13.9%   -5.8%  Y/Y/-
-CREDITACC       +15.4%  05-May-26    +6.0%   +0.6%  Y/Y/-
-GARUDA          +12.4%  05-May-26    +6.5%  +14.0%  Y/Y/-
-SPANDANA        +11.1%  05-May-26    +8.0%   -3.6%  Y/Y/-
-STANLEY         +10.5%  05-May-26    +4.0%   -8.4%  Y/Y/-
-CAMS             +9.1%  05-May-26    +8.1%   +6.2%  Y/Y/-
-IFBAGRO          +8.0%  05-May-26   +45.9%  -19.2%  Y/Y/-
-SUMICHEM         +6.2%  05-May-26   +10.2%  +10.7%  Y/Y/-
-GOODLUCK         +5.7%  05-May-26   +20.7%  +17.3%  Y/Y/-
-GABRIEL          +5.2%  05-May-26   +17.6%  +11.3%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+OMAXAUTO        +20.0%  05-May-26   +57.5%  +34.6%  Y/Y/-         60d +33.6%
+ADSL            +16.1%  05-May-26   +13.9%   -5.8%  Y/Y/-         60d -6.9%
+CREDITACC       +15.4%  05-May-26    +6.0%   +0.6%  Y/Y/-         60d -0.5%
+GARUDA          +12.4%  05-May-26    +6.5%  +14.0%  Y/Y/-         60d +12.9%
+SPANDANA        +11.1%  05-May-26    +8.0%   -3.6%  Y/Y/-         60d -4.7%
+STANLEY         +10.5%  05-May-26    +4.0%   -8.4%  Y/Y/-         60d -9.5%
+CAMS             +9.1%  05-May-26    +8.1%   +6.2%  Y/Y/-         60d +5.2%
+IFBAGRO          +8.0%  05-May-26   +45.9%  -19.2%  Y/Y/-         60d -20.3% Beaten down
+SUMICHEM         +6.2%  05-May-26   +10.2%  +10.7%  Y/Y/-         60d +9.6%
+GOODLUCK         +5.7%  05-May-26   +20.7%  +17.3%  Y/Y/-         60d +16.2%
+GABRIEL          +5.2%  05-May-26   +17.6%  +11.3%  Y/Y/-         60d +10.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

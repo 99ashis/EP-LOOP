@@ -1,26 +1,27 @@
 EP DAILY ALERT — 21-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 69% (-19.4 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-GENESYS         +20.0%  21-May-26   -21.4%  -33.8%  N/N/-
-EXICOM          +20.0%  21-May-26   +21.8%  +18.3%  N/Y/-
-PROTEAN         +20.0%  21-May-26    +3.0%   -8.9%  Y/Y/-
-CENTENKA        +19.9%  21-May-26    +5.5%   +4.0%  Y/Y/-
-GOCOLORS        +18.5%  21-May-26   -13.1%  -21.3%  N/N/-
-INDOBORAX       +18.0%  21-May-26    +1.9%  +16.1%  Y/Y/-
-WEWORK          +17.9%  21-May-26    +4.6%   -8.7%  N/N/-
-HONAUT          +15.8%  21-May-26    +3.3%   +0.3%  N/Y/-
-SANSERA         +14.8%  21-May-26    +9.4%  +18.1%  N/Y/-
-POLYPLEX        +10.7%  21-May-26    +4.9%  +10.9%  N/Y/-
-SANDHAR         +10.5%  21-May-26    +6.9%  +11.6%  Y/Y/-
-NUCLEUS          +8.8%  21-May-26   -11.3%   -3.7%  Y/Y/-
-CENTUM           +7.8%  21-May-26    +1.0%  +31.0%  Y/Y/-
-TECHNOE          +7.6%  21-May-26    +6.9%  +15.8%  N/Y/-
-FIRSTCRY         +6.0%  21-May-26    -9.1%   +0.2%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+GENESYS         +20.0%  21-May-26   -21.4%  -33.8%  N/N/-         60d -37.9% Beaten down
+EXICOM          +20.0%  21-May-26   +21.8%  +18.3%  N/Y/-         60d +14.2%
+PROTEAN         +20.0%  21-May-26    +3.0%   -8.9%  Y/Y/-         60d -13.0%
+CENTENKA        +19.9%  21-May-26    +5.5%   +4.0%  Y/Y/-         60d -0.1%
+GOCOLORS        +18.5%  21-May-26   -13.1%  -21.3%  N/N/-         60d -25.4% Beaten down
+INDOBORAX       +18.0%  21-May-26    +1.9%  +16.1%  Y/Y/-         60d +12.1%
+WEWORK          +17.9%  21-May-26    +4.6%   -8.7%  N/N/-         60d -12.7%
+HONAUT          +15.8%  21-May-26    +3.3%   +0.3%  N/Y/-         60d -3.8%
+SANSERA         +14.8%  21-May-26    +9.4%  +18.1%  N/Y/-         60d +14.1%
+POLYPLEX        +10.7%  21-May-26    +4.9%  +10.9%  N/Y/-         60d +6.8%
+SANDHAR         +10.5%  21-May-26    +6.9%  +11.6%  Y/Y/-         60d +7.5%
+NUCLEUS          +8.8%  21-May-26   -11.3%   -3.7%  Y/Y/-         60d -7.8%
+CENTUM           +7.8%  21-May-26    +1.0%  +31.0%  Y/Y/-         60d +26.9%
+TECHNOE          +7.6%  21-May-26    +6.9%  +15.8%  N/Y/-         60d +11.7%
+FIRSTCRY         +6.0%  21-May-26    -9.1%   +0.2%  N/N/-         60d -3.9%
 
 PERSISTENT EP
 ------------------------------------------------------------

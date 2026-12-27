@@ -1,15 +1,16 @@
 EP DAILY ALERT — 19-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 19% (-3.9 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PLATIND         +11.6%  19-Oct-26    -6.9%   -6.9%  N/N/N
-GANESHCP         +8.5%  19-Oct-26    -1.2%   -5.7%  Y/N/N
-UNIONBANK        +5.2%  19-Oct-26    -4.0%   +4.4%  N/N/N
-KARURVYSYA       +4.0%  19-Oct-26    +6.7%   +8.7%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PLATIND         +11.6%  19-Oct-26    -6.9%   -6.9%  N/N/N         60d -10.7% Neglected
+GANESHCP         +8.5%  19-Oct-26    -1.2%   -5.7%  Y/N/N         60d -9.5%
+UNIONBANK        +5.2%  19-Oct-26    -4.0%   +4.4%  N/N/N         60d +0.6% Neglected
+KARURVYSYA       +4.0%  19-Oct-26    +6.7%   +8.7%  Y/Y/Y         60d +4.9% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

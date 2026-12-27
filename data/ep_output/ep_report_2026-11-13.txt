@@ -1,19 +1,20 @@
 EP DAILY ALERT — 13-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 50% (+32.9 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ANUP            +20.0%  13-Nov-26   -19.3%  -23.6%  Y/N/N
-BFUTILITIE      +10.7%  13-Nov-26   -20.1%  -16.8%  Y/N/N
-POWERINDIA      +10.7%  13-Nov-26   -13.0%  -21.2%  Y/N/N
-FIEMIND          +9.8%  13-Nov-26    -6.4%  -18.5%  Y/Y/N
-AMBER            +9.1%  13-Nov-26   -18.5%  -15.2%  N/N/N
-ANURAS           +8.2%  13-Nov-26    -6.1%   -1.8%  Y/Y/N
-ACI              +6.6%  13-Nov-26   -19.0%  -16.4%  N/N/N
-STYLEBAAZA       +5.7%  13-Nov-26    +5.1%  +20.3%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ANUP            +20.0%  13-Nov-26   -19.3%  -23.6%  Y/N/N         60d -22.4% Beaten down
+BFUTILITIE      +10.7%  13-Nov-26   -20.1%  -16.8%  Y/N/N         60d -15.6% Beaten down
+POWERINDIA      +10.7%  13-Nov-26   -13.0%  -21.2%  Y/N/N         60d -20.0% Beaten down
+FIEMIND          +9.8%  13-Nov-26    -6.4%  -18.5%  Y/Y/N         60d -17.3% Beaten down
+AMBER            +9.1%  13-Nov-26   -18.5%  -15.2%  N/N/N         60d -14.0% Neglected
+ANURAS           +8.2%  13-Nov-26    -6.1%   -1.8%  Y/Y/N         60d -0.6% Neglected
+ACI              +6.6%  13-Nov-26   -19.0%  -16.4%  N/N/N         60d -15.2% Beaten down
+STYLEBAAZA       +5.7%  13-Nov-26    +5.1%  +20.3%  Y/Y/-         60d +21.4%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,12 +1,13 @@
 EP DAILY ALERT — 08-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 47% (-13.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DPABHUSHAN      +12.2%  08-Jul-26    -4.0%  -17.4%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DPABHUSHAN      +12.2%  08-Jul-26    -4.0%  -17.4%  Y/N/N         60d -11.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

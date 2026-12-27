@@ -1,17 +1,18 @@
 EP DAILY ALERT — 03-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 60% (-8.2 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SOTL            +17.6%  03-Jun-26   +21.5%  +18.2%  Y/Y/Y
-SERVOTECH       +11.2%  03-Jun-26   +19.2%  +36.3%  Y/Y/Y
-RHIM             +9.5%  03-Jun-26   -12.7%  -17.9%  N/N/N
-BORORENEW        +8.6%  03-Jun-26    +2.3%  +12.8%  N/Y/Y
-SKFINDUS         +7.0%  03-Jun-26    -6.4%  -12.4%  Y/N/N
-TEJASNET         +6.0%  03-Jun-26   +28.1%  +26.1%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SOTL            +17.6%  03-Jun-26   +21.5%  +18.2%  Y/Y/Y         60d +15.5%
+SERVOTECH       +11.2%  03-Jun-26   +19.2%  +36.3%  Y/Y/Y         60d +33.5%
+RHIM             +9.5%  03-Jun-26   -12.7%  -17.9%  N/N/N         60d -20.7% Beaten down
+BORORENEW        +8.6%  03-Jun-26    +2.3%  +12.8%  N/Y/Y         60d +10.0%
+SKFINDUS         +7.0%  03-Jun-26    -6.4%  -12.4%  Y/N/N         60d -15.2% Beaten down
+TEJASNET         +6.0%  03-Jun-26   +28.1%  +26.1%  Y/Y/Y         60d +23.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

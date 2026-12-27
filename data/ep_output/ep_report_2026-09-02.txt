@@ -1,16 +1,17 @@
 EP DAILY ALERT — 02-Sep-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 40% (-8.9 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ANTELOPUS       +20.0%  02-Sep-26    -8.7%  -17.1%  N/N/Y
-XPROINDIA       +13.2%  02-Sep-26   -17.8%   -7.8%  Y/N/N
-INDOCO          +12.3%  02-Sep-26    -0.8%  +16.9%  Y/Y/Y
-SAILIFE          +4.5%  02-Sep-26   +17.9%  +21.8%  Y/Y/Y
-COALINDIA        +4.0%  02-Sep-26    -6.8%  -18.9%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ANTELOPUS       +20.0%  02-Sep-26    -8.7%  -17.1%  N/N/Y         60d -11.8%
+XPROINDIA       +13.2%  02-Sep-26   -17.8%   -7.8%  Y/N/N         60d -2.5%
+INDOCO          +12.3%  02-Sep-26    -0.8%  +16.9%  Y/Y/Y         60d +22.2%
+SAILIFE          +4.5%  02-Sep-26   +17.9%  +21.8%  Y/Y/Y         60d +27.1%
+COALINDIA        +4.0%  02-Sep-26    -6.8%  -18.9%  N/N/N         60d -13.6% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,18 +1,19 @@
 EP DAILY ALERT — 17-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 62% (+2.4 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BLUSPRING       +19.1%  17-Jun-26   +40.8%  +92.8%  Y/Y/Y
-AMAGI           +14.6%  17-Jun-26    +0.5%  +13.3%  Y/Y/-
-CHEMPLASTS      +10.5%  17-Jun-26   -11.4%  -29.4%  N/N/N
-RATNAVEER        +9.7%  17-Jun-26    -6.7%  +11.9%  N/Y/Y
-ANUP             +8.5%  17-Jun-26    -6.2%  +23.6%  Y/N/Y
-TRENT            +7.1%  17-Jun-26   -31.1%  -26.4%  N/N/N
-GNFC             +4.3%  17-Jun-26   +11.8%  +21.4%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BLUSPRING       +19.1%  17-Jun-26   +40.8%  +92.8%  Y/Y/Y         60d +99.8% Extended
+AMAGI           +14.6%  17-Jun-26    +0.5%  +13.3%  Y/Y/-         60d +20.3%
+CHEMPLASTS      +10.5%  17-Jun-26   -11.4%  -29.4%  N/N/N         60d -22.4% Beaten down
+RATNAVEER        +9.7%  17-Jun-26    -6.7%  +11.9%  N/Y/Y         60d +18.9%
+ANUP             +8.5%  17-Jun-26    -6.2%  +23.6%  Y/N/Y         60d +30.6%
+TRENT            +7.1%  17-Jun-26   -31.1%  -26.4%  N/N/N         60d -19.4% Beaten down
+GNFC             +4.3%  17-Jun-26   +11.8%  +21.4%  Y/Y/Y         60d +28.3%
 
 PERSISTENT EP
 ------------------------------------------------------------

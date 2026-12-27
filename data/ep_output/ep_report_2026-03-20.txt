@@ -1,11 +1,12 @@
 EP DAILY ALERT — 20-Mar-26
 ============================================================
 Market: Falling market (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 15%)
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 FIRSTCRY        +19.4%  20-Mar-26   -12.9%       -  N/N/-
 KIOCL           +14.4%  20-Mar-26    -5.5%       -  N/N/-
 RIIL            +12.3%  20-Mar-26    -4.7%       -  N/N/-

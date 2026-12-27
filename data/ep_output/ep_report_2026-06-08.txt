@@ -1,17 +1,18 @@
 EP DAILY ALERT — 08-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 47% (-24.2 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-OCCLLTD         +16.2%  08-Jun-26   +14.2%  +41.4%  Y/Y/Y
-THOMASCOOK      +11.7%  08-Jun-26   -10.0%   +0.6%  Y/N/N
-NRBBEARING      +11.1%  08-Jun-26   +34.6%  +47.4%  Y/Y/Y
-JAYBARMARU      +10.0%  08-Jun-26   +35.5%  +33.2%  Y/Y/Y
-CCL              +8.7%  08-Jun-26    -1.5%   +5.9%  N/N/Y
-GULPOLY          +5.8%  08-Jun-26   +14.6%  +34.6%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+OCCLLTD         +16.2%  08-Jun-26   +14.2%  +41.4%  Y/Y/Y         60d +40.3% Extended
+THOMASCOOK      +11.7%  08-Jun-26   -10.0%   +0.6%  Y/N/N         60d -0.4%
+NRBBEARING      +11.1%  08-Jun-26   +34.6%  +47.4%  Y/Y/Y         60d +46.4% Extended
+JAYBARMARU      +10.0%  08-Jun-26   +35.5%  +33.2%  Y/Y/Y         60d +32.2%
+CCL              +8.7%  08-Jun-26    -1.5%   +5.9%  N/N/Y         60d +4.9%
+GULPOLY          +5.8%  08-Jun-26   +14.6%  +34.6%  Y/Y/Y         60d +33.5%
 
 PERSISTENT EP
 ------------------------------------------------------------

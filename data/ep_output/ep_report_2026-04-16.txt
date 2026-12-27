@@ -1,20 +1,21 @@
 EP DAILY ALERT — 16-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 75% (+64.6 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ORISSAMINE      +14.6%  16-Apr-26    -5.9%  -18.5%  Y/N/-
-SCI             +14.1%  16-Apr-26    -1.1%  +21.4%  Y/Y/-
-ASHAPURMIN      +13.4%  16-Apr-26    +2.5%  -34.6%  Y/N/-
-SGFIN           +11.5%  16-Apr-26   +21.1%  +17.0%  Y/Y/-
-FSL             +10.8%  16-Apr-26    +4.2%  -25.4%  Y/N/-
-SONATSOFTW      +10.0%  16-Apr-26    -3.5%  -23.2%  Y/N/-
-IMFA             +9.5%  16-Apr-26   +14.9%  +18.6%  Y/Y/-
-SYRMA            +8.2%  16-Apr-26   +10.8%  +31.6%  Y/Y/-
-SUDARSCHEM       +7.7%  16-Apr-26    -4.9%   -7.9%  Y/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ORISSAMINE      +14.6%  16-Apr-26    -5.9%  -18.5%  Y/N/-         60d -22.4% Beaten down
+SCI             +14.1%  16-Apr-26    -1.1%  +21.4%  Y/Y/-         60d +17.5%
+ASHAPURMIN      +13.4%  16-Apr-26    +2.5%  -34.6%  Y/N/-         60d -38.5% Beaten down
+SGFIN           +11.5%  16-Apr-26   +21.1%  +17.0%  Y/Y/-         60d +13.1%
+FSL             +10.8%  16-Apr-26    +4.2%  -25.4%  Y/N/-         60d -29.2% Beaten down
+SONATSOFTW      +10.0%  16-Apr-26    -3.5%  -23.2%  Y/N/-         60d -27.1% Beaten down
+IMFA             +9.5%  16-Apr-26   +14.9%  +18.6%  Y/Y/-         60d +14.7%
+SYRMA            +8.2%  16-Apr-26   +10.8%  +31.6%  Y/Y/-         60d +27.7%
+SUDARSCHEM       +7.7%  16-Apr-26    -4.9%   -7.9%  Y/N/-         60d -11.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

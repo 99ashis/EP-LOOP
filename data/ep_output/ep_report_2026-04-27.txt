@@ -1,22 +1,23 @@
 EP DAILY ALERT — 27-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 78% (+21.6 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TANLA           +20.0%  27-Apr-26    +9.8%  +10.3%  Y/Y/-
-EPACK           +15.8%  27-Apr-26    -3.0%   -0.5%  N/N/-
-SUPRIYA          +9.6%  27-Apr-26    +8.3%  -12.1%  Y/Y/-
-TMB              +9.0%  27-Apr-26    +5.4%  +14.8%  Y/N/-
-ANANTRAJ         +8.3%  27-Apr-26    -4.6%  -12.1%  N/N/-
-SHYAMMETL        +8.0%  27-Apr-26    +4.2%   +4.0%  Y/N/-
-KRISHANA         +7.6%  27-Apr-26   +31.4%  +32.3%  Y/Y/-
-SUNPHARMA        +7.0%  27-Apr-26   -12.7%   +1.1%  N/N/-
-ROUTE            +6.8%  27-Apr-26    +4.3%  -17.6%  Y/Y/-
-CIEINDIA         +5.8%  27-Apr-26    -0.1%  +13.5%  N/N/-
-VBL              +5.8%  27-Apr-26    +9.7%   +2.6%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TANLA           +20.0%  27-Apr-26    +9.8%  +10.3%  Y/Y/-         60d +8.4%
+EPACK           +15.8%  27-Apr-26    -3.0%   -0.5%  N/N/-         60d -2.4%
+SUPRIYA          +9.6%  27-Apr-26    +8.3%  -12.1%  Y/Y/-         60d -14.0%
+TMB              +9.0%  27-Apr-26    +5.4%  +14.8%  Y/N/-         60d +12.9%
+ANANTRAJ         +8.3%  27-Apr-26    -4.6%  -12.1%  N/N/-         60d -14.0%
+SHYAMMETL        +8.0%  27-Apr-26    +4.2%   +4.0%  Y/N/-         60d +2.1%
+KRISHANA         +7.6%  27-Apr-26   +31.4%  +32.3%  Y/Y/-         60d +30.4%
+SUNPHARMA        +7.0%  27-Apr-26   -12.7%   +1.1%  N/N/-         60d -0.8%
+ROUTE            +6.8%  27-Apr-26    +4.3%  -17.6%  Y/Y/-         60d -19.5% Beaten down
+CIEINDIA         +5.8%  27-Apr-26    -0.1%  +13.5%  N/N/-         60d +11.6%
+VBL              +5.8%  27-Apr-26    +9.7%   +2.6%  Y/Y/-         60d +0.7%
 
 PERSISTENT EP
 ------------------------------------------------------------

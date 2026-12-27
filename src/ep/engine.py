@@ -37,7 +37,7 @@ import pandas as pd
 
 from src import config
 from src.data.price_store import Panel
-from src.ep.features import Features, tag_values
+from src.ep.features import Features, base_label, tag_values
 
 logger = logging.getLogger(__name__)
 
@@ -50,7 +50,7 @@ TAG_KEYS = (
 ANCHOR_COLUMNS = [
     "SYMBOL", "NEW_EP_DATE", "NEW_EP_CLOSE", "PRE_ANCHOR_CLOSE",
     "PERSISTENT_COUNT", "SUSTAINED_COUNT", "LAST_PERSISTENT_DATE", "CLOCK_START_DATE",
-    "NEP_RESULT_DATE", "NEP_RESULT_OFFSET",
+    "NEP_RESULT_DATE", "NEP_RESULT_OFFSET", "NEP_PRIOR_60D_RET", "NEP_BASE_LABEL",
 ] + [f"NEP_{k}" for k in TAG_KEYS]
 
 OUTPUT_COLUMNS = [
@@ -58,12 +58,13 @@ OUTPUT_COLUMNS = [
     "VOLUME_MULTIPLE", "CLOSE_STRENGTH", "STRONG_PIVOT",
     "NEW_EP_DATE", "NEW_EP_CLOSE", "PRE_ANCHOR_CLOSE",
     "PERSISTENT_COUNT", "SUSTAINED_COUNT", "SESSIONS_SINCE_NEW_EP", "PCT_VS_NEW_EP_CLOSE",
-    "RESULT_DATE", "RESULT_OFFSET",
+    "RESULT_DATE", "RESULT_OFFSET", "PRIOR_60D_RET", "RANGE_6M", "BASE_LABEL",
 ] + TAG_KEYS
 
 ACTIVE_COLUMNS = [
     "SYMBOL", "NEW_EP_DATE", "NEW_EP_CLOSE", "CLOSE", "PCT_VS_NEW_EP_CLOSE",
     "PERSISTENT_COUNT", "SUSTAINED_COUNT", "SESSIONS_SINCE_NEW_EP", "SESSIONS_LEFT",
+    "NEP_PRIOR_60D_RET", "NEP_BASE_LABEL",
 ] + [f"NEP_{k}" for k in TAG_KEYS] + [f"NOW_{k}" for k in TAG_KEYS]
 
 RS_LEADER_COLUMNS = [
@@ -229,6 +230,10 @@ def run_day(
         }
         row = base_row(sym, config.STATUS_NEW, anchor)
         full_tags(sym, row)
+        r60, rng = _num(feats.ret60, i - 1, sym), _num(feats.range6m, i - 1, sym)
+        row["PRIOR_60D_RET"], row["RANGE_6M"] = _r(r60), _r(rng)
+        row["BASE_LABEL"] = base_label(r60, rng)
+        anchor["NEP_PRIOR_60D_RET"], anchor["NEP_BASE_LABEL"] = row["PRIOR_60D_RET"], row["BASE_LABEL"]
         for k in TAG_KEYS:
             anchor[f"NEP_{k}"] = row.get(k)
         anchor["NEP_RESULT_DATE"] = row["RESULT_DATE"]
@@ -265,6 +270,7 @@ def _active_snapshot(anchors, panel, feats, i, as_of, session_index) -> pd.DataF
             "PERSISTENT_COUNT": int(a["PERSISTENT_COUNT"]), "SUSTAINED_COUNT": int(a["SUSTAINED_COUNT"]),
             "SESSIONS_SINCE_NEW_EP": session_index.between(a["NEW_EP_DATE"], as_of),
             "SESSIONS_LEFT": config.EXPIRY_SESSIONS - session_index.between(a["CLOCK_START_DATE"], as_of),
+            "NEP_PRIOR_60D_RET": a.get("NEP_PRIOR_60D_RET"), "NEP_BASE_LABEL": a.get("NEP_BASE_LABEL"),
         }
         for k in TAG_KEYS:
             row[f"NEP_{k}"] = a.get(f"NEP_{k}")

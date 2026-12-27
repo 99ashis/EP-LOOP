@@ -1,18 +1,19 @@
 EP DAILY ALERT — 06-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 60% (-3.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 FERMENTA        +15.2%  06-Jul-26    +8.8%       -  Y/Y/-
-SPECTRUM        +11.1%  06-Jul-26   +26.5%  +25.6%  Y/Y/Y
-MUNJALAU        +11.1%  06-Jul-26   +10.0%  +26.7%  Y/Y/Y
-SWANCORP         +7.3%  06-Jul-26    -6.3%  -10.8%  N/N/N
-PSPPROJECT       +7.1%  06-Jul-26   +30.5%  +52.0%  Y/Y/Y
-TEXRAIL          +6.9%  06-Jul-26    +1.2%  +15.5%  Y/Y/Y
-BRIGADE          +4.6%  06-Jul-26   -27.6%  -35.6%  N/N/N
+SPECTRUM        +11.1%  06-Jul-26   +26.5%  +25.6%  Y/Y/Y         60d +35.5%
+MUNJALAU        +11.1%  06-Jul-26   +10.0%  +26.7%  Y/Y/Y         60d +36.6%
+SWANCORP         +7.3%  06-Jul-26    -6.3%  -10.8%  N/N/N         60d -0.9%
+PSPPROJECT       +7.1%  06-Jul-26   +30.5%  +52.0%  Y/Y/Y         60d +62.0% Extended
+TEXRAIL          +6.9%  06-Jul-26    +1.2%  +15.5%  Y/Y/Y         60d +25.5%
+BRIGADE          +4.6%  06-Jul-26   -27.6%  -35.6%  N/N/N         60d -25.6% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,19 +1,20 @@
 EP DAILY ALERT — 07-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 46% (+3.7 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-REGAAL          +11.3%  07-Dec-26    -0.9%   +3.8%  Y/Y/-
-NACLIND         +11.1%  07-Dec-26   -15.7%  -35.0%  N/N/N
-RACLGEAR        +11.0%  07-Dec-26   +15.3%   +9.0%  Y/Y/Y
-KAPSTON         +10.1%  07-Dec-26    +9.2%   +4.9%  Y/Y/Y
-MANAKCOAT        +9.1%  07-Dec-26   +11.0%  +25.5%  N/Y/Y
-CORONA           +8.9%  07-Dec-26    +6.8%   +9.1%  Y/Y/Y
-KPITTECH         +7.1%  07-Dec-26   -16.3%  -14.6%  N/N/N
-ORCHPHARMA       +6.0%  07-Dec-26   +12.2%  +10.2%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+REGAAL          +11.3%  07-Dec-26    -0.9%   +3.8%  Y/Y/-         60d +7.3%
+NACLIND         +11.1%  07-Dec-26   -15.7%  -35.0%  N/N/N         60d -31.5% Beaten down
+RACLGEAR        +11.0%  07-Dec-26   +15.3%   +9.0%  Y/Y/Y         60d +12.5%
+KAPSTON         +10.1%  07-Dec-26    +9.2%   +4.9%  Y/Y/Y         60d +8.4%
+MANAKCOAT        +9.1%  07-Dec-26   +11.0%  +25.5%  N/Y/Y         60d +29.0%
+CORONA           +8.9%  07-Dec-26    +6.8%   +9.1%  Y/Y/Y         60d +12.6%
+KPITTECH         +7.1%  07-Dec-26   -16.3%  -14.6%  N/N/N         60d -11.1%
+ORCHPHARMA       +6.0%  07-Dec-26   +12.2%  +10.2%  Y/Y/Y         60d +13.7% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

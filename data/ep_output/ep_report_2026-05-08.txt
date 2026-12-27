@@ -1,24 +1,25 @@
 EP DAILY ALERT — 08-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 87% (+9.5 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-QUICKHEAL       +19.6%  08-May-26   +15.2%   -3.9%  Y/Y/-
-SURYODAY        +11.5%  08-May-26   +17.2%  +21.4%  Y/Y/-
-NUVAMA          +10.7%  08-May-26   +18.7%   +7.3%  Y/Y/-
-AVALON          +10.5%  08-May-26   +25.4%  +23.2%  Y/Y/-
-METROPOLIS       +8.7%  08-May-26   -81.6%  -72.0%  Y/N/-
-SGMART           +8.2%  08-May-26   +17.6%  +49.8%  Y/Y/-
-MRPL             +8.1%  08-May-26   -25.3%  -13.7%  N/N/-
-CERA             +6.0%  08-May-26    +5.3%   +6.6%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+QUICKHEAL       +19.6%  08-May-26   +15.2%   -3.9%  Y/Y/-         60d -5.2%
+SURYODAY        +11.5%  08-May-26   +17.2%  +21.4%  Y/Y/-         60d +20.1%
+NUVAMA          +10.7%  08-May-26   +18.7%   +7.3%  Y/Y/-         60d +5.9%
+AVALON          +10.5%  08-May-26   +25.4%  +23.2%  Y/Y/-         60d +21.9%
+METROPOLIS       +8.7%  08-May-26   -81.6%  -72.0%  Y/N/-         60d -73.3% Beaten down
+SGMART           +8.2%  08-May-26   +17.6%  +49.8%  Y/Y/-         60d +48.4% Extended
+MRPL             +8.1%  08-May-26   -25.3%  -13.7%  N/N/-         60d -15.1% Beaten down
+CERA             +6.0%  08-May-26    +5.3%   +6.6%  Y/Y/-         60d +5.2%
 ARIS             +6.0%  08-May-26   +32.7%       -  Y/Y/-
-VIJAYA           +5.9%  08-May-26   +21.6%  +24.6%  Y/Y/-
-BERGEPAINT       +5.6%  08-May-26    +9.9%   +3.1%  Y/Y/-
-HEMIPROP         +4.8%  08-May-26    -1.1%  +10.6%  Y/Y/-
-TITAN            +4.7%  08-May-26    -2.7%   +5.3%  N/Y/-
+VIJAYA           +5.9%  08-May-26   +21.6%  +24.6%  Y/Y/-         60d +23.3%
+BERGEPAINT       +5.6%  08-May-26    +9.9%   +3.1%  Y/Y/-         60d +1.7%
+HEMIPROP         +4.8%  08-May-26    -1.1%  +10.6%  Y/Y/-         60d +9.3%
+TITAN            +4.7%  08-May-26    -2.7%   +5.3%  N/Y/-         60d +4.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,16 +1,17 @@
 EP DAILY ALERT — 17-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 42% (-2.5 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-AWHCL           +20.0%  17-Dec-26    -4.9%  -26.5%  N/N/N
-UNICHEMLAB      +20.0%  17-Dec-26   -15.6%  -19.6%  N/N/N
-ORIENTELEC      +14.7%  17-Dec-26   -14.5%   -5.0%  N/N/N
-SPAL            +13.7%  17-Dec-26   -82.7%  -84.7%  N/N/N
-BLS             +12.9%  17-Dec-26    +5.1%   +3.1%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+AWHCL           +20.0%  17-Dec-26    -4.9%  -26.5%  N/N/N         60d -20.5% Beaten down
+UNICHEMLAB      +20.0%  17-Dec-26   -15.6%  -19.6%  N/N/N         60d -13.6%
+ORIENTELEC      +14.7%  17-Dec-26   -14.5%   -5.0%  N/N/N         60d +0.9% Neglected
+SPAL            +13.7%  17-Dec-26   -82.7%  -84.7%  N/N/N         60d -78.7% Beaten down
+BLS             +12.9%  17-Dec-26    +5.1%   +3.1%  Y/Y/Y         60d +9.1% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

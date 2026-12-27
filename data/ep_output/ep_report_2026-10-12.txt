@@ -1,17 +1,18 @@
 EP DAILY ALERT — 12-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 22% (-13.5 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SHRINGARMS      +20.0%  12-Oct-26    +7.3%   +4.4%  Y/Y/Y
-GALLANTT        +18.2%  12-Oct-26    -6.5%  -20.9%  N/N/N
-AEROENTER       +10.8%  12-Oct-26    -7.0%   +8.3%  N/N/N
-TATACHEM         +8.0%  12-Oct-26    -0.3%   -9.6%  N/N/N
-TIPSMUSIC        +7.2%  12-Oct-26    +5.0%   +1.6%  N/N/N         Results 15-Oct-26 (in 3d)
-SYNGENE          +7.1%  12-Oct-26    -8.3%  -11.4%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SHRINGARMS      +20.0%  12-Oct-26    +7.3%   +4.4%  Y/Y/Y         60d -1.6% Neglected
+GALLANTT        +18.2%  12-Oct-26    -6.5%  -20.9%  N/N/N         60d -26.9% Beaten down
+AEROENTER       +10.8%  12-Oct-26    -7.0%   +8.3%  N/N/N         60d +2.3%
+TATACHEM         +8.0%  12-Oct-26    -0.3%   -9.6%  N/N/N         60d -15.6% Beaten down
+TIPSMUSIC        +7.2%  12-Oct-26    +5.0%   +1.6%  N/N/N         60d -4.4% Neglected  Results 15-Oct-26 (in 3d)
+SYNGENE          +7.1%  12-Oct-26    -8.3%  -11.4%  N/N/N         60d -17.4% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

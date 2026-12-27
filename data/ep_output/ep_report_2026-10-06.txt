@@ -1,19 +1,20 @@
 EP DAILY ALERT — 06-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 26% (-9.3 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TAALTECH        +17.6%  06-Oct-26   -71.4%  -71.0%  N/N/N
-TRENT           +12.6%  06-Oct-26    -6.6%   -6.3%  N/N/N
-DMCC            +11.5%  06-Oct-26   +17.6%  +23.9%  Y/Y/Y
-CELLO            +8.6%  06-Oct-26    +0.1%   -0.3%  Y/N/N
-PGEL             +8.2%  06-Oct-26   -12.4%  -11.6%  N/N/N
-DHAMPURSUG       +6.8%  06-Oct-26    -0.2%  +29.5%  Y/Y/Y
-POLICYBZR        +6.0%  06-Oct-26   -38.6%  -33.1%  N/N/N
-SATIN            +5.6%  06-Oct-26    +1.9%  -10.4%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TAALTECH        +17.6%  06-Oct-26   -71.4%  -71.0%  N/N/N         60d -75.8% Beaten down
+TRENT           +12.6%  06-Oct-26    -6.6%   -6.3%  N/N/N         60d -11.2%
+DMCC            +11.5%  06-Oct-26   +17.6%  +23.9%  Y/Y/Y         60d +19.1%
+CELLO            +8.6%  06-Oct-26    +0.1%   -0.3%  Y/N/N         60d -5.2% Neglected
+PGEL             +8.2%  06-Oct-26   -12.4%  -11.6%  N/N/N         60d -16.4% Beaten down
+DHAMPURSUG       +6.8%  06-Oct-26    -0.2%  +29.5%  Y/Y/Y         60d +24.7%
+POLICYBZR        +6.0%  06-Oct-26   -38.6%  -33.1%  N/N/N         60d -37.9% Beaten down
+SATIN            +5.6%  06-Oct-26    +1.9%  -10.4%  N/N/N         60d -15.2% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

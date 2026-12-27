@@ -1,17 +1,18 @@
 EP DAILY ALERT — 25-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 57% (+18.9 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SAKSOFT         +15.1%  25-Jun-26    -4.9%   +9.0%  N/N/N
-RAMCOIND        +12.7%  25-Jun-26    +4.1%  +10.2%  Y/Y/Y
-PIXTRANS        +11.4%  25-Jun-26    +2.0%   +1.7%  Y/Y/Y
-REPCOHOME        +7.4%  25-Jun-26    -4.1%   -0.9%  Y/N/Y
-FUSION           +6.5%  25-Jun-26   -14.5%  +14.0%  Y/N/Y
-INDIGO           +4.7%  25-Jun-26   +20.2%  +15.7%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SAKSOFT         +15.1%  25-Jun-26    -4.9%   +9.0%  N/N/N         60d +18.8%
+RAMCOIND        +12.7%  25-Jun-26    +4.1%  +10.2%  Y/Y/Y         60d +20.0%
+PIXTRANS        +11.4%  25-Jun-26    +2.0%   +1.7%  Y/Y/Y         60d +11.4% Neglected
+REPCOHOME        +7.4%  25-Jun-26    -4.1%   -0.9%  Y/N/Y         60d +8.8% Neglected
+FUSION           +6.5%  25-Jun-26   -14.5%  +14.0%  Y/N/Y         60d +23.8%
+INDIGO           +4.7%  25-Jun-26   +20.2%  +15.7%  Y/Y/Y         60d +25.4%
 
 PERSISTENT EP
 ------------------------------------------------------------

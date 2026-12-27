@@ -1,17 +1,18 @@
 EP DAILY ALERT — 19-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 68% (-10.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DREDGECORP      +16.1%  19-May-26    -2.9%   -6.8%  N/N/-
-STALLION        +15.8%  19-May-26   +26.5%   -9.8%  N/Y/-
-RISHABH         +13.6%  19-May-26   +16.3%  +10.3%  N/Y/-
-KIRLOSIND       +12.7%  19-May-26    +6.9%   +0.9%  N/Y/-
-SOMANYCERA      +12.6%  19-May-26   +15.2%  +14.6%  N/Y/-
-JKPAPER          +6.6%  19-May-26    +4.3%  +13.8%  N/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DREDGECORP      +16.1%  19-May-26    -2.9%   -6.8%  N/N/-         60d -10.4%
+STALLION        +15.8%  19-May-26   +26.5%   -9.8%  N/Y/-         60d -13.5%
+RISHABH         +13.6%  19-May-26   +16.3%  +10.3%  N/Y/-         60d +6.6%
+KIRLOSIND       +12.7%  19-May-26    +6.9%   +0.9%  N/Y/-         60d -2.8%
+SOMANYCERA      +12.6%  19-May-26   +15.2%  +14.6%  N/Y/-         60d +10.9%
+JKPAPER          +6.6%  19-May-26    +4.3%  +13.8%  N/Y/-         60d +10.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

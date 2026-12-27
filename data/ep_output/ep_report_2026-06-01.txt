@@ -1,15 +1,16 @@
 EP DAILY ALERT — 01-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 61% (-10.6 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PTCIL           +14.2%  01-Jun-26    +2.5%   -7.1%  N/N/-
-VIPIND          +11.0%  01-Jun-26    -7.5%  -13.9%  N/N/-
-QUADFUTURE      +10.4%  01-Jun-26    -6.6%   +5.1%  N/N/-
-VADILALIND       +8.6%  01-Jun-26    +5.0%   +2.4%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PTCIL           +14.2%  01-Jun-26    +2.5%   -7.1%  N/N/-         60d -10.3%
+VIPIND          +11.0%  01-Jun-26    -7.5%  -13.9%  N/N/-         60d -17.1% Beaten down
+QUADFUTURE      +10.4%  01-Jun-26    -6.6%   +5.1%  N/N/-         60d +1.9%
+VADILALIND       +8.6%  01-Jun-26    +5.0%   +2.4%  Y/Y/-         60d -0.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

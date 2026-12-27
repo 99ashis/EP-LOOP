@@ -1,11 +1,12 @@
 EP DAILY ALERT — 18-Mar-26
 ============================================================
 Market: Falling market (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 18%)
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 JBMA            +18.8%  18-Mar-26    -6.4%       -  N/N/-
 OLECTRA         +16.9%  18-Mar-26   -11.0%       -  N/N/-
 RAYMONDREL      +10.8%  18-Mar-26   -12.5%       -  N/N/-

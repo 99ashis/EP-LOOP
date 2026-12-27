@@ -1,20 +1,21 @@
 EP DAILY ALERT — 11-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 82% (+10.9 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SASKEN          +20.0%  11-May-26    +7.6%  +10.0%  Y/Y/-
-RAIN            +13.9%  11-May-26   +23.7%  -11.2%  Y/Y/-
-MAPMYINDIA      +12.6%  11-May-26    -3.9%  -23.1%  Y/Y/-
-IOLCP           +12.3%  11-May-26   +21.9%  +27.7%  Y/Y/-
-AFFLE            +8.7%  11-May-26    +8.8%   -8.2%  Y/Y/-
-KIMS             +8.4%  11-May-26    +2.9%  +19.6%  Y/Y/-
-TATACONSUM       +8.1%  11-May-26    +3.6%   +3.0%  Y/Y/-
-SYNGENE          +5.3%  11-May-26    +2.1%   +1.0%  Y/Y/-
-MOBIKWIK         +4.5%  11-May-26   +11.4%   -3.0%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SASKEN          +20.0%  11-May-26    +7.6%  +10.0%  Y/Y/-         60d +8.7%
+RAIN            +13.9%  11-May-26   +23.7%  -11.2%  Y/Y/-         60d -12.5%
+MAPMYINDIA      +12.6%  11-May-26    -3.9%  -23.1%  Y/Y/-         60d -24.3% Beaten down
+IOLCP           +12.3%  11-May-26   +21.9%  +27.7%  Y/Y/-         60d +26.4%
+AFFLE            +8.7%  11-May-26    +8.8%   -8.2%  Y/Y/-         60d -9.4%
+KIMS             +8.4%  11-May-26    +2.9%  +19.6%  Y/Y/-         60d +18.3%
+TATACONSUM       +8.1%  11-May-26    +3.6%   +3.0%  Y/Y/-         60d +1.8%
+SYNGENE          +5.3%  11-May-26    +2.1%   +1.0%  Y/Y/-         60d -0.3%
+MOBIKWIK         +4.5%  11-May-26   +11.4%   -3.0%  Y/Y/-         60d -4.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

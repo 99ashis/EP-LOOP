@@ -1,17 +1,18 @@
 EP DAILY ALERT — 03-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 61% (-2.8 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DIGITIDE        +15.4%  03-Jul-26    +0.2%   +3.9%  Y/N/N
-SUMICHEM        +13.8%  03-Jul-26    -9.2%   +4.0%  N/N/Y
-SOLARWORLD      +13.0%  03-Jul-26   -10.7%   -4.6%  N/N/N
-INDOFARM        +12.1%  03-Jul-26   +12.2%   +6.4%  Y/Y/Y
-MOSCHIP          +7.2%  03-Jul-26    -3.1%  +14.2%  N/N/Y
-ECLERX           +7.0%  03-Jul-26   -13.8%  -14.9%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DIGITIDE        +15.4%  03-Jul-26    +0.2%   +3.9%  Y/N/N         60d +15.0%
+SUMICHEM        +13.8%  03-Jul-26    -9.2%   +4.0%  N/N/Y         60d +15.1%
+SOLARWORLD      +13.0%  03-Jul-26   -10.7%   -4.6%  N/N/N         60d +6.5%
+INDOFARM        +12.1%  03-Jul-26   +12.2%   +6.4%  Y/Y/Y         60d +17.5%
+MOSCHIP          +7.2%  03-Jul-26    -3.1%  +14.2%  N/N/Y         60d +25.3%
+ECLERX           +7.0%  03-Jul-26   -13.8%  -14.9%  N/N/N         60d -3.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

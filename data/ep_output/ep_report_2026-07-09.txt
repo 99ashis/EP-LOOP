@@ -1,21 +1,22 @@
 EP DAILY ALERT — 09-Jul-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 53% (-8.2 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BUILDPRO        +13.6%  09-Jul-26    +0.1%   -8.7%  Y/N/Y
-AZAD            +11.1%  09-Jul-26    +9.3%  +29.3%  Y/Y/Y
-TCIEXP          +10.9%  09-Jul-26    -2.5%  -11.1%  N/N/N
-INDNIPPON       +10.0%  09-Jul-26   +23.4%  +29.4%  Y/Y/Y
-CHOICEIN         +8.0%  09-Jul-26   +11.7%   +8.1%  Y/Y/Y
-SWIGGY           +7.5%  09-Jul-26    +4.6%   -7.8%  Y/Y/N
-CUPID            +6.6%  09-Jul-26   +58.1% +109.0%  Y/Y/Y
-BRIGADE          +6.2%  09-Jul-26   -24.8%  -32.2%  N/N/N
-ORCHPHARMA       +4.9%  09-Jul-26   +40.2%  +81.0%  Y/Y/Y
-GRAVITA          +4.8%  09-Jul-26    +4.3%  +10.6%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BUILDPRO        +13.6%  09-Jul-26    +0.1%   -8.7%  Y/N/Y         60d -4.8%
+AZAD            +11.1%  09-Jul-26    +9.3%  +29.3%  Y/Y/Y         60d +33.3%
+TCIEXP          +10.9%  09-Jul-26    -2.5%  -11.1%  N/N/N         60d -7.1% Neglected
+INDNIPPON       +10.0%  09-Jul-26   +23.4%  +29.4%  Y/Y/Y         60d +33.3%
+CHOICEIN         +8.0%  09-Jul-26   +11.7%   +8.1%  Y/Y/Y         60d +12.1% Neglected
+SWIGGY           +7.5%  09-Jul-26    +4.6%   -7.8%  Y/Y/N         60d -3.9%
+CUPID            +6.6%  09-Jul-26   +58.1% +109.0%  Y/Y/Y         60d +112.9% Extended
+BRIGADE          +6.2%  09-Jul-26   -24.8%  -32.2%  N/N/N         60d -28.3% Beaten down
+ORCHPHARMA       +4.9%  09-Jul-26   +40.2%  +81.0%  Y/Y/Y         60d +85.0% Extended
+GRAVITA          +4.8%  09-Jul-26    +4.3%  +10.6%  Y/Y/Y         60d +14.6% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

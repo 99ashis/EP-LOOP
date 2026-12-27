@@ -1,15 +1,16 @@
 EP DAILY ALERT — 30-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 55% (-6.0 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DIVGIITTS       +13.1%  30-Jun-26   +28.0%  +20.0%  Y/Y/Y
-SIGNPOST        +10.4%  30-Jun-26   -12.3%   -1.8%  N/N/N
-SMSPHARMA        +8.4%  30-Jun-26    -6.4%  -10.8%  Y/N/N
-APLLTD           +4.6%  30-Jun-26    -1.6%   +7.4%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DIVGIITTS       +13.1%  30-Jun-26   +28.0%  +20.0%  Y/Y/Y         60d +29.4%
+SIGNPOST        +10.4%  30-Jun-26   -12.3%   -1.8%  N/N/N         60d +7.6%
+SMSPHARMA        +8.4%  30-Jun-26    -6.4%  -10.8%  Y/N/N         60d -1.4%
+APLLTD           +4.6%  30-Jun-26    -1.6%   +7.4%  Y/Y/Y         60d +16.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

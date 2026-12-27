@@ -1,16 +1,17 @@
 EP DAILY ALERT — 22-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 36% (-11.3 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Neutral)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SCI             +12.9%  22-Dec-26   -24.7%  -31.5%  N/N/N
-HARSHA           +9.5%  22-Dec-26    -7.2%   -8.4%  Y/Y/Y
-TRUALT           +8.1%  22-Dec-26   -40.7%  -50.3%  N/N/N
-AMAGI            +5.7%  22-Dec-26    -6.8%  -10.8%  N/N/N
-GODREJAGRO       +5.2%  22-Dec-26    -7.1%  -17.7%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SCI             +12.9%  22-Dec-26   -24.7%  -31.5%  N/N/N         60d -26.6% Beaten down
+HARSHA           +9.5%  22-Dec-26    -7.2%   -8.4%  Y/Y/Y         60d -3.5% Neglected
+TRUALT           +8.1%  22-Dec-26   -40.7%  -50.3%  N/N/N         60d -45.4% Beaten down
+AMAGI            +5.7%  22-Dec-26    -6.8%  -10.8%  N/N/N         60d -5.9% Neglected
+GODREJAGRO       +5.2%  22-Dec-26    -7.1%  -17.7%  N/N/N         60d -12.8% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

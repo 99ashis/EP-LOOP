@@ -1,22 +1,23 @@
 EP DAILY ALERT — 05-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 60% (+6.8 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Uptrend, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-OMNI            +20.0%  05-Aug-26   +20.4%  +36.9%  Y/Y/Y
-CELLO           +15.7%  05-Aug-26   -13.2%  -21.1%  N/N/N
-UNIPARTS         +9.4%  05-Aug-26    +5.8%  +27.1%  Y/Y/Y
-HINDCOPPER       +8.4%  05-Aug-26    -5.4%  -16.0%  Y/N/N
-PTC              +8.1%  05-Aug-26    -5.3%  -20.2%  Y/Y/Y
-FIEMIND          +7.5%  05-Aug-26    -1.2%   +0.1%  Y/Y/Y
-VARROC           +5.4%  05-Aug-26    +7.2%  +19.1%  Y/Y/Y
-SAPPHIRE         +5.3%  05-Aug-26    -1.7%   +2.2%  Y/Y/Y
-DEVYANI          +4.5%  05-Aug-26    +0.3%   -1.4%  Y/Y/Y
-JUBLFOOD         +4.3%  05-Aug-26    +5.5%   -4.2%  Y/Y/Y
-TBOTEK           +4.0%  05-Aug-26    +8.3%  +27.0%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+OMNI            +20.0%  05-Aug-26   +20.4%  +36.9%  Y/Y/Y         60d +39.4%
+CELLO           +15.7%  05-Aug-26   -13.2%  -21.1%  N/N/N         60d -18.6% Beaten down
+UNIPARTS         +9.4%  05-Aug-26    +5.8%  +27.1%  Y/Y/Y         60d +29.6%
+HINDCOPPER       +8.4%  05-Aug-26    -5.4%  -16.0%  Y/N/N         60d -13.5% Neglected
+PTC              +8.1%  05-Aug-26    -5.3%  -20.2%  Y/Y/Y         60d -17.7% Beaten down
+FIEMIND          +7.5%  05-Aug-26    -1.2%   +0.1%  Y/Y/Y         60d +2.5% Neglected
+VARROC           +5.4%  05-Aug-26    +7.2%  +19.1%  Y/Y/Y         60d +21.6%
+SAPPHIRE         +5.3%  05-Aug-26    -1.7%   +2.2%  Y/Y/Y         60d +4.7%
+DEVYANI          +4.5%  05-Aug-26    +0.3%   -1.4%  Y/Y/Y         60d +1.1%
+JUBLFOOD         +4.3%  05-Aug-26    +5.5%   -4.2%  Y/Y/Y         60d -1.8% Neglected
+TBOTEK           +4.0%  05-Aug-26    +8.3%  +27.0%  Y/Y/Y         60d +29.5%
 
 PERSISTENT EP
 ------------------------------------------------------------

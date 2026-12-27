@@ -1,15 +1,16 @@
 EP DAILY ALERT — 30-Oct-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 16% (-6.9 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BOROLTD         +20.0%  30-Oct-26    -1.5%  +10.1%  N/N/N
-MARSONS         +19.8%  30-Oct-26    +4.7%  +20.1%  Y/Y/Y
-DHANUKA         +12.0%  30-Oct-26    -6.2%   -6.7%  N/N/N
-LAURUSLABS       +7.2%  30-Oct-26   +18.8%  +31.7%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BOROLTD         +20.0%  30-Oct-26    -1.5%  +10.1%  N/N/N         60d +2.2% Neglected
+MARSONS         +19.8%  30-Oct-26    +4.7%  +20.1%  Y/Y/Y         60d +12.3%
+DHANUKA         +12.0%  30-Oct-26    -6.2%   -6.7%  N/N/N         60d -14.5%
+LAURUSLABS       +7.2%  30-Oct-26   +18.8%  +31.7%  Y/Y/Y         60d +23.9%
 
 PERSISTENT EP
 ------------------------------------------------------------

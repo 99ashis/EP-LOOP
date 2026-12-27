@@ -1,16 +1,17 @@
 EP DAILY ALERT — 08-Sep-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 below 50-DMA, breadth 43% (-6.5 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ASTEC           +20.0%  08-Sep-26   -16.9%  -30.7%  N/N/N
-NOVARTIND       +11.1%  08-Sep-26    +0.5%  +23.5%  Y/Y/-
-GVT&D            +8.8%  08-Sep-26    +3.9%  -14.1%  Y/N/N
-GOODLUCK         +7.5%  08-Sep-26   -68.6%  -65.9%  N/N/N
-JUBLPHARMA       +5.0%  08-Sep-26    -3.0%   -5.2%  Y/Y/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ASTEC           +20.0%  08-Sep-26   -16.9%  -30.7%  N/N/N         60d -28.2% Beaten down
+NOVARTIND       +11.1%  08-Sep-26    +0.5%  +23.5%  Y/Y/-         60d +26.0%
+GVT&D            +8.8%  08-Sep-26    +3.9%  -14.1%  Y/N/N         60d -11.6%
+GOODLUCK         +7.5%  08-Sep-26   -68.6%  -65.9%  N/N/N         60d -63.5% Beaten down
+JUBLPHARMA       +5.0%  08-Sep-26    -3.0%   -5.2%  Y/Y/N         60d -2.7% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,16 +1,17 @@
 EP DAILY ALERT — 22-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 35% (-7.5 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-TRANSRAILL      +15.2%  22-Sep-26    -8.9%  -18.0%  N/N/N
-CHEMPLASTS       +9.7%  22-Sep-26    +2.3%   -9.9%  Y/N/N
-CAPILLARY        +7.2%  22-Sep-26    -5.4%   +1.6%  Y/Y/Y
-SUNTV            +7.1%  22-Sep-26    -2.4%   -9.8%  N/N/N
-JAINREC          +6.8%  22-Sep-26    -8.0%  -20.9%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TRANSRAILL      +15.2%  22-Sep-26    -8.9%  -18.0%  N/N/N         60d -19.1% Beaten down
+CHEMPLASTS       +9.7%  22-Sep-26    +2.3%   -9.9%  Y/N/N         60d -11.0%
+CAPILLARY        +7.2%  22-Sep-26    -5.4%   +1.6%  Y/Y/Y         60d +0.5% Neglected
+SUNTV            +7.1%  22-Sep-26    -2.4%   -9.8%  N/N/N         60d -10.9%
+JAINREC          +6.8%  22-Sep-26    -8.0%  -20.9%  N/N/N         60d -22.0% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

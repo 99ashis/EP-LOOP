@@ -1,15 +1,16 @@
 EP DAILY ALERT — 11-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 46% (+3.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-BANCOINDIA      +14.7%  11-Dec-26    +8.0%   +5.8%  Y/Y/Y
-HIKAL           +11.2%  11-Dec-26    +3.6%   -6.6%  Y/Y/Y
-APOLLOTYRE       +4.8%  11-Dec-26    +2.7%   -1.2%  Y/Y/Y
-CEATLTD          +4.1%  11-Dec-26    +2.5%   +3.3%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+BANCOINDIA      +14.7%  11-Dec-26    +8.0%   +5.8%  Y/Y/Y         60d +10.8% Neglected
+HIKAL           +11.2%  11-Dec-26    +3.6%   -6.6%  Y/Y/Y         60d -1.5% Neglected
+APOLLOTYRE       +4.8%  11-Dec-26    +2.7%   -1.2%  Y/Y/Y         60d +3.9% Neglected
+CEATLTD          +4.1%  11-Dec-26    +2.5%   +3.3%  Y/Y/Y         60d +8.3% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

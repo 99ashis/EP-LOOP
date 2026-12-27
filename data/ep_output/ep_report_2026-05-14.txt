@@ -1,21 +1,22 @@
 EP DAILY ALERT — 14-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 73% (-4.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Caution, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SAREGAMA        +14.8%  14-May-26    -3.2%   +1.2%  N/N/-
-RPEL            +10.9%  14-May-26   +13.5%   +2.9%  Y/Y/-
-DIACABS         +10.0%  14-May-26   +32.1%  +37.5%  Y/Y/-
-CAPLIPOINT       +9.9%  14-May-26   +11.2%  +12.2%  Y/Y/-
-ADANIENT         +8.6%  14-May-26   +28.2%  +17.9%  Y/Y/-
-GMRP&UI          +8.6%  14-May-26    -1.7%   +5.6%  N/N/-
-CIPLA            +8.2%  14-May-26    +2.5%   +4.7%  Y/Y/-
-GNFC             +6.1%  14-May-26   +18.7%   +6.0%  Y/Y/-
-ZYDUSLIFE        +5.6%  14-May-26    -0.2%  +11.7%  Y/Y/-
-BERGEPAINT       +5.2%  14-May-26   +15.2%  +16.5%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SAREGAMA        +14.8%  14-May-26    -3.2%   +1.2%  N/N/-         60d -4.5%
+RPEL            +10.9%  14-May-26   +13.5%   +2.9%  Y/Y/-         60d -2.9%
+DIACABS         +10.0%  14-May-26   +32.1%  +37.5%  Y/Y/-         60d +31.7%
+CAPLIPOINT       +9.9%  14-May-26   +11.2%  +12.2%  Y/Y/-         60d +6.4%
+ADANIENT         +8.6%  14-May-26   +28.2%  +17.9%  Y/Y/-         60d +12.1%
+GMRP&UI          +8.6%  14-May-26    -1.7%   +5.6%  N/N/-         60d -0.2%
+CIPLA            +8.2%  14-May-26    +2.5%   +4.7%  Y/Y/-         60d -1.1%
+GNFC             +6.1%  14-May-26   +18.7%   +6.0%  Y/Y/-         60d +0.1%
+ZYDUSLIFE        +5.6%  14-May-26    -0.2%  +11.7%  Y/Y/-         60d +5.8%
+BERGEPAINT       +5.2%  14-May-26   +15.2%  +16.5%  Y/Y/-         60d +10.7%
 
 PERSISTENT EP
 ------------------------------------------------------------

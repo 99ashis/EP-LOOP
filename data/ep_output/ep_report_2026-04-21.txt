@@ -1,23 +1,24 @@
 EP DAILY ALERT — 21-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 82% (+62.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ROLEXRINGS      +16.0%  21-Apr-26    +5.9%  +19.4%  Y/Y/-
-JSFB            +13.0%  21-Apr-26    +3.8%   +0.1%  Y/Y/-
-MUTHOOTMF       +12.6%  21-Apr-26    +5.7%   -4.8%  Y/Y/-
-ALLTIME         +10.3%  21-Apr-26    -6.2%  -10.7%  Y/N/-
-ELECON           +8.3%  21-Apr-26    +7.2%  +13.8%  Y/Y/-
-INOXGREEN        +7.4%  21-Apr-26    -0.9%  -12.4%  Y/Y/-
-FIVESTAR         +7.4%  21-Apr-26   +15.2%   -6.1%  Y/Y/-
-NESTLEIND        +7.3%  21-Apr-26    +0.4%   +0.4%  Y/Y/-
-DEEPAKNTR        +7.1%  21-Apr-26    -0.8%   +1.9%  Y/Y/-
-BECTORFOOD       +7.1%  21-Apr-26    -4.0%  -12.9%  Y/N/-
-RKFORGE          +4.6%  21-Apr-26    -4.8%   +9.4%  Y/N/-
-SOBHA            +4.5%  21-Apr-26    -3.7%  -11.5%  Y/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ROLEXRINGS      +16.0%  21-Apr-26    +5.9%  +19.4%  Y/Y/-         60d +16.8%
+JSFB            +13.0%  21-Apr-26    +3.8%   +0.1%  Y/Y/-         60d -2.5%
+MUTHOOTMF       +12.6%  21-Apr-26    +5.7%   -4.8%  Y/Y/-         60d -7.5%
+ALLTIME         +10.3%  21-Apr-26    -6.2%  -10.7%  Y/N/-         60d -13.3%
+ELECON           +8.3%  21-Apr-26    +7.2%  +13.8%  Y/Y/-         60d +11.1%
+INOXGREEN        +7.4%  21-Apr-26    -0.9%  -12.4%  Y/Y/-         60d -15.0% Beaten down
+FIVESTAR         +7.4%  21-Apr-26   +15.2%   -6.1%  Y/Y/-         60d -8.8%
+NESTLEIND        +7.3%  21-Apr-26    +0.4%   +0.4%  Y/Y/-         60d -2.2%
+DEEPAKNTR        +7.1%  21-Apr-26    -0.8%   +1.9%  Y/Y/-         60d -0.7%
+BECTORFOOD       +7.1%  21-Apr-26    -4.0%  -12.9%  Y/N/-         60d -15.5% Beaten down
+RKFORGE          +4.6%  21-Apr-26    -4.8%   +9.4%  Y/N/-         60d +6.8%
+SOBHA            +4.5%  21-Apr-26    -3.7%  -11.5%  Y/N/-         60d -14.1%
 
 PERSISTENT EP
 ------------------------------------------------------------

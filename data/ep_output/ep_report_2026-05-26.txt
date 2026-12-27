@@ -1,19 +1,20 @@
 EP DAILY ALERT — 26-May-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 76% (+5.6 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-DIAMONDYD       +13.3%  26-May-26    -6.8%   -7.1%  N/Y/-
-ECOSMOBLTY      +11.9%  26-May-26    +3.8%  -11.3%  N/Y/-
-REDTAPE         +11.5%  26-May-26    +4.7%   +7.7%  Y/Y/-
-FDC              +9.2%  26-May-26    +4.4%   +2.1%  Y/Y/-
-ICEMAKE          +8.6%  26-May-26    +2.3%   -1.5%  Y/Y/-
-MAHSCOOTER       +6.6%  26-May-26    -9.1%   -5.0%  Y/Y/-
-AFCONS           +6.4%  26-May-26    -6.5%   -3.3%  N/N/-
-AIAENG           +4.3%  26-May-26    +5.3%   +2.6%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+DIAMONDYD       +13.3%  26-May-26    -6.8%   -7.1%  N/Y/-         60d -9.1%
+ECOSMOBLTY      +11.9%  26-May-26    +3.8%  -11.3%  N/Y/-         60d -13.3%
+REDTAPE         +11.5%  26-May-26    +4.7%   +7.7%  Y/Y/-         60d +5.7%
+FDC              +9.2%  26-May-26    +4.4%   +2.1%  Y/Y/-         60d +0.1%
+ICEMAKE          +8.6%  26-May-26    +2.3%   -1.5%  Y/Y/-         60d -3.5%
+MAHSCOOTER       +6.6%  26-May-26    -9.1%   -5.0%  Y/Y/-         60d -7.0%
+AFCONS           +6.4%  26-May-26    -6.5%   -3.3%  N/N/-         60d -5.3%
+AIAENG           +4.3%  26-May-26    +5.3%   +2.6%  Y/Y/-         60d +0.6%
 
 PERSISTENT EP
 ------------------------------------------------------------

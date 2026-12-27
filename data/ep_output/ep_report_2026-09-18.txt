@@ -1,19 +1,20 @@
 EP DAILY ALERT — 18-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 35% (-9.9 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-MASPTOP50       +19.9%  18-Sep-26   +35.6%  +34.2%  Y/Y/Y
-TIMEX           +16.9%  18-Sep-26   +15.0%  +26.1%  N/Y/Y
-BBTC             +8.1%  18-Sep-26    -2.2%   -9.9%  N/N/N
-SMSPHARMA        +7.1%  18-Sep-26   +18.1%  +10.3%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+MASPTOP50       +19.9%  18-Sep-26   +35.6%  +34.2%  Y/Y/Y         60d +32.7%
+TIMEX           +16.9%  18-Sep-26   +15.0%  +26.1%  N/Y/Y         60d +24.6%
+BBTC             +8.1%  18-Sep-26    -2.2%   -9.9%  N/N/N         60d -11.4% Neglected
+SMSPHARMA        +7.1%  18-Sep-26   +18.1%  +10.3%  Y/Y/Y         60d +8.8% Neglected
 CSM              +7.0%  18-Sep-26    +6.2%       -  Y/-/-
-SJS              +6.9%  18-Sep-26    -5.2%   +7.2%  N/N/Y
-JSWINFRA         +6.6%  18-Sep-26    +2.2%   +5.3%  N/N/Y
-HOMEFIRST        +5.8%  18-Sep-26    +3.4%   +5.9%  N/N/Y
+SJS              +6.9%  18-Sep-26    -5.2%   +7.2%  N/N/Y         60d +5.7%
+JSWINFRA         +6.6%  18-Sep-26    +2.2%   +5.3%  N/N/Y         60d +3.7%
+HOMEFIRST        +5.8%  18-Sep-26    +3.4%   +5.9%  N/N/Y         60d +4.4% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

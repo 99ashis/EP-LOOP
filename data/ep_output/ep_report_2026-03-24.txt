@@ -1,11 +1,12 @@
 EP DAILY ALERT — 24-Mar-26
 ============================================================
 Market: Falling market (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 12%)
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 GOCLCORP        +17.4%  24-Mar-26    -3.5%       -  N/N/-
 BLS             +17.0%  24-Mar-26   -12.3%       -  N/N/-
 ALKYLAMINE      +14.1%  24-Mar-26    -7.4%       -  N/N/-

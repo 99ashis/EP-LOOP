@@ -1,21 +1,22 @@
 EP DAILY ALERT — 01-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 47% (+3.0 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 HEGAM           +19.6%  01-Dec-26    +8.8%       -  Y/-/-
-TEJASNET        +12.4%  01-Dec-26   -24.4%  -32.4%  N/N/N
-DENTA           +12.2%  01-Dec-26   -26.2%  -22.4%  N/N/N
-APEX            +11.4%  01-Dec-26   -29.5%  -30.5%  N/N/N
-TEMPSENS        +10.7%  01-Dec-26   -28.7%  -18.6%  N/N/-
-ARVSMART        +10.3%  01-Dec-26    -8.2%  -10.4%  Y/Y/Y
-RESPONIND        +9.9%  01-Dec-26   -22.9%  -14.3%  N/N/N
-SHARDAMOTR       +8.1%  01-Dec-26    +6.2%  +15.5%  Y/Y/Y
-SCHAEFFLER       +6.2%  01-Dec-26   -10.5%  -12.9%  Y/N/N
-SHAKTIPUMP       +4.8%  01-Dec-26   -29.1%  -32.8%  N/N/N
+TEJASNET        +12.4%  01-Dec-26   -24.4%  -32.4%  N/N/N         60d -28.4% Beaten down
+DENTA           +12.2%  01-Dec-26   -26.2%  -22.4%  N/N/N         60d -18.4% Beaten down
+APEX            +11.4%  01-Dec-26   -29.5%  -30.5%  N/N/N         60d -26.5% Beaten down
+TEMPSENS        +10.7%  01-Dec-26   -28.7%  -18.6%  N/N/-         60d -14.6%
+ARVSMART        +10.3%  01-Dec-26    -8.2%  -10.4%  Y/Y/Y         60d -6.4% Neglected
+RESPONIND        +9.9%  01-Dec-26   -22.9%  -14.3%  N/N/N         60d -10.3%
+SHARDAMOTR       +8.1%  01-Dec-26    +6.2%  +15.5%  Y/Y/Y         60d +19.5%
+SCHAEFFLER       +6.2%  01-Dec-26   -10.5%  -12.9%  Y/N/N         60d -8.9% Neglected
+SHAKTIPUMP       +4.8%  01-Dec-26   -29.1%  -32.8%  N/N/N         60d -28.8% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

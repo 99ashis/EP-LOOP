@@ -1,23 +1,24 @@
 EP DAILY ALERT — 17-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 52% (-6.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-VIKRAMSOLR      +14.3%  17-Aug-26   -16.5%  -24.0%  N/N/N
-ASIANENE        +13.6%  17-Aug-26   +11.3%   +1.0%  N/Y/Y
-EXPLEOSOL       +13.1%  17-Aug-26    -1.5%  -16.9%  N/N/N
-MANORAMA        +11.9%  17-Aug-26    +9.9%  +20.8%  Y/Y/Y
-GKSL            +10.9%  17-Aug-26    +3.8%   -7.3%  Y/Y/Y
-CAMLINFINE      +10.0%  17-Aug-26   -25.4%  -18.9%  N/N/N
-JYOTHYLAB        +7.3%  17-Aug-26    +2.5%   -9.4%  N/N/N
-MOTILALOFS       +5.7%  17-Aug-26    -7.9%   +2.3%  Y/N/Y
-GNFC             +5.6%  17-Aug-26    +6.2%   +4.8%  Y/Y/Y
-VGUARD           +5.3%  17-Aug-26    +6.6%   +1.6%  Y/Y/Y
-SKFINDIA         +5.0%  17-Aug-26    -4.9%   -9.4%  Y/Y/N
-OBEROIRLTY       +4.6%  17-Aug-26    -5.8%   +9.0%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+VIKRAMSOLR      +14.3%  17-Aug-26   -16.5%  -24.0%  N/N/N         60d -19.5% Beaten down
+ASIANENE        +13.6%  17-Aug-26   +11.3%   +1.0%  N/Y/Y         60d +5.5%
+EXPLEOSOL       +13.1%  17-Aug-26    -1.5%  -16.9%  N/N/N         60d -12.4%
+MANORAMA        +11.9%  17-Aug-26    +9.9%  +20.8%  Y/Y/Y         60d +25.3%
+GKSL            +10.9%  17-Aug-26    +3.8%   -7.3%  Y/Y/Y         60d -2.8% Neglected
+CAMLINFINE      +10.0%  17-Aug-26   -25.4%  -18.9%  N/N/N         60d -14.4%
+JYOTHYLAB        +7.3%  17-Aug-26    +2.5%   -9.4%  N/N/N         60d -4.9%
+MOTILALOFS       +5.7%  17-Aug-26    -7.9%   +2.3%  Y/N/Y         60d +6.8%
+GNFC             +5.6%  17-Aug-26    +6.2%   +4.8%  Y/Y/Y         60d +9.3%
+VGUARD           +5.3%  17-Aug-26    +6.6%   +1.6%  Y/Y/Y         60d +6.1% Neglected
+SKFINDIA         +5.0%  17-Aug-26    -4.9%   -9.4%  Y/Y/N         60d -4.9% Neglected
+OBEROIRLTY       +4.6%  17-Aug-26    -5.8%   +9.0%  Y/Y/Y         60d +13.5% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

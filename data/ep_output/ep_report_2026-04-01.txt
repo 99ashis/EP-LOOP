@@ -1,11 +1,12 @@
 EP DAILY ALERT — 01-Apr-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 14% (+2.1 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
 GRSE            +19.6%  01-Apr-26    -7.8%       -  N/N/-
 EIEL            +16.5%  01-Apr-26    -4.0%       -  N/N/-
 ZAGGLE          +16.0%  01-Apr-26   -25.2%       -  N/N/-

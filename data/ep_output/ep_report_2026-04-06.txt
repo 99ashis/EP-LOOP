@@ -1,15 +1,16 @@
 EP DAILY ALERT — 06-Apr-26
 ============================================================
 Market: Falling market · breadth improving (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 20% (+1.6 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-LUXIND          +18.7%  06-Apr-26    +6.7%   -5.6%  Y/N/-
-SENCO           +12.0%  06-Apr-26    -4.7%   +3.2%  N/N/-
-KCP             +11.1%  06-Apr-26    -8.6%  -12.6%  N/N/-
-TRENT            +8.0%  06-Apr-26    -5.3%   -5.0%  N/N/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+LUXIND          +18.7%  06-Apr-26    +6.7%   -5.6%  Y/N/-         60d -18.1% Beaten down
+SENCO           +12.0%  06-Apr-26    -4.7%   +3.2%  N/N/-         60d -9.2%
+KCP             +11.1%  06-Apr-26    -8.6%  -12.6%  N/N/-         60d -25.1% Beaten down
+TRENT            +8.0%  06-Apr-26    -5.3%   -5.0%  N/N/-         60d -17.4% Beaten down
 
 PERSISTENT EP
 ------------------------------------------------------------

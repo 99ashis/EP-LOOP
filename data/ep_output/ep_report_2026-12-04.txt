@@ -1,22 +1,23 @@
 EP DAILY ALERT — 04-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 45% (+1.1 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SAKSOFT         +20.0%  04-Dec-26   -24.9%  -26.8%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SAKSOFT         +20.0%  04-Dec-26   -24.9%  -26.8%  N/N/N         60d -23.4% Beaten down
 QUICKHEAL       +14.4%  04-Dec-26   -11.5%       -  Y/Y/-
-CARRARO         +10.3%  04-Dec-26    +0.3%   -6.1%  Y/Y/Y
-STUDDS           +8.3%  04-Dec-26    -3.7%   -3.6%  Y/Y/Y
-TATACHEM         +8.0%  04-Dec-26    -6.1%   -1.0%  Y/Y/Y
-PRECWIRE         +7.9%  04-Dec-26   -19.3%  -24.3%  N/N/N
-INDOCO           +6.6%  04-Dec-26   -12.0%  -19.1%  Y/N/N
-SWANCORP         +5.9%  04-Dec-26   -20.8%  -23.7%  N/N/N
-VIKRAMSOLR       +5.2%  04-Dec-26    -9.8%  -21.9%  Y/N/N
-SKYWAYS          +5.1%  04-Dec-26    -3.0%  -14.7%  N/Y/-
-AEROPLANE        +4.9%  04-Dec-26    +1.3%  +27.4%  Y/Y/-
+CARRARO         +10.3%  04-Dec-26    +0.3%   -6.1%  Y/Y/Y         60d -2.7% Neglected
+STUDDS           +8.3%  04-Dec-26    -3.7%   -3.6%  Y/Y/Y         60d -0.2% Neglected
+TATACHEM         +8.0%  04-Dec-26    -6.1%   -1.0%  Y/Y/Y         60d +2.4% Neglected
+PRECWIRE         +7.9%  04-Dec-26   -19.3%  -24.3%  N/N/N         60d -20.9% Beaten down
+INDOCO           +6.6%  04-Dec-26   -12.0%  -19.1%  Y/N/N         60d -15.7% Beaten down
+SWANCORP         +5.9%  04-Dec-26   -20.8%  -23.7%  N/N/N         60d -20.3% Beaten down
+VIKRAMSOLR       +5.2%  04-Dec-26    -9.8%  -21.9%  Y/N/N         60d -18.5% Beaten down
+SKYWAYS          +5.1%  04-Dec-26    -3.0%  -14.7%  N/Y/-         60d -11.2%
+AEROPLANE        +4.9%  04-Dec-26    +1.3%  +27.4%  Y/Y/-         60d +30.8%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,18 +1,19 @@
 EP DAILY ALERT — 09-Nov-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 42% (+31.3 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-KPEL            +20.0%  09-Nov-26   -29.4%  -37.6%  N/N/N         Results 13-Nov-26 (in 3d)
-SALZERELEC      +15.5%  09-Nov-26   -15.5%  -15.5%  N/N/N         Results 12-Nov-26 (in 2d)
-REPCOHOME       +11.9%  09-Nov-26    -9.2%  -11.0%  Y/N/N
-SPMLINFRA       +11.4%  09-Nov-26   -20.6%  -25.2%  N/N/N         Results 12-Nov-26 (in 2d)
-DATAPATTNS       +8.7%  09-Nov-26   -17.1%  -13.3%  N/N/N
-IREDA            +7.5%  09-Nov-26    -1.9%   -5.2%  Y/Y/N
-GLAXO            +6.7%  09-Nov-26   -14.5%   -2.0%  Y/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+KPEL            +20.0%  09-Nov-26   -29.4%  -37.6%  N/N/N         60d -38.5% Beaten down  Results 13-Nov-26 (in 3d)
+SALZERELEC      +15.5%  09-Nov-26   -15.5%  -15.5%  N/N/N         60d -16.4% Beaten down  Results 12-Nov-26 (in 2d)
+REPCOHOME       +11.9%  09-Nov-26    -9.2%  -11.0%  Y/N/N         60d -12.0%
+SPMLINFRA       +11.4%  09-Nov-26   -20.6%  -25.2%  N/N/N         60d -26.2% Beaten down  Results 12-Nov-26 (in 2d)
+DATAPATTNS       +8.7%  09-Nov-26   -17.1%  -13.3%  N/N/N         60d -14.2% Neglected
+IREDA            +7.5%  09-Nov-26    -1.9%   -5.2%  Y/Y/N         60d -6.1% Neglected
+GLAXO            +6.7%  09-Nov-26   -14.5%   -2.0%  Y/N/N         60d -3.0%
 
 PERSISTENT EP
 ------------------------------------------------------------

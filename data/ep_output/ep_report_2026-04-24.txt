@@ -1,14 +1,15 @@
 EP DAILY ALERT — 24-Apr-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 71% (+28.4 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-SBCL            +13.0%  24-Apr-26   +22.1%  +24.0%  Y/Y/-
-GUJTHEM         +10.9%  24-Apr-26    +7.4%   +3.1%  Y/Y/-
-ATLANTAELE      +10.0%  24-Apr-26   +74.7% +115.3%  Y/Y/-
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+SBCL            +13.0%  24-Apr-26   +22.1%  +24.0%  Y/Y/-         60d +23.9%
+GUJTHEM         +10.9%  24-Apr-26    +7.4%   +3.1%  Y/Y/-         60d +3.0%
+ATLANTAELE      +10.0%  24-Apr-26   +74.7% +115.3%  Y/Y/-         60d +115.2% Extended
 
 PERSISTENT EP
 ------------------------------------------------------------

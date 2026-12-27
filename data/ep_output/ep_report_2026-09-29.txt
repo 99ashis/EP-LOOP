@@ -1,17 +1,18 @@
 EP DAILY ALERT — 29-Sep-26
 ============================================================
 Market: Falling market · breadth deteriorating (MIDSML 400 below 50-DMA, Nifty 500 below 50-DMA, breadth 26% (-1.7 pts in 10 sessions))
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-AXISCADES       +10.0%  29-Sep-26   +32.4%  +18.6%  Y/Y/Y
-TDPOWERSYS       +7.7%  29-Sep-26   -45.6%  -29.3%  N/N/N
-KMEW             +6.5%  29-Sep-26   +11.1%  +32.1%  N/Y/Y
-LLOYDSENGG       +6.5%  29-Sep-26    +8.4%  +18.9%  Y/Y/Y
-PGHL             +5.5%  29-Sep-26    -3.2%  -10.4%  N/N/N
-MANKIND          +4.5%  29-Sep-26    +6.2%   +0.9%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+AXISCADES       +10.0%  29-Sep-26   +32.4%  +18.6%  Y/Y/Y         60d +14.0%
+TDPOWERSYS       +7.7%  29-Sep-26   -45.6%  -29.3%  N/N/N         60d -33.9% Beaten down
+KMEW             +6.5%  29-Sep-26   +11.1%  +32.1%  N/Y/Y         60d +27.5%
+LLOYDSENGG       +6.5%  29-Sep-26    +8.4%  +18.9%  Y/Y/Y         60d +14.3%
+PGHL             +5.5%  29-Sep-26    -3.2%  -10.4%  N/N/N         60d -15.0%
+MANKIND          +4.5%  29-Sep-26    +6.2%   +0.9%  Y/Y/Y         60d -3.7% Neglected
 
 PERSISTENT EP
 ------------------------------------------------------------

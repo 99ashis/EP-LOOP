@@ -1,18 +1,19 @@
 EP DAILY ALERT — 18-Aug-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 51% (-6.7 pts in 10 sessions))
+Very short term (10/20-day): Mixed (Nifty 500 Neutral, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PRABHA          +17.6%  18-Aug-26   +10.2%   -7.6%  Y/Y/Y
-NITINSPIN        +9.6%  18-Aug-26    -1.5%   +3.1%  Y/Y/Y
-TIINDIA          +7.9%  18-Aug-26    -9.4%  -12.9%  N/N/N
-MMFL             +7.6%  18-Aug-26   +27.1%  +33.6%  Y/Y/Y
-GLAXO            +6.5%  18-Aug-26   +12.0%  +12.2%  Y/Y/Y
-INDIAGLYCO       +6.4%  18-Aug-26    -0.8%   +3.1%  N/Y/Y
-WAKEFIT          +5.5%  18-Aug-26    -0.2%  -17.7%  N/N/N
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PRABHA          +17.6%  18-Aug-26   +10.2%   -7.6%  Y/Y/Y         60d -3.3% Neglected
+NITINSPIN        +9.6%  18-Aug-26    -1.5%   +3.1%  Y/Y/Y         60d +7.4%
+TIINDIA          +7.9%  18-Aug-26    -9.4%  -12.9%  N/N/N         60d -8.6% Neglected
+MMFL             +7.6%  18-Aug-26   +27.1%  +33.6%  Y/Y/Y         60d +37.9%
+GLAXO            +6.5%  18-Aug-26   +12.0%  +12.2%  Y/Y/Y         60d +16.5%
+INDIAGLYCO       +6.4%  18-Aug-26    -0.8%   +3.1%  N/Y/Y         60d +7.4%
+WAKEFIT          +5.5%  18-Aug-26    -0.2%  -17.7%  N/N/N         60d -13.4%
 
 PERSISTENT EP
 ------------------------------------------------------------

@@ -1,19 +1,20 @@
 EP DAILY ALERT — 29-Jun-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 53% (+2.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-PPL             +16.3%  29-Jun-26   +34.8%  +30.6%  Y/Y/Y
-BAJAJHCARE      +16.0%  29-Jun-26    -0.3%  -10.8%  Y/N/N
-MACPOWER        +14.2%  29-Jun-26    -5.7%  +26.9%  Y/Y/Y
-BOROSCI         +11.9%  29-Jun-26   +33.7%  +40.2%  Y/Y/Y
-TSFINV          +11.9%  29-Jun-26    -3.5%   -1.9%  N/N/N
-RUSTOMJEE       +10.4%  29-Jun-26    -9.6%   -9.0%  N/N/N
-ACUTAAS          +8.1%  29-Jun-26   +13.4%  +23.0%  Y/Y/Y
-GOODLUCK         +5.0%  29-Jun-26    +4.6%  +31.6%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+PPL             +16.3%  29-Jun-26   +34.8%  +30.6%  Y/Y/Y         60d +38.3%
+BAJAJHCARE      +16.0%  29-Jun-26    -0.3%  -10.8%  Y/N/N         60d -3.1%
+MACPOWER        +14.2%  29-Jun-26    -5.7%  +26.9%  Y/Y/Y         60d +34.5%
+BOROSCI         +11.9%  29-Jun-26   +33.7%  +40.2%  Y/Y/Y         60d +47.8% Extended
+TSFINV          +11.9%  29-Jun-26    -3.5%   -1.9%  N/N/N         60d +5.7% Neglected
+RUSTOMJEE       +10.4%  29-Jun-26    -9.6%   -9.0%  N/N/N         60d -1.4%
+ACUTAAS          +8.1%  29-Jun-26   +13.4%  +23.0%  Y/Y/Y         60d +30.6%
+GOODLUCK         +5.0%  29-Jun-26    +4.6%  +31.6%  Y/Y/Y         60d +39.2%
 
 PERSISTENT EP
 ------------------------------------------------------------

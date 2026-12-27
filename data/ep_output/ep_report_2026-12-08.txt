@@ -1,16 +1,17 @@
 EP DAILY ALERT — 08-Dec-26
 ============================================================
 Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 47% (+8.2 pts in 10 sessions))
+Very short term (10/20-day): Rising (Nifty 500 Uptrend, MIDSML 400 Uptrend)
 
 NEW EP
 ------------------------------------------------------------
-TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  RESULTS
--------------------------------------------------------------------------
-ACI             +14.3%  08-Dec-26    -9.8%  -12.5%  Y/Y/N
-RATEGAIN         +9.8%  08-Dec-26   -33.1%  -32.4%  N/N/N
-APCOTEXIND       +8.9%  08-Dec-26   -14.4%  -22.0%  Y/N/N
-HSCL             +8.9%  08-Dec-26    -3.9%  -20.8%  Y/N/N
-FORCEMOT         +6.5%  08-Dec-26   +23.8%  +22.8%  Y/Y/Y
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+ACI             +14.3%  08-Dec-26    -9.8%  -12.5%  Y/Y/N         60d -7.9%
+RATEGAIN         +9.8%  08-Dec-26   -33.1%  -32.4%  N/N/N         60d -27.7% Beaten down
+APCOTEXIND       +8.9%  08-Dec-26   -14.4%  -22.0%  Y/N/N         60d -17.3% Beaten down
+HSCL             +8.9%  08-Dec-26    -3.9%  -20.8%  Y/N/N         60d -16.1% Beaten down
+FORCEMOT         +6.5%  08-Dec-26   +23.8%  +22.8%  Y/Y/Y         60d +27.4%
 
 PERSISTENT EP
 ------------------------------------------------------------
