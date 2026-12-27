@@ -675,7 +675,8 @@ function coverageCell(cell, val){
 function coverageBanner(latest){
   const el=document.getElementById('cov-banner');
   if(!latest || !latest.list_date){ el.innerHTML = '<b>Coverage list:</b> not added yet<span class="muted">· Coverage Review starts once the list is uploaded. Potential Coverage shows all candidates until then.</span>'; return; }
-  el.innerHTML = `<b>Coverage list last refreshed: ${fmtDate(latest.list_date)}</b><span class="muted">· ${latest.list_size} stocks · ratings and target prices as published by the firm</span>`;
+  const h = latest.house ? latest.house.charAt(0)+latest.house.slice(1).toLowerCase()+' ' : '';
+  el.innerHTML = `<b>${h}Coverage list last refreshed: ${fmtDate(latest.list_date)}</b><span class="muted">· ${latest.list_size} stocks · ratings and target prices as published</span>`;
 }
 async function openCoverage(key){
   const rel = document.getElementById('coverage-review-table'), el = document.getElementById('coverage-table');
@@ -686,7 +687,7 @@ async function openCoverage(key){
   // Section A: Coverage Review
   if(!data.list_date){
     rel.classList.add('open');
-    rel.innerHTML = `<div class="table-head"><div class="table-title">Coverage Review · ${fmtDate(key)}</div><div class="table-sub">Add the coverage list to activate (data/coverage/coverage_list_YYYY-MM-DD.csv)</div></div>`;
+    rel.innerHTML = `<div class="table-head"><div class="table-title">Coverage Review · ${fmtDate(key)}</div><div class="table-sub">Add the coverage list to activate (data/coverage/${data.house||'JEFFERIES'}_Coverage_List_YYYY-MM-DD.csv)</div></div>`;
   } else {
     const att = data.review.filter(r=>r.priority!==null).length;
     const rcols = [

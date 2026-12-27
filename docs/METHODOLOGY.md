@@ -140,12 +140,13 @@ any group; they don't define one.
 
 One tab, two sections. The top of the tab shows the date of the latest coverage
 list ("Coverage list last refreshed"). The list is uploaded weekly as
-`data/coverage/coverage_list_YYYY-MM-DD.csv` (see `data/coverage/README.md`);
+`data/coverage/JEFFERIES_Coverage_List_YYYY-MM-DD.csv` (one set of files per
+research house; see `data/coverage/README.md`);
 each date uses the list in force on that date. Analyst names are never shown.
 
 **Coverage Review** (covered stocks; needs the list). Flags describe market data
 only and are not a view on the rating:
-- P1: upside outside the rating's band (if `rating_bands.csv` is present) ·
+- P1: upside outside the rating's band (if `JEFFERIES_Rating_Bands.csv` is present) ·
   price at/through target · NEW EP or EP failed today · day move of ±10% or more
 - P2: Sell-rated stock is an RS Leader or had a Persistent EP today ·
   Buy-rated stock with RS60 below −20% · results within the next 5 sessions

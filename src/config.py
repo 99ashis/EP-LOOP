@@ -131,13 +131,14 @@ RS_LEADERS_AVG_SESSIONS = 50
 # ---------------------------------------------------------------------------
 # Coverage tab: Coverage Review (covered stocks) + Potential Coverage
 # ---------------------------------------------------------------------------
-# The firm's published coverage list, refreshed weekly by uploading
-# data/coverage/coverage_list_YYYY-MM-DD.csv (the date in the name is the
-# list's "as of" date). Optional data/coverage/rating_bands.csv defines each
-# rating's upside band. Analyst names, if present, are never shown.
+# The house's published coverage list, refreshed weekly (the date in the file
+# name is the list's "as of" date). Analyst names, if present, are never shown.
 COVERAGE_DIR = DATA_DIR / "coverage"
-COVERAGE_LIST_PREFIX = "coverage_list_"
-RATING_BANDS_PATH = COVERAGE_DIR / "rating_bands.csv"
+# File names: <HOUSE>_Coverage_List_YYYY-MM-DD.csv (YYYY_MM_DD also accepted),
+# e.g. JEFFERIES_Coverage_List_2026-12-27.csv. One set of files per research
+# house, so other houses can be added later; the tab uses COVERAGE_HOUSE.
+COVERAGE_HOUSE = "JEFFERIES"
+# Optional upside bands per rating: <HOUSE>_Rating_Bands.csv
 
 # Potential Coverage: ALL of these must hold (agreed 27 Dec 2026)
 POTENTIAL_MIN_CLOSE = 100.0

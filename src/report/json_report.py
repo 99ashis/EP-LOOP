@@ -213,7 +213,8 @@ def save_coverage(as_of: date, list_date, list_size: int, review: pd.DataFrame, 
         })
     attention = sum(1 for r in rev if r["priority"] is not None)
     _write(config.SITE_COVERAGE_DIR / f"{key}.json", {
-        "date": key, "list_date": list_date.isoformat() if list_date else None, "list_size": list_size,
+        "date": key, "house": config.COVERAGE_HOUSE, "list_date": list_date.isoformat() if list_date else None,
+        "list_size": list_size,
         "review": rev, "potential": pot})
     _update_index("coverage_index.json", key, {"a": attention if list_date else None, "p": len(pot)})
     return {r["ticker"]: r["since"] for r in pot}

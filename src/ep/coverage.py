@@ -4,12 +4,13 @@ Coverage tab: Coverage Review (stocks the firm covers) + Potential Coverage
 and target prices (public information) and public market data. Analyst
 names are never shown.
 
-Coverage list: uploaded weekly as data/coverage/coverage_list_YYYY-MM-DD.csv.
-The date in the file name is the list's "as of" date. For each processed
+Coverage list: uploaded weekly as
+data/coverage/<HOUSE>_Coverage_List_YYYY-MM-DD.csv (e.g. JEFFERIES_Coverage_List_2026-12-27.csv;
+YYYY_MM_DD also accepted). The date in the file name is the list's "as of" date. For each processed
 session the latest list dated on or before it is used, so history stays
 point-in-time. Columns read: nse_symbol, company_name, rating, target_price,
 rating_date, target_date, last_report_date (others, e.g. analyst, ignored).
-Optional data/coverage/rating_bands.csv: rating, min_upside_pct, max_upside_pct.
+Optional data/coverage/<HOUSE>_Rating_Bands.csv: rating, min_upside_pct, max_upside_pct.
 
 Coverage Review — attention flags on each covered stock (neutral wording):
   P1  upside outside the rating's band · price through target ·
@@ -31,6 +32,7 @@ Ranked by RS60.
 from __future__ import annotations
 
 import logging
+import re
 from datetime import date
 
 import numpy as np
@@ -59,11 +61,30 @@ def _date(v):
         return None
 
 
-def load_lists() -> list[tuple[date, pd.DataFrame]]:
+LIST_NAME = re.compile(r"^(?P<house>[A-Za-z0-9&]+)_coverage_list_(?P<y>\d{4})[-_](?P<m>\d{2})[-_](?P<d>\d{2})$", re.I)
+
+
+def list_files(house: str | None = None) -> list[tuple[date, "Path"]]:
+    """(as-of date, path) of the house's coverage lists, oldest first."""
+    house = (house or config.COVERAGE_HOUSE).upper()
     out = []
-    for p in sorted(config.COVERAGE_DIR.glob(f"{config.COVERAGE_LIST_PREFIX}*.csv")):
+    if not config.COVERAGE_DIR.exists():
+        return out
+    for p in config.COVERAGE_DIR.glob("*.csv"):
+        m = LIST_NAME.match(p.stem)
+        if not m or m["house"].upper() != house:
+            continue
         try:
-            d = date.fromisoformat(p.stem.replace(config.COVERAGE_LIST_PREFIX, ""))
+            out.append((date(int(m["y"]), int(m["m"]), int(m["d"])), p))
+        except ValueError:
+            logger.warning("Coverage file %s has an invalid date — skipped.", p.name)
+    return sorted(out)
+
+
+def load_lists(house: str | None = None) -> list[tuple[date, pd.DataFrame]]:
+    out = []
+    for d, p in list_files(house):
+        try:
             raw = pd.read_csv(p)
         except Exception as exc:  # noqa: BLE001
             logger.warning("Skipping coverage file %s: %s", p.name, exc)
@@ -109,11 +130,14 @@ def excluded_symbols(lists, as_of: date) -> set[str]:
     return set((df if df is not None else lists[0][1])["SYMBOL"])
 
 
-def load_bands() -> dict[str, tuple[float | None, float | None]]:
-    if not config.RATING_BANDS_PATH.exists():
+def load_bands(house: str | None = None) -> dict[str, tuple[float | None, float | None]]:
+    house = (house or config.COVERAGE_HOUSE).upper()
+    path = next((p for p in (config.COVERAGE_DIR.glob("*.csv") if config.COVERAGE_DIR.exists() else [])
+                 if p.stem.upper() == f"{house}_RATING_BANDS"), None)
+    if path is None:
         return {}
     try:
-        b = pd.read_csv(config.RATING_BANDS_PATH)
+        b = pd.read_csv(path)
     except Exception:  # noqa: BLE001
         return {}
     cols = {c.lower().strip(): c for c in b.columns}
