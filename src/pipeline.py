@@ -24,6 +24,8 @@ from src.ep import state_store
 from src.ep.engine import SessionIndex, run_day
 from src.ep.features import compute_features
 from src.ep.regime import compute_regime
+from src.ep import coverage_candidates
+from src.data import index_members
 from src.report import json_report, text_report
 from src.research.trigger import build_research_queue, save_research_queue
 
@@ -41,6 +43,10 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
     bench = load_benchmarks(panel.sessions)
     feats = compute_features(panel, bench)
     regime = compute_regime(panel, bench)
+    cov_pre = coverage_candidates.precompute(panel, feats)
+    covered = coverage_candidates.load_covered()
+    industries = index_members.industries()
+    since = json_report.load_coverage_since(dates[0])
     lookup = ResultsLookup()
     sidx = SessionIndex(calendar.archived_sessions())
 
@@ -61,6 +67,9 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
         text_report.save_text_report(
             text_report.build_daily_text_report(res.output, d, json_report.regime_line(regime_row)), d)
         json_report.save_day(res.output, res.active, res.rs_leaders, d)
+        cands = coverage_candidates.candidates(panel.pos[ts], ts, panel, feats, cov_pre, res.anchors,
+                                               industries, since, sidx, covered)
+        since = json_report.save_coverage(cands, d, len(covered))
         outputs[d] = res.output
         counts = res.output["LABEL"].value_counts().to_dict() if not res.output.empty else {}
         logger.info("%s: %d live anchors, labels %s, %d RS leaders.", d, len(anchors), counts, len(res.rs_leaders))

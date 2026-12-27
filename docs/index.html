@@ -315,6 +315,13 @@
   .lbl{font-size:10px; padding:1px 6px; border-radius:100px; margin-left:6px;}
   .lbl.Neglected{color:var(--emerald); border:1px solid var(--emerald);} .lbl.Extended{color:var(--coral); border:1px solid var(--coral);}
   .lbl.Beaten{color:var(--coral); border:1px solid var(--coral);}
+
+  .why{display:inline-block; font-size:10px; padding:1px 7px; border-radius:100px; margin:1px 3px 1px 0; color:var(--ink); background:var(--surface-3);}
+  .newb{font-size:9px; padding:1px 6px; border-radius:100px; margin-left:6px; background:var(--gold); color:var(--bg); font-weight:700;}
+  .recb{font-size:9px; padding:1px 6px; border-radius:100px; margin-left:6px; border:1px solid var(--ink-muted); color:var(--ink-muted);}
+  .clus{color:var(--gold); margin-left:4px;}
+  table.data td:has(.why){white-space:normal; min-width:200px; text-align:left;}
+  table.data td:has(.tk){text-align:left;} table.data th[data-k="ticker"], table.data th[data-k="why"]{text-align:left;}
 </style>
 </head>
 <body>
@@ -333,6 +340,7 @@
     <button class="tab-btn active" data-tab="calendar">TODAY'S EPISODIC PIVOT</button>
     <button class="tab-btn" data-tab="active">ACTIVE EPs</button>
     <button class="tab-btn" data-tab="rs">RS LEADERS</button>
+    <button class="tab-btn" data-tab="coverage">POTENTIAL COVERAGE</button>
     <button class="tab-btn" data-tab="trackrecord">TRACK RECORD</button>
     <button class="tab-btn" data-tab="audit">AUDIT</button>
   </div>
@@ -385,6 +393,20 @@
       <div class="tr-note" style="margin:16px 0 0">Close &gt; ₹100, RS30 or RS60 vs Nifty 500 above +20% (stock return minus index return, % points), and 50-day average traded value above ₹30 cr. <span class="ep-dot"></span> = stock has an active EP.</div>
     </div>
     <div class="table-card" id="rs-table"></div>
+  </div>
+
+  <!-- POTENTIAL COVERAGE -->
+  <div class="tab-panel" id="tab-coverage">
+    <div class="cal-card cal-wrap">
+      <div class="cal-head">
+        <div class="cal-title" id="cal-coverage-title">Loading…</div>
+        <div class="cal-nav"><button class="nav-btn" id="cal-coverage-prev">‹</button><button class="nav-btn" id="cal-coverage-next">›</button></div>
+      </div>
+      <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
+      <div class="grid" id="cal-coverage-grid"></div>
+      <div class="tr-note" style="margin:16px 0 0">Strong, liquid stocks worth considering for research coverage. <b>Investable:</b> close &gt; ₹100, 50-day average traded value ≥ ₹25 cr. <b>Sustained interest</b> (any): RS Leader on 10+ of the last 20 sessions · active EP with 3+ Persistents that is still outperforming (RS60 &gt; +20%) · Neglected-base EP on results in the last 20 sessions. Ranked by days as an RS Leader in the last 60 sessions; the top 15 are shown first. Stocks in the firm's coverage list are left out once that list is added.</div>
+    </div>
+    <div class="table-card" id="coverage-table"></div>
   </div>
 
   <!-- TRACK RECORD -->
@@ -511,16 +533,19 @@ function countCell(cell, val){
 
 // ---------------- sortable table ----------------
 function renderTable(el, title, sub, cols, rows, defaultSort, opts={}){
-  let sortKey = defaultSort.key, sortDir = defaultSort.dir, filter = '';
+  let sortKey = defaultSort.key, sortDir = defaultSort.dir, filter = '', showAll = !opts.limit;
   function draw(){
-    let data = rows.filter(r => !filter || r.ticker.includes(filter));
+    const limited = !showAll && !filter && rows.length > opts.limit;
+    let data = limited ? rows.slice().sort((a,b)=>a.rank-b.rank).slice(0, opts.limit) : rows.filter(r => !filter || r.ticker.includes(filter));
     const col = cols.find(c=>c.key===sortKey);
     data.sort((a,b)=>{ const va=col.sort(a), vb=col.sort(b); if(va===vb) return 0; if(va===null||va===undefined) return 1; if(vb===null||vb===undefined) return -1; return (va<vb?-1:1)*sortDir; });
-    el.innerHTML = `<div class="table-head"><div><div class="table-title">${title}</div><div class="table-sub">${sub} · ${data.length} stock${data.length===1?'':'s'}</div>${opts.note||''}</div>
+    el.innerHTML = `<div class="table-head"><div><div class="table-title">${title}</div><div class="table-sub">${sub} · ${limited ? 'top '+data.length+' of '+rows.length : data.length} stock${(limited?rows.length:data.length)===1?'':'s'}</div>${opts.note||''}</div>
         <input class="table-filter" placeholder="Filter symbol" value="${filter}"></div>
       <div class="table-scroll"><table class="data"><thead><tr>${cols.map(c=>`<th data-k="${c.key}" class="${c.key===sortKey?'sorted':''}" title="${c.tip||''}">${c.label}${c.key===sortKey?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead>
-      <tbody>${data.map(r=>`<tr>${cols.map(c=>`<td>${c.html(r)}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" class="muted">No stocks.</td></tr>`}</tbody></table></div>`;
+      <tbody>${data.map(r=>`<tr>${cols.map(c=>`<td>${c.html(r)}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" class="muted">No stocks.</td></tr>`}</tbody></table></div>
+      ${opts.limit && rows.length > opts.limit && !filter ? `<div style="padding:14px 24px"><button class="window-btn" id="toggleAll">${showAll ? 'Show top '+opts.limit : 'Show all '+rows.length}</button></div>` : ''}`;
     el.querySelectorAll('th').forEach(th => th.addEventListener('click', () => { const k=th.dataset.k; if(k===sortKey) sortDir=-sortDir; else { sortKey=k; sortDir=-1; } draw(); }));
+    const tg = el.querySelector('#toggleAll'); if(tg) tg.addEventListener('click', () => { showAll = !showAll; draw(); });
     const inp = el.querySelector('.table-filter'); inp.addEventListener('input', e => { filter = e.target.value.trim().toUpperCase(); const pos=e.target.selectionStart; draw(); const n=el.querySelector('.table-filter'); n.focus(); n.setSelectionRange(pos,pos); });
   }
   el.classList.add('open'); draw();
@@ -618,6 +643,28 @@ async function openRS(key){
   renderTable(el, `RS Leaders · ${fmtDate(key)}`, 'RS30 or RS60 > +20% vs Nifty 500 · close > ₹100 · avg value > ₹30 cr', cols, data.rows, {key:'rs60', dir:-1}, {note: phaseNote(key).replace('phase-note','table-sub').replace('padding','x')});
 }
 
+// ---------------- POTENTIAL COVERAGE tab ----------------
+async function openCoverage(key){
+  const el = document.getElementById('coverage-table');
+  const data = await getJSON(`data/coverage/${key}.json`);
+  if(!data){ el.classList.add('open'); el.innerHTML = `<div class="table-head"><div class="table-title">No data for ${fmtDate(key)}</div></div>`; return; }
+  const cols = [
+    {key:'rank', label:'#', html:r=>r.rank, sort:r=>-r.rank},
+    {key:'ticker', label:'Ticker', html:r=>`<span class="tk">${r.ticker}</span>${r.new?'<span class="newb">NEW</span>':''}${r.recent?'<span class="recb" title="Recently listed or new to the data">recent</span>':''}`, sort:r=>r.ticker},
+    {key:'why', label:'Why on the list', html:r=>r.why.map(w=>`<span class="why">${w}</span>`).join(''), sort:r=>r.why.length},
+    {key:'d60', label:'RS days 20 / 60', tip:'Sessions as an RS Leader in the last 20 / 60 sessions', html:r=>`${r.rs_days20} / ${r.rs_days60}`, sort:r=>r.rs_days60},
+    {key:'rs30', label:'RS30', html:r=>pctCell(r.rs30), sort:r=>r.rs30},
+    {key:'rs60', label:'RS60', html:r=>pctCell(r.rs60), sort:r=>r.rs60},
+    {key:'tv', label:'Avg value', tip:'50-day average traded value, ₹ crore', html:r=>`₹${num(r.avg_tv_cr,0)} cr`, sort:r=>r.avg_tv_cr},
+    {key:'liq', label:'Liquidity trend', tip:'Average traded value now vs ~6 months earlier', html:r=>r.liq_trend===null?'<span class="muted">—</span>':`<span class="${r.liq_trend>=1?'up':'down'}">${num(r.liq_trend,1)}×</span>`, sort:r=>r.liq_trend},
+    {key:'ep', label:'Active EP', html:r=>r.ep?`<span class="up">×${r.p}</span> <span class="muted">${fmtDate(r.new_ep_date)}</span>${r.base?`<span class="lbl ${r.base.split(' ')[0]}">${r.base}</span>`:''}`:'<span class="muted">—</span>', sort:r=>r.ep?r.p:-1},
+    {key:'ind', label:'Industry', tip:'NSE industry (Nifty 500 members). ◆ = 3+ candidates in the same industry', html:r=>r.industry?`${r.industry}${r.cluster?'<span class="clus" title="Sector cluster: 3+ candidates in this industry">◆</span>':''}`:'<span class="muted">—</span>', sort:r=>r.industry||''},
+    {key:'since', label:'On list since', html:r=>fmtDate(r.since), sort:r=>r.since},
+  ];
+  const ex = data.covered_excluded ? `${data.covered_excluded} covered stocks left out` : 'coverage list not added yet: all candidates shown';
+  renderTable(el, `Potential Coverage · ${fmtDate(key)}`, ex, cols, data.rows, {key:'rank', dir:-1}, {limit: 15, note: phaseNote(key).replace('phase-note','table-sub').replace('padding','x')});
+}
+
 // ---------------- TRACK RECORD tab ----------------
 const BENCH_LABELS = {NIFTY500:'Nifty 500', MIDSMALL400:'Midsmall 400'};
 let TR=null, curH=null, curW=null;
@@ -680,13 +727,15 @@ document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>
 }));
 
 (async function init(){
-  const [idx, act, rs, rg] = await Promise.all([getJSON('data/index.json'), getJSON('data/active_index.json'), getJSON('data/rs_index.json'), getJSON('data/regime.json')]);
+  const [idx, act, rs, rg, cov] = await Promise.all([getJSON('data/index.json'), getJSON('data/active_index.json'), getJSON('data/rs_index.json'), getJSON('data/regime.json'), getJSON('data/coverage_index.json')]);
   REGIME = rg || {}; renderMarketStrip();
   makeCalendar('calendar', idx||{}, candleCell, openReceipt);
   const ac = makeCalendar('active', act||{}, countCell, openActive);
   const rc = makeCalendar('rs', rs||{}, countCell, openRS);
   if(ac.latest()){ ac.select(ac.latest()); openActive(ac.latest()); }
   if(rc.latest()){ rc.select(rc.latest()); openRS(rc.latest()); }
+  const cc = makeCalendar('coverage', cov||{}, countCell, openCoverage);
+  if(cc.latest()){ cc.select(cc.latest()); openCoverage(cc.latest()); }
   loadTR();
   AUDIT = await getJSON('data/efficacy_audit.json');
 })();

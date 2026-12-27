@@ -185,3 +185,35 @@ def save_regime(regime: pd.DataFrame, dates: list[date]) -> None:
         if ts in regime.index:
             data[d.isoformat()] = regime_entry(regime.loc[ts])
     path.write_text(json.dumps(dict(sorted(data.items())), separators=(",", ":")))
+
+
+def save_coverage(cands: pd.DataFrame, as_of: date, covered_count: int) -> dict:
+    """Potential Coverage tab data. Returns {symbol: since} for the next day."""
+    key = as_of.isoformat()
+    rows = []
+    for _, r in cands.iterrows():
+        rows.append({
+            "rank": int(r["RANK"]), "ticker": r["SYMBOL"], "close": _clean(r["CLOSE"]), "why": list(r["REASONS"]),
+            "rs_days20": int(r["RS_DAYS_20"]), "rs_days60": int(r["RS_DAYS_60"]),
+            "rs30": _clean(r["RS30"]), "rs60": _clean(r["RS60"]),
+            "avg_tv_cr": _clean(r["AVG_TRADED_VALUE_CR"]), "liq_trend": _clean(r["LIQUIDITY_TREND"]),
+            "ep": bool(r["ACTIVE_EP"]), "p": None if pd.isna(r["PERSISTENT_COUNT"]) else int(r["PERSISTENT_COUNT"]),
+            "new_ep_date": _clean(pd.Timestamp(r["NEW_EP_DATE"])) if pd.notna(r["NEW_EP_DATE"]) else None,
+            "base": _clean(r["BASE_LABEL"]), "industry": _clean(r["INDUSTRY"]),
+            "cluster": bool(r["SECTOR_CLUSTER"]), "recent": bool(r["RECENT_LISTING"]),
+            "since": r["SINCE"], "new": bool(r["NEW"]),
+        })
+    _write(config.SITE_COVERAGE_DIR / f"{key}.json", {"date": key, "covered_excluded": covered_count, "rows": rows})
+    _update_index("coverage_index.json", key, len(rows))
+    return {r["ticker"]: r["since"] for r in rows}
+
+
+def load_coverage_since(before: date) -> dict:
+    """{symbol: since} from the latest Potential Coverage file before `before`."""
+    files = sorted(p for p in config.SITE_COVERAGE_DIR.glob("*.json") if p.stem < before.isoformat())
+    if not files:
+        return {}
+    try:
+        return {r["ticker"]: r["since"] for r in json.loads(files[-1].read_text())["rows"]}
+    except Exception:  # noqa: BLE001
+        return {}

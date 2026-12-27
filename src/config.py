@@ -129,6 +129,26 @@ RS_LEADERS_MIN_AVG_TRADED_VALUE_CR = 30.0
 RS_LEADERS_AVG_SESSIONS = 50
 
 # ---------------------------------------------------------------------------
+# Potential Coverage tab (public data; the internal version also drops
+# stocks the firm already covers)
+# ---------------------------------------------------------------------------
+COVERAGE_MIN_CLOSE = 100.0
+COVERAGE_MIN_AVG_TRADED_VALUE_CR = 25.0   # 50-session average
+COVERAGE_MIN_HISTORY_SESSIONS = 30
+COVERAGE_RS_DAYS_WINDOW = 20              # RS Leader on >= 10 of the last 20 sessions
+COVERAGE_RS_DAYS_MIN = 10
+COVERAGE_RANK_WINDOW = 60                 # ranking: days as RS Leader in the last 60 sessions
+COVERAGE_MIN_PERSISTENTS = 3              # or an active EP with >= 3 Persistents and RS60 > +20% now
+COVERAGE_TOP_N = 15                       # shown by default on the tab ("Show all" for the rest)
+COVERAGE_RECENT_EP_SESSIONS = 20          # or a NEW_EP in the last 20 sessions from a Neglected base with results
+COVERAGE_LIQUIDITY_TREND_SESSIONS = 120   # average traded value now vs ~6 months earlier
+COVERAGE_CLUSTER_MIN = 3                  # 3+ candidates in the same industry = sector cluster
+COVERAGE_NEW_SESSIONS = 5                 # "New" if first on the list within the last 5 sessions
+# Optional: the firm's (published) coverage list. When present, covered stocks
+# are left out of the Potential Coverage tab. Columns: nse_symbol (and/or isin).
+COVERAGE_LIST_PATH = DATA_DIR / "coverage" / "coverage_list.csv"
+
+# ---------------------------------------------------------------------------
 # Prior 60-day return / base label on NEW_EP (as of the day before the EP)
 # ---------------------------------------------------------------------------
 BASE_RETURN_SESSIONS = 60
@@ -166,7 +186,8 @@ SITE_DIR = ROOT_DIR / "docs"
 SITE_DATA_DIR = SITE_DIR / "data"
 SITE_ACTIVE_DIR = SITE_DATA_DIR / "active"
 SITE_RS_DIR = SITE_DATA_DIR / "rs"
-for d in [SITE_DATA_DIR, SITE_ACTIVE_DIR, SITE_RS_DIR]:
+SITE_COVERAGE_DIR = SITE_DATA_DIR / "coverage"
+for d in [SITE_DATA_DIR, SITE_ACTIVE_DIR, SITE_RS_DIR, SITE_COVERAGE_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------------------
