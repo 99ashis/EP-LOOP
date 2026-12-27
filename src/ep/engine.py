@@ -68,7 +68,7 @@ ACTIVE_COLUMNS = [
 ] + [f"NEP_{k}" for k in TAG_KEYS] + [f"NOW_{k}" for k in TAG_KEYS]
 
 RS_LEADER_COLUMNS = [
-    "SYMBOL", "CLOSE", "RS30", "RS60", "AVG_TRADED_VALUE_CR", "PCT_FROM_52W_HIGH",
+    "SYMBOL", "CLOSE", "RS30", "RS60", "AVG_TRADED_VALUE_CR", "LIQUIDITY_TREND",
     "ABOVE_20DMA", "ABOVE_50DMA", "ABOVE_100DMA", "HAS_ACTIVE_EP",
 ]
 
@@ -282,6 +282,14 @@ def _active_snapshot(anchors, panel, feats, i, as_of, session_index) -> pd.DataF
     return df.sort_values(["PERSISTENT_COUNT", "SESSIONS_SINCE_NEW_EP", "SYMBOL"], ascending=[False, True, True]).reset_index(drop=True)
 
 
+def _liq_trend(feats, i, sym):
+    j = i - config.POTENTIAL_LIQUIDITY_LOOKBACK
+    if j < 0:
+        return None
+    now, then = _num(feats.avg_traded_value_cr, i, sym), _num(feats.avg_traded_value_cr, j, sym)
+    return now / then if _ok(now) and _ok(then) and then > 0 else None
+
+
 def _rs_leaders(panel, feats, i, active_symbols: set) -> pd.DataFrame:
     close = panel.close.iloc[i]
     rs30 = feats.rs[30].iloc[i]
@@ -298,7 +306,8 @@ def _rs_leaders(panel, feats, i, active_symbols: set) -> pd.DataFrame:
         row = {
             "SYMBOL": sym, "CLOSE": _r(close[sym]), "RS30": _r(rs30[sym]), "RS60": _r(rs60[sym]),
             "AVG_TRADED_VALUE_CR": _r(avg_tv[sym], 1),
-            "PCT_FROM_52W_HIGH": _r(_num(feats.pct_from_52w_high, i, sym)),
+            # 50-session average traded value now vs 60 sessions earlier (as in Potential Coverage)
+            "LIQUIDITY_TREND": _r(_liq_trend(feats, i, sym)),
             "HAS_ACTIVE_EP": sym in active_symbols,
         }
         for n in config.DMA_WINDOWS:

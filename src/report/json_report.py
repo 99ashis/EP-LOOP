@@ -115,7 +115,7 @@ def save_day(output: pd.DataFrame, active: pd.DataFrame, leaders: pd.DataFrame, 
     for _, r in leaders.iterrows():
         rs.append({
             "ticker": r["SYMBOL"], "close": _clean(r["CLOSE"]), "rs30": _clean(r["RS30"]), "rs60": _clean(r["RS60"]),
-            "avg_tv_cr": _clean(r["AVG_TRADED_VALUE_CR"]), "from_high": _clean(r["PCT_FROM_52W_HIGH"]),
+            "avg_tv_cr": _clean(r["AVG_TRADED_VALUE_CR"]), "liq_trend": _clean(r["LIQUIDITY_TREND"]),
             "dma": _dma(r), "active_ep": bool(r["HAS_ACTIVE_EP"]),
         })
     _write(config.SITE_RS_DIR / f"{key}.json", {"date": key, "rows": rs})

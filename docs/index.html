@@ -658,7 +658,7 @@ async function openRS(key){
     {key:'rs30', label:'RS30', tip:'30-session return minus Nifty 500, % points', html:r=>pctCell(r.rs30), sort:r=>r.rs30},
     {key:'rs60', label:'RS60', tip:'60-session return minus Nifty 500, % points', html:r=>pctCell(r.rs60), sort:r=>r.rs60},
     {key:'avg', label:'Avg value', tip:'50-day average traded value, ₹ crore', html:r=>`₹${num(r.avg_tv_cr,0)} cr`, sort:r=>r.avg_tv_cr},
-    {key:'high', label:'vs 52w high', tip:'Blank until 252 sessions of history are available', html:r=>pctCell(r.from_high), sort:r=>r.from_high},
+    {key:'liq', label:'Liquidity trend', tip:'50-day average traded value now vs 60 sessions ago (above 1× = turnover rising)', html:r=>r.liq_trend===null||r.liq_trend===undefined?'<span class="muted">—</span>':`<span class="${r.liq_trend>=1?'up':'down'}">${num(r.liq_trend,1)}×</span>`, sort:r=>r.liq_trend},
     {key:'dma', label:'DMA 20/50/100', html:r=>dmaHtml(r.dma), sort:r=>['20','50','100'].filter(k=>r.dma[k]).length},
     {key:'ep', label:'Active EP', html:r=>r.active_ep?'<span class="up">Yes</span>':'<span class="muted">—</span>', sort:r=>r.active_ep?1:0},
   ];

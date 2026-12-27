@@ -94,7 +94,9 @@ above the NEW EP close.
   both at the NEW EP and on that day.
 * **RS Leaders** — pick a day to see every stock with close > ₹100,
   **RS30 or RS60 vs Nifty 500 above +20%**, and 50-day average traded
-  value above ₹30 crore. A dot marks stocks with an active EP.
+  value above ₹30 crore. A dot marks stocks with an active EP. **Liquidity
+  trend** = 50-day average traded value now vs 60 sessions ago (above 1× =
+  turnover rising; blank if the stock lacks that history).
 * **Track Record** — see below.
 * **Audit** — every NEW EP a stock has had, with the numbers behind it.
 
