@@ -129,24 +129,32 @@ RS_LEADERS_MIN_AVG_TRADED_VALUE_CR = 30.0
 RS_LEADERS_AVG_SESSIONS = 50
 
 # ---------------------------------------------------------------------------
-# Potential Coverage tab (public data; the internal version also drops
-# stocks the firm already covers)
+# Coverage tab: Coverage Review (covered stocks) + Potential Coverage
 # ---------------------------------------------------------------------------
-COVERAGE_MIN_CLOSE = 100.0
-COVERAGE_MIN_AVG_TRADED_VALUE_CR = 25.0   # 50-session average
-COVERAGE_MIN_HISTORY_SESSIONS = 30
-COVERAGE_RS_DAYS_WINDOW = 20              # RS Leader on >= 10 of the last 20 sessions
-COVERAGE_RS_DAYS_MIN = 10
-COVERAGE_RANK_WINDOW = 60                 # ranking: days as RS Leader in the last 60 sessions
-COVERAGE_MIN_PERSISTENTS = 3              # or an active EP with >= 3 Persistents and RS60 > +20% now
-COVERAGE_TOP_N = 15                       # shown by default on the tab ("Show all" for the rest)
-COVERAGE_RECENT_EP_SESSIONS = 20          # or a NEW_EP in the last 20 sessions from a Neglected base with results
-COVERAGE_LIQUIDITY_TREND_SESSIONS = 120   # average traded value now vs ~6 months earlier
-COVERAGE_CLUSTER_MIN = 3                  # 3+ candidates in the same industry = sector cluster
-COVERAGE_NEW_SESSIONS = 5                 # "New" if first on the list within the last 5 sessions
-# Optional: the firm's (published) coverage list. When present, covered stocks
-# are left out of the Potential Coverage tab. Columns: nse_symbol (and/or isin).
-COVERAGE_LIST_PATH = DATA_DIR / "coverage" / "coverage_list.csv"
+# The firm's published coverage list, refreshed weekly by uploading
+# data/coverage/coverage_list_YYYY-MM-DD.csv (the date in the name is the
+# list's "as of" date). Optional data/coverage/rating_bands.csv defines each
+# rating's upside band. Analyst names, if present, are never shown.
+COVERAGE_DIR = DATA_DIR / "coverage"
+COVERAGE_LIST_PREFIX = "coverage_list_"
+RATING_BANDS_PATH = COVERAGE_DIR / "rating_bands.csv"
+
+# Potential Coverage: ALL of these must hold (agreed 27 Dec 2026)
+POTENTIAL_MIN_CLOSE = 100.0
+POTENTIAL_MIN_RS_PCT = 20.0              # RS30 AND RS60 vs Nifty 500 above +20%
+POTENTIAL_MIN_AVG_TRADED_VALUE_CR = 60.0 # 50-session average traded value
+POTENTIAL_LIQUIDITY_LOOKBACK = 60        # 50-session average now > 60 sessions ago
+POTENTIAL_EP_WINDOW = 60                 # active EP with >= 2 EP events (NEW / Persistent)
+POTENTIAL_MIN_EP_EVENTS = 2              #   in the last 60 sessions
+COVERAGE_CLUSTER_MIN = 3                 # 3+ candidates in one industry = sector cluster
+COVERAGE_NEW_SESSIONS = 5                # "NEW" if first on the list within 5 sessions
+
+# Coverage Review attention flags
+REVIEW_BIG_MOVE_PCT = 10.0               # day move of +/-10% or more
+REVIEW_RS_WEAK_PCT = -20.0               # Buy-rated with RS60 below -20%
+REVIEW_RESULTS_AHEAD_SESSIONS = 5        # results within the next 5 sessions
+REVIEW_STALE_DAYS = 90                   # no update for 90+ days ...
+REVIEW_STALE_MOVE_PCT = 25.0             # ... while price moved +/-25% since
 
 # ---------------------------------------------------------------------------
 # Prior 60-day return / base label on NEW_EP (as of the day before the EP)

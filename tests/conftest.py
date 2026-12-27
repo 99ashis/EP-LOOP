@@ -21,7 +21,7 @@ def isolated_dirs(tmp_path, monkeypatch):
         "NSE_HOLIDAYS_PATH": tmp_path / "holidays.csv", "RESEARCH_QUEUE_DIR": tmp_path / "rq",
         "SITE_DATA_DIR": tmp_path / "site", "SITE_ACTIVE_DIR": tmp_path / "site" / "active",
         "SITE_RS_DIR": tmp_path / "site" / "rs", "SITE_COVERAGE_DIR": tmp_path / "site" / "coverage",
-        "COVERAGE_LIST_PATH": tmp_path / "coverage" / "coverage_list.csv", "BENCHMARK_DIR": tmp_path / "bench",
+        "COVERAGE_DIR": tmp_path / "coverage", "RATING_BANDS_PATH": tmp_path / "coverage" / "rating_bands.csv", "BENCHMARK_DIR": tmp_path / "bench",
         "BENCHMARK_HISTORY_PATH": tmp_path / "bench" / "b.parquet", "EFFICACY_DIR": tmp_path / "eff",
         "EFFICACY_EVENTS_LOG_PATH": tmp_path / "eff" / "events.parquet",
         "EFFICACY_TRACKER_PATH": tmp_path / "eff" / "tracker.parquet",

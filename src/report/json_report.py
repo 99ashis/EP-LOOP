@@ -187,25 +187,36 @@ def save_regime(regime: pd.DataFrame, dates: list[date]) -> None:
     path.write_text(json.dumps(dict(sorted(data.items())), separators=(",", ":")))
 
 
-def save_coverage(cands: pd.DataFrame, as_of: date, covered_count: int) -> dict:
-    """Potential Coverage tab data. Returns {symbol: since} for the next day."""
+def save_coverage(as_of: date, list_date, list_size: int, review: pd.DataFrame, potential: pd.DataFrame) -> dict:
+    """Coverage tab data. Returns {symbol: since} for Potential Coverage on the next day."""
     key = as_of.isoformat()
-    rows = []
-    for _, r in cands.iterrows():
-        rows.append({
-            "rank": int(r["RANK"]), "ticker": r["SYMBOL"], "close": _clean(r["CLOSE"]), "why": list(r["REASONS"]),
-            "rs_days20": int(r["RS_DAYS_20"]), "rs_days60": int(r["RS_DAYS_60"]),
-            "rs30": _clean(r["RS30"]), "rs60": _clean(r["RS60"]),
-            "avg_tv_cr": _clean(r["AVG_TRADED_VALUE_CR"]), "liq_trend": _clean(r["LIQUIDITY_TREND"]),
-            "ep": bool(r["ACTIVE_EP"]), "p": None if pd.isna(r["PERSISTENT_COUNT"]) else int(r["PERSISTENT_COUNT"]),
-            "new_ep_date": _clean(pd.Timestamp(r["NEW_EP_DATE"])) if pd.notna(r["NEW_EP_DATE"]) else None,
-            "base": _clean(r["BASE_LABEL"]), "industry": _clean(r["INDUSTRY"]),
-            "cluster": bool(r["SECTOR_CLUSTER"]), "recent": bool(r["RECENT_LISTING"]),
+    rev = []
+    if review is not None:
+        for _, r in review.iterrows():
+            rev.append({
+                "ticker": r["SYMBOL"], "company": _clean(r["COMPANY"]), "rating": _clean(r["RATING"]),
+                "target": _clean(r["TARGET"]), "close": _clean(r["CLOSE"]), "upside": _clean(r["UPSIDE_PCT"]),
+                "band": r["BAND"], "flags": list(r["FLAGS"]), "priority": _int(r["PRIORITY"]),
+                "results_in": _int(r["RESULTS_IN"]), "days_since_update": _int(r["DAYS_SINCE_UPDATE"]),
+                "rs30": _clean(r["RS30"]), "rs60": _clean(r["RS60"]), "ep": bool(r["ACTIVE_EP"]),
+                "p": _int(r["PERSISTENT_COUNT"]),
+            })
+    pot = []
+    for _, r in potential.iterrows():
+        pot.append({
+            "rank": int(r["RANK"]), "ticker": r["SYMBOL"], "close": _clean(r["CLOSE"]), "why": list(r["WHY"]),
+            "rs30": _clean(r["RS30"]), "rs60": _clean(r["RS60"]), "avg_tv_cr": _clean(r["AVG_TRADED_VALUE_CR"]),
+            "liq_trend": _clean(r["LIQUIDITY_TREND"]), "ep_events": int(r["EP_EVENTS_60"]),
+            "new_ep_date": _clean(pd.Timestamp(r["NEW_EP_DATE"])), "p": int(r["PERSISTENT_COUNT"]),
+            "base": _clean(r["BASE_LABEL"]), "industry": _clean(r["INDUSTRY"]), "cluster": bool(r["SECTOR_CLUSTER"]),
             "since": r["SINCE"], "new": bool(r["NEW"]),
         })
-    _write(config.SITE_COVERAGE_DIR / f"{key}.json", {"date": key, "covered_excluded": covered_count, "rows": rows})
-    _update_index("coverage_index.json", key, len(rows))
-    return {r["ticker"]: r["since"] for r in rows}
+    attention = sum(1 for r in rev if r["priority"] is not None)
+    _write(config.SITE_COVERAGE_DIR / f"{key}.json", {
+        "date": key, "list_date": list_date.isoformat() if list_date else None, "list_size": list_size,
+        "review": rev, "potential": pot})
+    _update_index("coverage_index.json", key, {"a": attention if list_date else None, "p": len(pot)})
+    return {r["ticker"]: r["since"] for r in pot}
 
 
 def load_coverage_since(before: date) -> dict:
@@ -214,6 +225,6 @@ def load_coverage_since(before: date) -> dict:
     if not files:
         return {}
     try:
-        return {r["ticker"]: r["since"] for r in json.loads(files[-1].read_text())["rows"]}
+        return {r["ticker"]: r["since"] for r in json.loads(files[-1].read_text()).get("potential", [])}
     except Exception:  # noqa: BLE001
         return {}

@@ -135,3 +135,27 @@ any group; they don't define one.
 * **Results dates** come from NSE's board-meeting calendar and filed
   results, collected daily from December 2026 (plus dates carried over from
   v1's October–November tags).
+
+## Coverage tab
+
+One tab, two sections. The top of the tab shows the date of the latest coverage
+list ("Coverage list last refreshed"). The list is uploaded weekly as
+`data/coverage/coverage_list_YYYY-MM-DD.csv` (see `data/coverage/README.md`);
+each date uses the list in force on that date. Analyst names are never shown.
+
+**Coverage Review** (covered stocks; needs the list). Flags describe market data
+only and are not a view on the rating:
+- P1: upside outside the rating's band (if `rating_bands.csv` is present) ·
+  price at/through target · NEW EP or EP failed today · day move of ±10% or more
+- P2: Sell-rated stock is an RS Leader or had a Persistent EP today ·
+  Buy-rated stock with RS60 below −20% · results within the next 5 sessions
+- P3: no update for 90+ days while the price moved ±25% since the last report
+
+**Potential Coverage** (stocks not in the list). All four must hold:
+1. RS30 and RS60 vs Nifty 500 both above +20%
+2. 50-day average traded value higher than 60 sessions ago
+3. 50-day average traded value ≥ ₹60 cr (and close > ₹100)
+4. active EP with 2+ EP events (NEW EP or Persistent) in the last 60 sessions
+
+Ranked by RS60. "NEW" = first on the list within 5 sessions; ◆ = 3+ candidates
+in the same NSE industry.

@@ -220,3 +220,14 @@ class ResultsLookup:
             return None, None
         # Offset is reported from the EP's point of view: negative = results still to come.
         return best[0], -best[1]
+
+    def next_within(self, symbol: str, ref: date, sessions: int) -> tuple[date | None, int | None]:
+        """First results session on or after `ref`, if within `sessions` trading sessions."""
+        dates = self.by_symbol.get(symbol)
+        if not dates:
+            return None, None
+        i = bisect.bisect_left(dates, ref)
+        if i >= len(dates):
+            return None, None
+        off = calendar.session_offset(ref, dates[i], self.known)
+        return (dates[i], off) if off <= sessions else (None, None)

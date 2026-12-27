@@ -1,0 +1,292 @@
+"""
+Coverage tab: Coverage Review (stocks the firm covers) + Potential Coverage
+(strong stocks it does not cover). Uses the firm's PUBLISHED coverage list
+and target prices (public information) and public market data. Analyst
+names are never shown.
+
+Coverage list: uploaded weekly as data/coverage/coverage_list_YYYY-MM-DD.csv.
+The date in the file name is the list's "as of" date. For each processed
+session the latest list dated on or before it is used, so history stays
+point-in-time. Columns read: nse_symbol, company_name, rating, target_price,
+rating_date, target_date, last_report_date (others, e.g. analyst, ignored).
+Optional data/coverage/rating_bands.csv: rating, min_upside_pct, max_upside_pct.
+
+Coverage Review — attention flags on each covered stock (neutral wording):
+  P1  upside outside the rating's band · price through target ·
+      NEW EP or EP failed today · day move of ±10% or more
+  P2  Sell-rated stock is an RS Leader or fired a Persistent EP today ·
+      Buy-rated stock's EP failed today or RS60 below −20% ·
+      results within the next 5 sessions
+  P3  no update for 90+ days while the price moved ±25% since
+
+Potential Coverage — ALL must hold (agreed 27 Dec 2026), stock not covered:
+  1. RS30 and RS60 vs Nifty 500 both above +20%
+  2. liquidity improving: 50-session average traded value higher than
+     60 sessions earlier
+  3. 50-session average traded value ≥ ₹60 cr (and close > ₹100)
+  4. an active EP with at least 2 EP events (its NEW EP and/or Persistent
+     EPs) in the last 60 sessions
+Ranked by RS60.
+"""
+from __future__ import annotations
+
+import logging
+from datetime import date
+
+import numpy as np
+import pandas as pd
+
+from src import config
+from src.data.price_store import Panel
+from src.ep.features import Features
+
+logger = logging.getLogger(__name__)
+
+REVIEW_COLUMNS = ["SYMBOL", "COMPANY", "RATING", "TARGET", "CLOSE", "UPSIDE_PCT", "BAND", "FLAGS",
+                  "PRIORITY", "RESULTS_IN", "DAYS_SINCE_UPDATE", "RS30", "RS60", "ACTIVE_EP", "PERSISTENT_COUNT"]
+POTENTIAL_COLUMNS = ["RANK", "SYMBOL", "CLOSE", "WHY", "RS30", "RS60", "AVG_TRADED_VALUE_CR", "LIQUIDITY_TREND",
+                     "EP_EVENTS_60", "NEW_EP_DATE", "PERSISTENT_COUNT", "BASE_LABEL", "INDUSTRY",
+                     "SECTOR_CLUSTER", "SINCE", "NEW"]
+
+
+# --------------------------------------------------------------------------
+# Coverage lists and rating bands
+# --------------------------------------------------------------------------
+def _date(v):
+    try:
+        return pd.Timestamp(v).date() if pd.notna(v) and str(v).strip() else None
+    except (ValueError, TypeError):
+        return None
+
+
+def load_lists() -> list[tuple[date, pd.DataFrame]]:
+    out = []
+    for p in sorted(config.COVERAGE_DIR.glob(f"{config.COVERAGE_LIST_PREFIX}*.csv")):
+        try:
+            d = date.fromisoformat(p.stem.replace(config.COVERAGE_LIST_PREFIX, ""))
+            raw = pd.read_csv(p)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Skipping coverage file %s: %s", p.name, exc)
+            continue
+        cols = {c.lower().strip(): c for c in raw.columns}
+        sym_col = cols.get("nse_symbol") or cols.get("symbol")
+        if not sym_col:
+            logger.warning("Coverage file %s has no nse_symbol column — skipped.", p.name)
+            continue
+
+        def col(name):
+            c = cols.get(name)
+            return raw[c] if c else pd.Series([None] * len(raw))
+        df = pd.DataFrame({
+            "SYMBOL": raw[sym_col].astype(str).str.strip().str.upper(),
+            "COMPANY": col("company_name"),
+            "RATING": col("rating").astype(str).str.strip().str.upper().replace({"NAN": None, "NONE": None}),
+            "TARGET": pd.to_numeric(col("target_price"), errors="coerce"),
+            "RATING_DATE": col("rating_date").map(_date),
+            "TARGET_DATE": col("target_date").map(_date),
+            "LAST_REPORT_DATE": col("last_report_date").map(_date),
+        })
+        df = df[df["SYMBOL"].str.len() > 0].drop_duplicates("SYMBOL", keep="last")
+        out.append((d, df.reset_index(drop=True)))
+    return out
+
+
+def list_for(lists, as_of: date):
+    """(list_date, list) in force on as_of, or (None, None) before the first list."""
+    best = None
+    for d, df in lists:
+        if d <= as_of:
+            best = (d, df)
+    return best if best else (None, None)
+
+
+def excluded_symbols(lists, as_of: date) -> set[str]:
+    """Covered symbols to leave out of Potential Coverage: the list in force,
+    or the earliest list for dates before it (coverage changes slowly)."""
+    if not lists:
+        return set()
+    d, df = list_for(lists, as_of)
+    return set((df if df is not None else lists[0][1])["SYMBOL"])
+
+
+def load_bands() -> dict[str, tuple[float | None, float | None]]:
+    if not config.RATING_BANDS_PATH.exists():
+        return {}
+    try:
+        b = pd.read_csv(config.RATING_BANDS_PATH)
+    except Exception:  # noqa: BLE001
+        return {}
+    cols = {c.lower().strip(): c for c in b.columns}
+    out = {}
+    for _, r in b.iterrows():
+        lo = pd.to_numeric(r.get(cols.get("min_upside_pct")), errors="coerce")
+        hi = pd.to_numeric(r.get(cols.get("max_upside_pct")), errors="coerce")
+        out[str(r[cols["rating"]]).strip().upper()] = (None if pd.isna(lo) else float(lo), None if pd.isna(hi) else float(hi))
+    return out
+
+
+# --------------------------------------------------------------------------
+# EP events per anchor (for the "2 EPs in 60 sessions" rule)
+# --------------------------------------------------------------------------
+class EpEvents:
+    def __init__(self, events_log: pd.DataFrame):
+        self.by_key: dict[tuple, list] = {}
+        if events_log is not None and not events_log.empty:
+            ev = events_log[events_log["LABEL"].isin([config.STATUS_NEW, config.STATUS_PERSISTENT])]
+            for sym, ne, d in zip(ev["SYMBOL"], pd.to_datetime(ev["NEW_EP_DATE"]), pd.to_datetime(ev["DATE"])):
+                self.by_key.setdefault((sym, ne), []).append(d)
+
+    def add(self, output: pd.DataFrame) -> None:
+        if output is None or output.empty:
+            return
+        ev = output[output["LABEL"].isin([config.STATUS_NEW, config.STATUS_PERSISTENT])]
+        for sym, ne, d in zip(ev["SYMBOL"], pd.to_datetime(ev["NEW_EP_DATE"]), pd.to_datetime(ev["DATE"])):
+            self.by_key.setdefault((sym, ne), []).append(d)
+
+    def count(self, sym: str, new_ep_date, as_of, sidx) -> int:
+        dates = self.by_key.get((sym, pd.Timestamp(new_ep_date)), [])
+        return sum(1 for d in set(dates) if 0 <= sidx.between(d, as_of) < config.POTENTIAL_EP_WINDOW)
+
+
+# --------------------------------------------------------------------------
+# helpers
+# --------------------------------------------------------------------------
+def _f(x, nd=2):
+    try:
+        return None if x is None or pd.isna(x) else round(float(x), nd)
+    except (TypeError, ValueError):
+        return None
+
+
+def _v(df: pd.DataFrame, i: int, sym: str):
+    return df.iat[i, df.columns.get_loc(sym)] if sym in df.columns and i >= 0 else np.nan
+
+
+# --------------------------------------------------------------------------
+# Coverage Review
+# --------------------------------------------------------------------------
+def review(i: int, as_of: pd.Timestamp, cov: pd.DataFrame, bands: dict, panel: Panel, feats: Features,
+           output_today: pd.DataFrame, rs_leaders: set, anchors: pd.DataFrame, lookup, sidx) -> pd.DataFrame:
+    labels = {}
+    if output_today is not None and not output_today.empty:
+        for sym, lab in zip(output_today["SYMBOL"], output_today["LABEL"]):
+            labels.setdefault(sym, set()).add(lab)
+    ep = {r["SYMBOL"]: r for _, r in anchors.iterrows()} if anchors is not None and not anchors.empty else {}
+    rows = []
+    for _, c in cov.iterrows():
+        sym = c["SYMBOL"]
+        close = _v(panel.close, i, sym)
+        if np.isnan(close):  # not traded today: use last close
+            col = panel.close[sym].iloc[: i + 1].dropna() if sym in panel.close.columns else pd.Series(dtype=float)
+            close = col.iloc[-1] if not col.empty else np.nan
+        rating, target = c["RATING"], c["TARGET"]
+        flags = []  # (priority, text)
+
+        upside = (target / close - 1) * 100 if pd.notna(target) and pd.notna(close) and close > 0 else np.nan
+        band = bands.get(rating) if rating else None
+        if band and not np.isnan(upside):
+            lo, hi = band
+            if (lo is not None and upside < lo) or (hi is not None and upside > hi):
+                flags.append((1, f"Upside {upside:+.1f}% outside {rating.title()} band"))
+        if rating == "BUY" and not np.isnan(upside) and upside <= 0:
+            flags.append((1, "Price at or above target"))
+        if rating == "SELL" and not np.isnan(upside) and upside >= 0:
+            flags.append((1, "Price at or below target"))
+
+        today = labels.get(sym, set())
+        move = _v(feats.move_pct, i, sym)
+        if config.STATUS_NEW in today:
+            flags.append((1, "NEW EP today"))
+        if config.STATUS_FAILED in today:
+            flags.append((1, "EP failed today"))
+        if not np.isnan(move) and abs(move) >= config.REVIEW_BIG_MOVE_PCT:
+            flags.append((1, f"Move {move:+.1f}% today"))
+
+        rs30, rs60 = _v(feats.rs[30], i, sym), _v(feats.rs[60], i, sym)
+        if rating == "SELL":
+            if sym in rs_leaders:
+                flags.append((2, "Sell-rated, RS Leader"))
+            if config.STATUS_PERSISTENT in today:
+                flags.append((2, "Sell-rated, Persistent EP today"))
+        if rating == "BUY" and not np.isnan(rs60) and rs60 < config.REVIEW_RS_WEAK_PCT:
+            flags.append((2, f"Buy-rated, RS60 {rs60:+.1f}%"))
+
+        rd, off = lookup.next_within(sym, as_of.date(), config.REVIEW_RESULTS_AHEAD_SESSIONS)
+        if rd is not None:
+            flags.append((2, "Results today" if off == 0 else f"Results in {off} session{'s' if off != 1 else ''}"))
+
+        days_since = None
+        lr = c["LAST_REPORT_DATE"]
+        if lr is not None:
+            days_since = (as_of.date() - lr).days
+            if days_since >= config.REVIEW_STALE_DAYS and sym in panel.close.columns:
+                hist = panel.close[sym].loc[: pd.Timestamp(lr)].dropna()
+                if not hist.empty and not np.isnan(close):
+                    since_move = (close / hist.iloc[-1] - 1) * 100
+                    if abs(since_move) >= config.REVIEW_STALE_MOVE_PCT:
+                        flags.append((3, f"No update for {days_since} days, price {since_move:+.0f}% since"))
+
+        a = ep.get(sym)
+        rows.append({
+            "SYMBOL": sym, "COMPANY": c["COMPANY"] if pd.notna(c["COMPANY"]) else None, "RATING": rating,
+            "TARGET": _f(target), "CLOSE": _f(close), "UPSIDE_PCT": _f(upside, 1),
+            "BAND": None if not band else [band[0], band[1]],
+            "FLAGS": [t for _, t in sorted(flags)], "PRIORITY": min(p for p, _ in flags) if flags else None,
+            "RESULTS_IN": off if rd is not None else None, "DAYS_SINCE_UPDATE": days_since,
+            "RS30": _f(rs30), "RS60": _f(rs60), "ACTIVE_EP": a is not None,
+            "PERSISTENT_COUNT": int(a["PERSISTENT_COUNT"]) if a is not None else None,
+        })
+    df = pd.DataFrame(rows, columns=REVIEW_COLUMNS)
+    if df.empty:
+        return df
+    df["_p"] = df["PRIORITY"].fillna(9)
+    return df.sort_values(["_p", "SYMBOL"]).drop(columns="_p").reset_index(drop=True)
+
+
+# --------------------------------------------------------------------------
+# Potential Coverage
+# --------------------------------------------------------------------------
+def potential(i: int, as_of: pd.Timestamp, panel: Panel, feats: Features, anchors: pd.DataFrame,
+              ep_events: EpEvents, excluded: set, industries: dict, prev_since: dict, sidx) -> pd.DataFrame:
+    if anchors is None or anchors.empty:
+        return pd.DataFrame(columns=POTENTIAL_COLUMNS)
+    tv = feats.avg_traded_value_cr
+    lb = config.POTENTIAL_LIQUIDITY_LOOKBACK
+    rows = []
+    for _, a in anchors.iterrows():
+        sym = a["SYMBOL"]
+        if sym in excluded:
+            continue
+        close = _v(panel.close, i, sym)
+        rs30, rs60 = _v(feats.rs[30], i, sym), _v(feats.rs[60], i, sym)
+        tv_now, tv_then = _v(tv, i, sym), _v(tv, i - lb, sym)
+        n_ep = ep_events.count(sym, a["NEW_EP_DATE"], as_of, sidx)
+        ok = (
+            not np.isnan(close) and close > config.POTENTIAL_MIN_CLOSE
+            and not np.isnan(rs30) and rs30 > config.POTENTIAL_MIN_RS_PCT
+            and not np.isnan(rs60) and rs60 > config.POTENTIAL_MIN_RS_PCT
+            and not np.isnan(tv_now) and tv_now >= config.POTENTIAL_MIN_AVG_TRADED_VALUE_CR
+            and not np.isnan(tv_then) and tv_then > 0 and tv_now > tv_then
+            and n_ep >= config.POTENTIAL_MIN_EP_EVENTS
+        )
+        if not ok:
+            continue
+        trend = tv_now / tv_then
+        rows.append({
+            "SYMBOL": sym, "CLOSE": _f(close),
+            "WHY": [f"RS30 {rs30:+.0f}% · RS60 {rs60:+.0f}%", f"Liquidity {trend:.1f}× vs 60 sessions ago",
+                    f"₹{tv_now:.0f} cr/day", f"{n_ep} EPs in 60 sessions"],
+            "RS30": _f(rs30), "RS60": _f(rs60), "AVG_TRADED_VALUE_CR": _f(tv_now, 1), "LIQUIDITY_TREND": _f(trend),
+            "EP_EVENTS_60": n_ep, "NEW_EP_DATE": a["NEW_EP_DATE"], "PERSISTENT_COUNT": int(a["PERSISTENT_COUNT"]),
+            "BASE_LABEL": a.get("NEP_BASE_LABEL"), "INDUSTRY": industries.get(sym),
+        })
+    df = pd.DataFrame(rows, columns=[c for c in POTENTIAL_COLUMNS if c not in ("RANK", "SECTOR_CLUSTER", "SINCE", "NEW")])
+    if df.empty:
+        return pd.DataFrame(columns=POTENTIAL_COLUMNS)
+    counts = df["INDUSTRY"].value_counts()
+    df["SECTOR_CLUSTER"] = df["INDUSTRY"].map(lambda x: bool(x) and counts.get(x, 0) >= config.COVERAGE_CLUSTER_MIN)
+    df["SINCE"] = df["SYMBOL"].map(lambda s: prev_since.get(s, as_of.strftime("%Y-%m-%d")))
+    df["NEW"] = df["SINCE"].map(lambda d: sidx.between(pd.Timestamp(d), as_of) < config.COVERAGE_NEW_SESSIONS)
+    df = df.sort_values(["RS60", "SYMBOL"], ascending=[False, True]).reset_index(drop=True)
+    df["RANK"] = np.arange(1, len(df) + 1)
+    return df[POTENTIAL_COLUMNS]

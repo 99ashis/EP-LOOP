@@ -316,11 +316,22 @@
   .lbl.Neglected{color:var(--emerald); border:1px solid var(--emerald);} .lbl.Extended{color:var(--coral); border:1px solid var(--coral);}
   .lbl.Beaten{color:var(--coral); border:1px solid var(--coral);}
 
+  .cov-banner{margin:0 0 14px; padding:10px 14px; border-radius:10px; background:var(--surface-2); font-size:13px; color:var(--ink);}
+  .cov-banner b{font-weight:600} .cov-banner .muted{margin-left:6px}
+  .cov-dot{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:4px; vertical-align:middle;}
+  .cov-dot.att{background:var(--coral)} .cov-dot.pot{background:var(--emerald)}
+  .cov-cell{display:flex; gap:6px; justify-content:center; font-size:12px; font-weight:600; margin-top:4px;}
+  .cov-cell .att{color:var(--coral)} .cov-cell .pot{color:var(--emerald)}
+  .prio{display:inline-block; font-size:10px; font-weight:700; padding:1px 7px; border-radius:100px; color:#fff;}
+  .prio.P1{background:var(--coral)} .prio.P2{background:var(--gold); color:#0A0F0C} .prio.P3{background:#7a8594}
+  .why.flag{white-space:nowrap}
   .why{display:inline-block; font-size:10px; padding:1px 7px; border-radius:100px; margin:1px 3px 1px 0; color:var(--ink); background:var(--surface-3);}
   .newb{font-size:9px; padding:1px 6px; border-radius:100px; margin-left:6px; background:var(--gold); color:var(--bg); font-weight:700;}
   .recb{font-size:9px; padding:1px 6px; border-radius:100px; margin-left:6px; border:1px solid var(--ink-muted); color:var(--ink-muted);}
   .clus{color:var(--gold); margin-left:4px;}
   table.data td:has(.why){white-space:normal; min-width:200px; text-align:left;}
+  table.data td:has(.why.flag){min-width:240px; max-width:320px;}
+  table.data td .why.flag{white-space:normal}
   table.data td:has(.tk){text-align:left;} table.data th[data-k="ticker"], table.data th[data-k="why"]{text-align:left;}
 </style>
 </head>
@@ -340,7 +351,7 @@
     <button class="tab-btn active" data-tab="calendar">TODAY'S EPISODIC PIVOT</button>
     <button class="tab-btn" data-tab="active">ACTIVE EPs</button>
     <button class="tab-btn" data-tab="rs">RS LEADERS</button>
-    <button class="tab-btn" data-tab="coverage">POTENTIAL COVERAGE</button>
+    <button class="tab-btn" data-tab="coverage">COVERAGE</button>
     <button class="tab-btn" data-tab="trackrecord">TRACK RECORD</button>
     <button class="tab-btn" data-tab="audit">AUDIT</button>
   </div>
@@ -395,8 +406,9 @@
     <div class="table-card" id="rs-table"></div>
   </div>
 
-  <!-- POTENTIAL COVERAGE -->
+  <!-- COVERAGE: Coverage Review + Potential Coverage -->
   <div class="tab-panel" id="tab-coverage">
+    <div class="cov-banner" id="cov-banner">Loading…</div>
     <div class="cal-card cal-wrap">
       <div class="cal-head">
         <div class="cal-title" id="cal-coverage-title">Loading…</div>
@@ -404,9 +416,19 @@
       </div>
       <div class="weekdays"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div>
       <div class="grid" id="cal-coverage-grid"></div>
-      <div class="tr-note" style="margin:16px 0 0">Strong, liquid stocks worth considering for research coverage. <b>Investable:</b> close &gt; ₹100, 50-day average traded value ≥ ₹25 cr. <b>Sustained interest</b> (any): RS Leader on 10+ of the last 20 sessions · active EP with 3+ Persistents that is still outperforming (RS60 &gt; +20%) · Neglected-base EP on results in the last 20 sessions. Ranked by days as an RS Leader in the last 60 sessions; the top 15 are shown first. Stocks in the firm's coverage list are left out once that list is added.</div>
+      <div class="tr-note" style="margin:16px 0 0"><span class="cov-dot att"></span> covered stocks needing attention &nbsp; <span class="cov-dot pot"></span> potential coverage candidates</div>
     </div>
+    <div class="table-card" id="coverage-review-table"></div>
     <div class="table-card" id="coverage-table"></div>
+    <div class="tr-note" style="margin:12px 0 0">
+      <b>Coverage Review</b> uses the firm's published ratings and target prices with public market data. Each covered stock is checked daily.
+      <b>P1:</b> upside outside the rating's band · price through target · NEW EP or EP failed today · move of ±10% or more today.
+      <b>P2:</b> Sell-rated stock is an RS Leader or had a Persistent EP today · Buy-rated stock with RS60 below −20% · results within 5 sessions.
+      <b>P3:</b> no update for 90+ days while the price moved ±25% since. Flags describe market data only and are not a view on the rating.<br>
+      <b>Potential Coverage</b> lists stocks not in the coverage list that meet <b>all four</b> rules: RS30 and RS60 vs Nifty 500 both above +20% ·
+      50-day average traded value higher than 60 sessions ago · 50-day average traded value ≥ ₹60 cr (close &gt; ₹100) ·
+      active EP with 2+ EP events (NEW EP or Persistent) in the last 60 sessions. Ranked by RS60.
+    </div>
   </div>
 
   <!-- TRACK RECORD -->
@@ -643,26 +665,60 @@ async function openRS(key){
   renderTable(el, `RS Leaders · ${fmtDate(key)}`, 'RS30 or RS60 > +20% vs Nifty 500 · close > ₹100 · avg value > ₹30 cr', cols, data.rows, {key:'rs60', dir:-1}, {note: phaseNote(key).replace('phase-note','table-sub').replace('padding','x')});
 }
 
-// ---------------- POTENTIAL COVERAGE tab ----------------
+// ---------------- COVERAGE tab ----------------
+function coverageCell(cell, val){
+  if(val===undefined){ const w=document.createElement('div'); w.className='candle-wick'; w.style.height='10px'; cell.appendChild(w); return; }
+  const d=document.createElement('div'); d.className='cov-cell';
+  d.innerHTML = (val.a!==null && val.a!==undefined ? `<span class="att" title="Covered stocks needing attention">${val.a}</span>` : '') + `<span class="pot" title="Potential coverage candidates">${val.p}</span>`;
+  cell.appendChild(d);
+}
+function coverageBanner(latest){
+  const el=document.getElementById('cov-banner');
+  if(!latest || !latest.list_date){ el.innerHTML = '<b>Coverage list:</b> not added yet<span class="muted">· Coverage Review starts once the list is uploaded. Potential Coverage shows all candidates until then.</span>'; return; }
+  el.innerHTML = `<b>Coverage list last refreshed: ${fmtDate(latest.list_date)}</b><span class="muted">· ${latest.list_size} stocks · ratings and target prices as published by the firm</span>`;
+}
 async function openCoverage(key){
-  const el = document.getElementById('coverage-table');
+  const rel = document.getElementById('coverage-review-table'), el = document.getElementById('coverage-table');
   const data = await getJSON(`data/coverage/${key}.json`);
-  if(!data){ el.classList.add('open'); el.innerHTML = `<div class="table-head"><div class="table-title">No data for ${fmtDate(key)}</div></div>`; return; }
+  if(!data){ [rel, el].forEach(e=>{ e.classList.add('open'); e.innerHTML = `<div class="table-head"><div class="table-title">No data for ${fmtDate(key)}</div></div>`; }); return; }
+  const note = phaseNote(key).replace('phase-note','table-sub').replace('padding','x');
+
+  // Section A: Coverage Review
+  if(!data.list_date){
+    rel.classList.add('open');
+    rel.innerHTML = `<div class="table-head"><div class="table-title">Coverage Review · ${fmtDate(key)}</div><div class="table-sub">Add the coverage list to activate (data/coverage/coverage_list_YYYY-MM-DD.csv)</div></div>`;
+  } else {
+    const att = data.review.filter(r=>r.priority!==null).length;
+    const rcols = [
+      {key:'prio', label:'Priority', html:r=>r.priority?`<span class="prio P${r.priority}">P${r.priority}</span>`:'<span class="muted">—</span>', sort:r=>-(r.priority||9)},
+      {key:'ticker', label:'Stock', html:r=>`<span class="tk">${r.ticker}</span>${r.company?`<div class="muted" style="font-size:11px">${r.company}</div>`:''}`, sort:r=>r.ticker},
+      {key:'rating', label:'Rating · Target', html:r=>`${r.rating||'—'}<div class="muted" style="font-size:11px">${r.target===null?'—':'₹'+num(r.target,0)}</div>`, sort:r=>r.rating||''},
+      {key:'close', label:'Price', html:r=>r.close===null?'<span class="muted">—</span>':`₹${num(r.close,1)}`, sort:r=>r.close},
+      {key:'upside', label:'Upside', tip:'Target vs latest close. Band = the rating\'s upside range, if rating bands are added', html:r=>r.upside===null?'<span class="muted">—</span>':pctCell(r.upside)+(r.band?`<div class="muted" style="font-size:10px">band ${r.band[0]===null?'…':r.band[0]+'%'} to ${r.band[1]===null?'…':r.band[1]+'%'}</div>`:''), sort:r=>r.upside},
+      {key:'flags', label:'Signal today', html:r=>r.flags.length?r.flags.map(f=>`<span class="why flag">${f}</span>`).join(''):'<span class="muted">—</span>', sort:r=>r.flags.length},
+      {key:'upd', label:'Last update', tip:'Days since the last report on the stock', html:r=>r.days_since_update===null?'<span class="muted">—</span>':`${r.days_since_update}d`, sort:r=>r.days_since_update},
+      {key:'rs60', label:'RS30 / RS60', html:r=>`${pctCell(r.rs30)}<br>${pctCell(r.rs60)}`, sort:r=>r.rs60},
+      {key:'ep', label:'Active EP', html:r=>r.ep?`<span class="up">×${r.p}</span>`:'<span class="muted">—</span>', sort:r=>r.ep?r.p:-1},
+    ];
+    const rows = data.review.map((r,i)=>Object.assign({rank:i+1}, r));
+    renderTable(rel, `Coverage Review · ${fmtDate(key)}`, `${att} of ${data.list_size} covered stocks need attention · list as of ${fmtDate(data.list_date)}`, rcols, rows, {key:'prio', dir:-1}, {limit: att || 10, note});
+  }
+
+  // Section B: Potential Coverage
   const cols = [
     {key:'rank', label:'#', html:r=>r.rank, sort:r=>-r.rank},
-    {key:'ticker', label:'Ticker', html:r=>`<span class="tk">${r.ticker}</span>${r.new?'<span class="newb">NEW</span>':''}${r.recent?'<span class="recb" title="Recently listed or new to the data">recent</span>':''}`, sort:r=>r.ticker},
-    {key:'why', label:'Why on the list', html:r=>r.why.map(w=>`<span class="why">${w}</span>`).join(''), sort:r=>r.why.length},
-    {key:'d60', label:'RS days 20 / 60', tip:'Sessions as an RS Leader in the last 20 / 60 sessions', html:r=>`${r.rs_days20} / ${r.rs_days60}`, sort:r=>r.rs_days60},
+    {key:'ticker', label:'Stock', html:r=>`<span class="tk">${r.ticker}</span>${r.new?'<span class="newb">NEW</span>':''}`, sort:r=>r.ticker},
     {key:'rs30', label:'RS30', html:r=>pctCell(r.rs30), sort:r=>r.rs30},
     {key:'rs60', label:'RS60', html:r=>pctCell(r.rs60), sort:r=>r.rs60},
     {key:'tv', label:'Avg value', tip:'50-day average traded value, ₹ crore', html:r=>`₹${num(r.avg_tv_cr,0)} cr`, sort:r=>r.avg_tv_cr},
-    {key:'liq', label:'Liquidity trend', tip:'Average traded value now vs ~6 months earlier', html:r=>r.liq_trend===null?'<span class="muted">—</span>':`<span class="${r.liq_trend>=1?'up':'down'}">${num(r.liq_trend,1)}×</span>`, sort:r=>r.liq_trend},
-    {key:'ep', label:'Active EP', html:r=>r.ep?`<span class="up">×${r.p}</span> <span class="muted">${fmtDate(r.new_ep_date)}</span>${r.base?`<span class="lbl ${r.base.split(' ')[0]}">${r.base}</span>`:''}`:'<span class="muted">—</span>', sort:r=>r.ep?r.p:-1},
+    {key:'liq', label:'Liquidity trend', tip:'50-day average traded value now vs 60 sessions ago', html:r=>`<span class="up">${num(r.liq_trend,1)}×</span>`, sort:r=>r.liq_trend},
+    {key:'eps', label:'EPs in 60', tip:'EP events (NEW EP + Persistent) in the last 60 sessions', html:r=>r.ep_events, sort:r=>r.ep_events},
+    {key:'ep', label:'Active EP', tip:'Persistent count · NEW EP date · base before the NEW EP', html:r=>`<span class="up">×${r.p}</span> <span class="muted">${fmtDate(r.new_ep_date)}</span>${r.base?`<span class="lbl ${r.base.split(' ')[0]}">${r.base}</span>`:''}`, sort:r=>r.p},
     {key:'ind', label:'Industry', tip:'NSE industry (Nifty 500 members). ◆ = 3+ candidates in the same industry', html:r=>r.industry?`${r.industry}${r.cluster?'<span class="clus" title="Sector cluster: 3+ candidates in this industry">◆</span>':''}`:'<span class="muted">—</span>', sort:r=>r.industry||''},
     {key:'since', label:'On list since', html:r=>fmtDate(r.since), sort:r=>r.since},
   ];
-  const ex = data.covered_excluded ? `${data.covered_excluded} covered stocks left out` : 'coverage list not added yet: all candidates shown';
-  renderTable(el, `Potential Coverage · ${fmtDate(key)}`, ex, cols, data.rows, {key:'rank', dir:-1}, {limit: 15, note: phaseNote(key).replace('phase-note','table-sub').replace('padding','x')});
+  const sub = data.list_date ? `Not in the coverage list · all four rules met` : `All four rules met · coverage list not added yet, so covered stocks may appear`;
+  renderTable(el, `Potential Coverage · ${fmtDate(key)}`, sub, cols, data.potential, {key:'rank', dir:-1}, {});
 }
 
 // ---------------- TRACK RECORD tab ----------------
@@ -734,8 +790,8 @@ document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>
   const rc = makeCalendar('rs', rs||{}, countCell, openRS);
   if(ac.latest()){ ac.select(ac.latest()); openActive(ac.latest()); }
   if(rc.latest()){ rc.select(rc.latest()); openRS(rc.latest()); }
-  const cc = makeCalendar('coverage', cov||{}, countCell, openCoverage);
-  if(cc.latest()){ cc.select(cc.latest()); openCoverage(cc.latest()); }
+  const cc = makeCalendar('coverage', cov||{}, coverageCell, openCoverage);
+  if(cc.latest()){ cc.select(cc.latest()); openCoverage(cc.latest()); coverageBanner(await getJSON(`data/coverage/${cc.latest()}.json`)); } else coverageBanner(null);
   loadTR();
   AUDIT = await getJSON('data/efficacy_audit.json');
 })();

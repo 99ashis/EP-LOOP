@@ -24,7 +24,7 @@ from src.ep import state_store
 from src.ep.engine import SessionIndex, run_day
 from src.ep.features import compute_features
 from src.ep.regime import compute_regime
-from src.ep import coverage_candidates
+from src.ep import coverage
 from src.data import index_members
 from src.report import json_report, text_report
 from src.research.trigger import build_research_queue, save_research_queue
@@ -43,14 +43,15 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
     bench = load_benchmarks(panel.sessions)
     feats = compute_features(panel, bench)
     regime = compute_regime(panel, bench)
-    cov_pre = coverage_candidates.precompute(panel, feats)
-    covered = coverage_candidates.load_covered()
+    cov_lists = coverage.load_lists()
+    bands = coverage.load_bands()
     industries = index_members.industries()
     since = json_report.load_coverage_since(dates[0])
     lookup = ResultsLookup()
     sidx = SessionIndex(calendar.archived_sessions())
 
     events_log.drop_from(dates[0])
+    ep_events = coverage.EpEvents(events_log.load_events_log())
     anchors = state_store.load_state_as_of(dates[0])
     outputs: dict[date, pd.DataFrame] = {}
 
@@ -67,9 +68,16 @@ def process_dates(dates: list[date], panel: Panel | None = None) -> dict:
         text_report.save_text_report(
             text_report.build_daily_text_report(res.output, d, json_report.regime_line(regime_row)), d)
         json_report.save_day(res.output, res.active, res.rs_leaders, d)
-        cands = coverage_candidates.candidates(panel.pos[ts], ts, panel, feats, cov_pre, res.anchors,
-                                               industries, since, sidx, covered)
-        since = json_report.save_coverage(cands, d, len(covered))
+        ep_events.add(res.output)
+        list_date, cov_df = coverage.list_for(cov_lists, d)
+        review = None
+        if cov_df is not None:
+            review = coverage.review(panel.pos[ts], ts, cov_df, bands, panel, feats, res.output,
+                                     set(res.rs_leaders["SYMBOL"]) if not res.rs_leaders.empty else set(),
+                                     res.anchors, lookup, sidx)
+        pot = coverage.potential(panel.pos[ts], ts, panel, feats, res.anchors, ep_events,
+                                 coverage.excluded_symbols(cov_lists, d), industries, since, sidx)
+        since = json_report.save_coverage(d, list_date, 0 if cov_df is None else len(cov_df), review, pot)
         outputs[d] = res.output
         counts = res.output["LABEL"].value_counts().to_dict() if not res.output.empty else {}
         logger.info("%s: %d live anchors, labels %s, %d RS leaders.", d, len(anchors), counts, len(res.rs_leaders))
