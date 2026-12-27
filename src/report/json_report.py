@@ -187,7 +187,8 @@ def save_regime(regime: pd.DataFrame, dates: list[date]) -> None:
     path.write_text(json.dumps(dict(sorted(data.items())), separators=(",", ":")))
 
 
-def save_coverage(as_of: date, list_date, list_size: int, review: pd.DataFrame, potential: pd.DataFrame) -> dict:
+def save_coverage(as_of: date, list_date, list_size: int, review: pd.DataFrame, potential: pd.DataFrame,
+                  unmatched: list | None = None) -> dict:
     """Coverage tab data. Returns {symbol: since} for Potential Coverage on the next day."""
     key = as_of.isoformat()
     rev = []
@@ -214,7 +215,7 @@ def save_coverage(as_of: date, list_date, list_size: int, review: pd.DataFrame, 
     attention = sum(1 for r in rev if r["priority"] is not None)
     _write(config.SITE_COVERAGE_DIR / f"{key}.json", {
         "date": key, "house": config.COVERAGE_HOUSE, "list_date": list_date.isoformat() if list_date else None,
-        "list_size": list_size,
+        "list_size": list_size, "unmatched": unmatched or [],
         "review": rev, "potential": pot})
     _update_index("coverage_index.json", key, {"a": attention if list_date else None, "p": len(pot)})
     return {r["ticker"]: r["since"] for r in pot}
