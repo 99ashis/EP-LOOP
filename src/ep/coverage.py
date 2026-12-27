@@ -113,12 +113,16 @@ def load_lists(house: str | None = None) -> list[tuple[date, pd.DataFrame]]:
 
 
 def list_for(lists, as_of: date):
-    """(list_date, list) in force on as_of, or (None, None) before the first list."""
-    best = None
+    """(list_date, list) in force on as_of. Dates before the first list use the
+    first list (coverage changes slowly; the list's own date is still shown).
+    (None, None) only when no list has been uploaded."""
+    if not lists:
+        return None, None
+    best = lists[0]
     for d, df in lists:
         if d <= as_of:
             best = (d, df)
-    return best if best else (None, None)
+    return best
 
 
 def excluded_symbols(lists, as_of: date) -> set[str]:
@@ -126,8 +130,7 @@ def excluded_symbols(lists, as_of: date) -> set[str]:
     or the earliest list for dates before it (coverage changes slowly)."""
     if not lists:
         return set()
-    d, df = list_for(lists, as_of)
-    return set((df if df is not None else lists[0][1])["SYMBOL"])
+    return set(list_for(lists, as_of)[1]["SYMBOL"])
 
 
 def load_bands(house: str | None = None) -> dict[str, tuple[float | None, float | None]]:

@@ -83,3 +83,12 @@ def test_file_name_formats(tmp_path):
                  "OTHER_Coverage_List_2026-12-27.csv", "coverage_list_2026-12-20.csv"]:
         pd.DataFrame([{"nse_symbol": "ABC"}]).to_csv(config.COVERAGE_DIR / name, index=False)
     assert [d.isoformat() for d, _ in coverage.list_files()] == ["2026-12-27", "2027-01-03"]
+
+
+def test_list_dated_after_latest_session_still_applies():
+    days = weekdays(date(2026, 1, 5), 140)
+    later = date(days[-1].year, days[-1].month, days[-1].day).toordinal() + 3
+    data, _ = _run(cov_rows=[{"nse_symbol": "LEADER", "rating": "BUY", "target_price": 300}],
+                   list_date=date.fromordinal(later).isoformat())
+    assert data["list_date"] == date.fromordinal(later).isoformat()
+    assert [r["ticker"] for r in data["review"]] == ["LEADER"] and data["potential"] == []

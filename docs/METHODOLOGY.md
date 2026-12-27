@@ -142,7 +142,7 @@ One tab, two sections. The top of the tab shows the date of the latest coverage
 list ("Coverage list last refreshed"). The list is uploaded weekly as
 `data/coverage/JEFFERIES_Coverage_List_YYYY-MM-DD.csv` (one set of files per
 research house; see `data/coverage/README.md`);
-each date uses the list in force on that date. Analyst names are never shown.
+each date uses the list in force on that date (dates before the first list use the first list). Analyst names are never shown.
 
 **Coverage Review** (covered stocks; needs the list). Flags describe market data
 only and are not a view on the rating:

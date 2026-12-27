@@ -9,7 +9,8 @@ File name:
 
 The date in the file name is the list's "as of" date. It is shown at the top of
 the Coverage tab as "Jefferies Coverage list last refreshed". Keep older files:
-each past date uses the list that applied on that date. The Coverage tab
+each past date uses the list that applied on that date (dates before
+the first list use the first list). The Coverage tab
 currently reads the JEFFERIES files; other houses can be added later with
 their own files (e.g. OTHERHOUSE_Coverage_List_2027-01-03.csv).
 
