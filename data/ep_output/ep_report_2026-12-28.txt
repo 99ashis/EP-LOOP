@@ -1,0 +1,78 @@
+EP DAILY ALERT — 28-Dec-26
+============================================================
+Market: Rising market (MIDSML 400 above 50-DMA, Nifty 500 above 50-DMA, breadth 33% (-12.7 pts in 10 sessions))
+3-month movers (Nifty 500): 25 up 25%+ / 39 down 25%+ — broad weakness
+Very short term (10/20-day): Caution (Nifty 500 Caution, MIDSML 400 Caution)
+
+NEW EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP        RS30    RS60  DMA20/50/100  PRIOR 60D / RESULTS
+-------------------------------------------------------------------------------------
+TENNIND         +14.6%  28-Dec-26    +4.3%  -16.1%  N/Y/N         60d -11.4%
+LUMAXIND         +6.5%  28-Dec-26    +3.2%   -6.0%  Y/Y/Y         60d -1.3% Neglected
+VINATIORGA       +5.3%  28-Dec-26    +6.4%   -7.6%  Y/Y/N         60d -2.9% Neglected
+
+PERSISTENT EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT    RS30    RS60  DMA20/50/100  RESULTS
+-------------------------------------------------------------------------------
+APOLLOPIPE      +18.1%  11-Mar-26     19  -22.7%  -29.9%  N/N/N
+RIR             +14.9%  23-Dec-26      1  -15.1%  -40.2%  N/N/N
+IZMO             +9.8%  03-Nov-26      5  -14.7%  -23.9%  N/N/N
+GALAPREC         +7.5%  15-Dec-26      3  +13.4%  +18.0%  Y/Y/Y
+SUDEEPPHRM       +7.4%  29-May-26     23  +23.9%  +23.3%  Y/Y/Y
+TEJASNET         +5.8%  21-Dec-26      1   -6.4%  -27.0%  N/N/N
+RAMKY            +5.4%  28-Oct-26      3  -16.6%   -0.1%  N/N/N
+HEGAM            +5.3%  01-Dec-26      5  +12.2%  +27.6%  N/Y/-
+FINEORG          +4.8%  18-Nov-26      4  +36.8%  +38.4%  Y/Y/Y
+LUMAXTECH        +4.8%  11-Aug-26      9  +13.6%  +23.3%  Y/Y/Y
+QUADFUTURE       +4.6%  01-Jun-26     19   +8.1%  -21.6%  Y/Y/Y
+HARSHA           +4.3%  22-Dec-26      1  +11.8%   +5.6%  Y/Y/Y
+UNOMINDA         +4.1%  05-Nov-26      2   -2.3%   +4.9%  N/Y/Y
+RKFORGE          +3.9%  21-Apr-26     21  +15.4%  +20.0%  Y/Y/Y
+IVALUE           +3.7%  06-Nov-26      7  +49.8%  +31.2%  Y/Y/Y
+THELEELA         +3.6%  15-Jun-26     13  +14.5%  +31.9%  Y/Y/Y
+SHILPAMED        +3.5%  15-May-26     28   +2.7%  -10.4%  Y/Y/Y
+SONACOMS         +3.2%  27-Oct-26      4   +5.8%  +13.4%  Y/Y/Y
+GABRIEL          +3.2%  15-Jun-26     19   +0.8%   -2.8%  N/N/N
+BAJAJHCARE       +3.2%  14-Dec-26      5  +45.0%  +32.0%  Y/Y/Y
+
+SUSTAINED EP
+------------------------------------------------------------
+TICKER           % CHG  NEW EP     COUNT  VS NEW EP
+---------------------------------------------------
+ECLERX           +2.8%  03-Jul-26     27     +12.6%
+TALBROAUTO       +2.5%  22-May-26      9     +22.9%
+IOLCP            +2.5%  11-May-26     37     +46.1%
+SWIGGY           +2.5%  10-Dec-26      3      +9.4%
+INDHOTEL         +2.3%  16-Oct-26     16     +16.6%
+GLAXO            +2.3%  09-Nov-26      7      +3.8%
+ENGINERSIN       +2.2%  02-Nov-26      8     +17.8%
+SSWL             +2.2%  01-Jul-26     21     +97.0%
+DRREDDY          +2.2%  26-Oct-26      8      +3.6%
+PROTEAN          +2.1%  21-Sep-26      8     +23.3%
+SHRIPISTON       +2.1%  10-Apr-26     28     +28.2%
+COFORGE          +1.9%  06-May-26     38     +73.5%
+BLUESTONE        +1.9%  21-Jul-26     11      +8.5%
+INOXGREEN        +1.9%  02-Nov-26      2      +6.5%
+PGEL             +1.9%  28-Oct-26      8      +2.4%
+EMUDHRA          +1.9%  27-Oct-26      3     +75.0%
+JYOTICNC         +1.8%  05-Jun-26     35     +86.6%
+MEDANTA          +1.8%  04-Nov-26      9     +13.5%
+CARRARO          +1.7%  04-Dec-26      2     +13.6%
+AFFLE            +1.7%  02-Nov-26      7      +2.5%
+AEGISVOPAK       +1.7%  12-Jun-26     26     +48.8%
+YASHO            +1.4%  20-May-26     11     +84.2%
+PNB              +1.3%  20-Jul-26     19     +29.2%
+MAPMYINDIA       +1.3%  16-Dec-26      2      +3.0%
+VARROC           +1.3%  05-Aug-26     21     +10.1%
+KRISHANA         +1.3%  23-Jul-26     27     +60.7%
+BEML             +1.2%  10-Aug-26     19     +28.0%
+ANGELONE         +1.2%  18-Mar-26     43     +60.9%
+FORTIS           +1.1%  03-Dec-26      5      +5.2%
+HCLTECH          +1.1%  13-Oct-26      8      +6.3%
+TATACAP          +1.1%  29-Oct-26      8      +4.4%
+VOLTAS           +1.1%  28-Oct-26     10     +12.5%
+EXIDEIND         +1.1%  04-Nov-26      9     +12.5%
+MANKIND          +1.1%  27-Oct-26      7     +13.5%
+KFINTECH         +1.0%  27-Oct-26      7     +12.0%
